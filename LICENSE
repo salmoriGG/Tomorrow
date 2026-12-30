@@ -1,0 +1,47 @@
+Tomorrow Personal Non-Commercial Share-Alike Source License 1.0
+
+Copyright (c) 2026 salmoriGG. All rights reserved except as stated below.
+
+1. Scope. This license covers the original Tomorrow source code, shaders,
+build scripts, tools and accompanying original technical documentation in
+this repository (the Software). It does not license the Tomorrow name or
+logos as trademarks, artwork, models, recordings, music, story, game data,
+third-party materials or Unity. Separate rights may be necessary for those
+materials. Third-party licenses remain in effect for their own components.
+
+2. Personal use. An individual is granted a worldwide, royalty-free,
+non-exclusive right to read, copy, run, study and modify the Software for
+personal, non-commercial purposes, and to redistribute it only under the
+conditions below. No rights are granted for commercial use or for use on
+behalf of a business or organization.
+
+3. No commercial use. You may not use the Software or any modified version
+for commercial advantage or monetary compensation. This includes sales,
+paid access, monetized distribution, advertising-supported products, paid
+services and integration into commercial products. Separate prior written
+permission from the relevant copyright holders is required for commercial
+use.
+
+4. Redistribution and source. If you share or distribute all or part of the
+Software, modified or not, you must do so without charge, retain copyright
+and attribution notices, include this license, identify your changes and
+their dates, and license the covered work and your modifications under this
+same license without additional restrictions. With every distribution,
+including a compiled version, provide each recipient the complete
+corresponding source in its preferred form for modification, including
+modifications and scripts needed to build it. Supply the source alongside
+the distribution or by a clearly identified direct link available without
+charge for as long as the distribution is offered. A patch alone, obfuscated
+code or a link to an unmodified upstream version is not sufficient. Separate
+general-purpose tools and third-party components not covered here need not
+be included; identify required dependencies and their versions. If you
+cannot meet these conditions, you may not redistribute. Private changes
+that you do not distribute need not be published.
+
+5. Termination. These permissions terminate automatically if you violate
+these conditions. Nothing here restricts rights available under applicable
+law independently of this license.
+
+6. Disclaimer. The Software is provided as is, without warranties of any
+kind. To the extent permitted by law, the authors and copyright holders are
+not liable for damages or claims arising from the Software or its use.
