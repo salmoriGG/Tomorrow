@@ -1,0 +1,65 @@
+const fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto');
+const base=path.resolve(__dirname,'../..');
+const THREE=require(path.join(base,'Tools/Catalog/node_modules/three'));
+const html=fs.readFileSync(process.argv[2],'utf8');
+if(crypto.createHash('sha256').update(html).digest('hex')!=='c0e146d008eae9bab37a63e4c12380b4e4451ab5a7d83217a29d5ec9da61fd58')throw Error('Recheck source geometry before updating');
+const cut=(a,b)=>html.slice(html.indexOf(a),html.indexOf(b));
+let source=cut('const TAU =','function canvasTex(')+`function canvasTex(){return null} function labelPlane(){return G()} function labelSquare(){return G()} function carbonTex(){return null}`+cut('function bottle(','function place(');
+source=source.replace('v: 1 }','v: .56 }').replaceAll('curveSeg ?? 5','curveSeg ?? 8').replaceAll('bevelSeg ?? 2','bevelSeg ?? 3').replace('rt, rb, h, seg, 2','rt, rb, h, Math.max(16,Math.ceil(seg*1.45)), 3').replace('pts, seg)','pts, Math.ceil(seg*1.6))').replace('o.radial ?? 7','o.radial ?? 10').replace('o.seg ?? 24','o.seg ?? 36');
+source=source.replace('0.075, 0.22, 5, 12','0.075, 0.22, 9, 22').replace('0.18, 0, 0, 0, 0.25, 0.015','0.18, 0, 0, 0, 0, 0.004').replace('torus(0.086, 0.012','torus(0.075, 0.005').replace('Math.PI / 2, 0, 0.25, 0.02','Math.PI / 2, 0, 0, 0.001');
+const names=Array.from(cut('function bottle(','function place(').matchAll(/\n?  ?function (\w+)\(/g),m=>m[1]).filter(n=>!['k0','bottleSmall'].includes(n));
+names.unshift('bottle');
+const param={bottle:[0x986139,0xddd9cc],can:[0x4e8792],boxPack:[.8,.57,.39,0xb7925e],capsule:[0x973d31]};
+const library=Function('THREE',source+'; return {reseed,'+names.join(',')+'}')(THREE);
+const folder=path.resolve(__dirname,'../Assets/Resources/Props');
+fs.mkdirSync(folder,{recursive:true});
+let faces=0;
+for(const name of names){
+  library.reseed(9183+names.indexOf(name));
+  const root=library[name](...(param[name]||[]));
+  if(name==='blister'){
+    for(let j=0;j<5;j++){
+      const tab=root.children[j*2+2],x=-.32+j%3*.32,z=-.15+Math.floor(j/3)*.3;
+      tab.rotation.set(Math.PI/2,0,0);tab.scale.setScalar(.62);
+      tab.position.set(x,.139+z*.2,z-.1116);
+      root.children[j*2+1].position.set(x,.093+z*.2,z);
+    }
+  }
+  root.updateMatrixWorld(true);
+  const verts=[],tris=[],index=new Map(),bounds=new THREE.Box3();
+  root.traverse(obj=>{
+    if(!obj.isMesh||obj.material.isMeshBasicMaterial||obj.geometry.type==='PlaneGeometry')return;
+    const geo=obj.geometry.clone().applyMatrix4(obj.matrixWorld),p=geo.attributes.position,n=geo.attributes.normal;
+    const color=obj.material.color.getHex(),tag=obj.material.metalness>.38?6:obj.material.roughness>.65?7:5;
+    const ids=[];
+    for(let i=0;i<p.count;i++){
+      const a=new THREE.Vector3().fromBufferAttribute(p,i),b=new THREE.Vector3().fromBufferAttribute(n,i).normalize();
+      if(!Number.isFinite(a.length()+b.length()))throw Error(name);
+      bounds.expandByPoint(a);
+      const key=[...a,...b,color,tag].map(x=>Math.round(x*1e5)).join('/');
+      if(!index.has(key)){index.set(key,verts.length);verts.push([a,b,color,tag])}
+      ids.push(index.get(key));
+    }
+    const idx=geo.index?.array||ids.map((_,i)=>i);
+    for(let i=0;i<idx.length;i+=3){
+      const a=ids[idx[i]],b=ids[idx[i+1]],c=ids[idx[i+2]];
+      if(a===b||a===c||b===c)continue;
+      tris.push(a,c,b);
+      if(obj.material.side===THREE.DoubleSide)tris.push(a,b,c);
+    }
+  });
+  if(!verts.length||!tris.length)throw Error(name);
+  const center=bounds.getCenter(new THREE.Vector3()),size=bounds.getSize(new THREE.Vector3());
+  center.y=bounds.min.y;
+  const out=Buffer.alloc(8+verts.length*16+tris.length*4);
+  let off=0;function int(v){out.writeUInt32LE(v>>>0,off);off+=4}
+  int(verts.length);int(tris.length);
+  for(const [a,b,c,t] of verts){
+    a.sub(center).divideScalar(Math.max(...size));
+    for(const f of [a.x,a.y,-a.z,b.x,b.y,-b.z]){out.writeInt16LE(Math.round(f*30000),off);off+=2}
+    int(c|(t<<24));
+  }
+  tris.forEach(int);faces+=tris.length/3;
+  fs.writeFileSync(path.join(folder,name+'.bytes'),out);
+}
+console.log(names.length,faces,names.join(' '));

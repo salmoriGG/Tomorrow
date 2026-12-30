@@ -1,0 +1,2400 @@
+12	1	1	blister	0	Pharmaceuticals	Ceftazidime (Originator)
+15	1	1	blister	0	Pharmaceuticals	Meropenem (Originator)
+24	1	1	blister	0	Pharmaceuticals	Tigecycline (Originator)
+26	1	1	blister	0	Pharmaceuticals	Levofloxacin (Originator)
+29	1	1	blister	0	Pharmaceuticals	Amikacin (Originator)
+30	1	1	blister	0	Pharmaceuticals	Streptomycin (Originator)
+31	1	1	blister	0	Pharmaceuticals	Vancomycin (Originator)
+37	1	1	blister	0	Pharmaceuticals	Compound Sulfamethoxazole (Originator)
+38	1	1	blister	0	Pharmaceuticals	Nitrofurantoin (Originator)
+45	1	1	blister	0	Pharmaceuticals	Itraconazole (Originator)
+47	1	1	blister	0	Pharmaceuticals	Amphotericin B (Originator)
+49	1	1	blister	0	Pharmaceuticals	Nystatin (Originator)
+50	1	1	blister	0	Pharmaceuticals	Aciclovir (Originator)
+52	1	1	blister	0	Pharmaceuticals	Oseltamivir (Originator)
+56	1	1	blister	0	Pharmaceuticals	Tenofovir (Originator)
+65	1	1	blister	0	Pharmaceuticals	Chloroquine (Originator)
+70	1	1	blister	0	Pharmaceuticals	Paracetamol Tablets
+73	1	1	blister	0	Pharmaceuticals	Diclofenac Sodium (Originator)
+75	1	1	blister	0	Pharmaceuticals	Celecoxib (Originator)
+76	1	1	blister	0	Pharmaceuticals	Ketorolac (Originator)
+77	1	1	blister	0	Pharmaceuticals	Tramadol (Originator)
+81	1	1	blister	0	Pharmaceuticals	Sufentanil (Originator)
+87	1	1	blister	0	Pharmaceuticals	Naltrexone (Originator)
+88	1	1	blister	0	Pharmaceuticals	Lidocaine (Originator)
+93	1	1	blister	0	Pharmaceuticals	Etomidate (Originator)
+94	1	1	blister	0	Pharmaceuticals	Midazolam (Originator)
+99	1	1	blister	0	Pharmaceuticals	Sodium Valproate (Originator)
+105	1	1	blister	0	Pharmaceuticals	Neostigmine (Originator)
+107	1	1	blister	0	Pharmaceuticals	Isoflurane (Originator)
+115	1	1	blister	0	Pharmaceuticals	Nitroglycerin (Originator)
+116	1	1	blister	0	Pharmaceuticals	Tranexamic Acid (Originator)
+130	1	1	blister	0	Pharmaceuticals	Activated Charcoal Powder
+137	1	1	blister	0	Pharmaceuticals	Insulin Pen Cartridge
+140	1	1	blister	0	Pharmaceuticals	Metformin (Originator)
+141	1	1	blister	0	Pharmaceuticals	Glimepiride (Originator)
+143	1	1	blister	0	Pharmaceuticals	Sitagliptin (Originator)
+149	1	1	blister	0	Pharmaceuticals	Enalapril (Originator)
+159	1	1	blister	0	Pharmaceuticals	Enoxaparin (Originator)
+160	1	1	blister	0	Pharmaceuticals	Clopidogrel (Originator)
+162	1	1	blister	0	Pharmaceuticals	Digoxin (Originator)
+163	1	1	blister	0	Pharmaceuticals	Salbutamol Aerosol (Originator)
+172	1	1	blister	0	Pharmaceuticals	Prednisone (Generic)
+173	1	1	blister	0	Pharmaceuticals	Hydrocortisone (Originator)
+174	1	1	blister	0	Pharmaceuticals	Methylprednisolone (Originator)
+178	1	1	blister	0	Pharmaceuticals	Omeprazole (Originator)
+193	1	1	blister	0	Pharmaceuticals	Sertraline (Originator)
+194	1	1	blister	0	Pharmaceuticals	Fluoxetine (Originator)
+201	1	1	blister	0	Pharmaceuticals	Vitamin B1 (Originator)
+205	1	1	bottle	0	Pharmaceuticals	Glucose Injection
+210	1	1	blister	0	Pharmaceuticals	BCG Vaccine (Originator)
+211	1	1	blister	0	Pharmaceuticals	Hepatitis B Vaccine (Originator)
+212	1	1	blister	0	Pharmaceuticals	Inactivated Poliovirus Vaccine (Originator)
+213	1	1	blister	0	Pharmaceuticals	Diphtheria-Tetanus-Pertussis Vaccine (Originator)
+214	1	1	blister	0	Pharmaceuticals	MMR Vaccine (Originator)
+230	1	2	firstAid	1	Medical devices	CAT Tourniquet
+233	1	2	firstAid	1	Medical devices	QuikClot Combat Gauze
+234	1	2	firstAid	1	Medical devices	Celox Hemostatic Granules
+235	1	2	firstAid	1	Medical devices	HyFin Vent Chest Seal
+236	1	2	firstAid	1	Medical devices	Israeli Emergency Bandage
+237	1	2	brace	1	Medical devices	SAM Splint
+238	1	2	firstAid	1	Medical devices	Pelvic Binder
+239	1	2	brace	1	Medical devices	Traction Splint
+240	1	2	firstAid	1	Medical devices	Cervical Collar
+241	1	2	firstAid	1	Medical devices	Spine Board
+242	1	2	firstAid	1	Medical devices	Scoop Stretcher
+243	1	1	firstAid	1	Medical devices	SKED Roll-Up Stretcher
+244	1	2	firstAid	1	Medical devices	Nasopharyngeal Airway
+245	1	2	firstAid	1	Medical devices	Oropharyngeal Airway
+247	1	2	pipe	1	Medical devices	Endotracheal Tube
+248	1	2	firstAid	1	Medical devices	Laryngoscope
+249	1	2	firstAid	1	Medical devices	Manual Resuscitator
+250	1	2	firstAid	1	Medical devices	Chest Decompression Needle
+251	1	2	firstAid	1	Medical devices	EZ-IO Intraosseous Infusion Device
+252	1	2	firstAid	1	Medical devices	Peripheral IV Catheter
+253	1	2	firstAid	1	Medical devices	Infusion Set
+254	1	2	firstAid	1	Medical devices	Blood Transfusion Set
+255	1	2	syringe	1	Medical devices	Disposable Syringe
+256	1	2	firstAid	1	Medical devices	Sterile Gauze
+257	1	2	firstAid	1	Medical devices	Elastic Bandage
+259	1	1	firstAid	1	Medical devices	Medical Tape
+260	1	2	firstAid	1	Medical devices	Silk Suture
+261	1	2	firstAid	1	Medical devices	Absorbable Suture
+262	1	2	stapler	1	Medical devices	Skin Stapler
+263	1	2	firstAid	1	Medical devices	Skin Staple Remover
+264	1	1	firstAid	1	Medical devices	Steri-Strip Skin Closure Tape
+265	1	2	firstAid	1	Medical devices	Medical Tissue Adhesive
+266	1	2	firstAid	1	Medical devices	Povidone-Iodine
+267	1	2	bottle	1	Medical devices	75% Medical Alcohol
+268	1	2	bottle	1	Medical devices	Chlorhexidine Disinfectant
+269	1	2	bottle	1	Medical devices	Hydrogen Peroxide Solution
+270	1	2	firstAid	1	Medical devices	Surgical Mask
+271	1	2	firstAid	1	Medical devices	N95 Respirator
+272	1	2	firstAid	1	Medical devices	Latex Gloves
+273	1	2	firstAid	1	Medical devices	Nitrile Gloves
+274	1	2	firstAid	1	Medical devices	Surgical Gown
+275	1	2	firstAid	1	Medical devices	Urinary Catheter
+276	1	2	pipe	1	Medical devices	Gastric Tube
+277	1	2	handbag	1	Medical devices	Drainage Bag
+278	1	1	bottle	1	Medical devices	Chest Drainage Bottle
+279	1	2	firstAid	1	Medical devices	Emergency Thermal Blanket
+280	1	2	firstAid	1	Medical devices	Ice Pack
+281	1	2	firstAid	1	Medical devices	Scalpel Handle No. 3
+282	1	2	firstAid	1	Medical devices	Scalpel Handle No. 4
+283	1	2	blade	1	Medical devices	Scalpel Blade No. 10
+284	1	2	blade	1	Medical devices	Scalpel Blade No. 11
+285	1	2	blade	1	Medical devices	Scalpel Blade No. 15
+286	1	2	firstAid	1	Medical devices	Mayo Scissors
+287	1	2	firstAid	1	Medical devices	Metzenbaum Scissors
+288	1	2	firstAid	1	Medical devices	Bandage Scissors
+289	1	2	firstAid	1	Medical devices	Needle Holder
+290	1	2	firstAid	1	Medical devices	Tissue Forceps
+291	1	2	firstAid	1	Medical devices	Non-Toothed Forceps
+292	1	2	firstAid	1	Medical devices	Mosquito Hemostatic Forceps
+293	1	2	firstAid	1	Medical devices	Kelly Hemostatic Forceps
+294	1	2	firstAid	1	Medical devices	Kocher Forceps
+295	1	2	firstAid	1	Medical devices	Allis Forceps
+296	1	2	firstAid	1	Medical devices	Towel Clamp
+298	1	2	firstAid	1	Medical devices	Thyroid Retractor
+299	1	2	firstAid	1	Medical devices	Army-Navy Retractor
+300	1	2	firstAid	1	Medical devices	Abdominal Self-Retaining Retractor
+301	1	2	firstAid	1	Medical devices	Rib Spreader
+302	1	2	firstAid	1	Medical devices	Rib shears
+303	1	2	firstAid	1	Medical devices	Bone rongeur
+304	1	2	firstAid	1	Medical devices	Bone saw
+305	1	2	weldRods	1	Medical devices	Wire saw
+306	1	2	firstAid	1	Medical devices	Bone chisel
+307	1	2	firstAid	1	Medical devices	Bone mallet
+308	1	2	firstAid	1	Medical devices	Curette
+309	1	2	firstAid	1	Medical devices	Surgical probe
+310	1	2	firstAid	1	Medical devices	Suction tip
+311	1	2	firstAid	1	Medical devices	Electrosurgical unit
+313	1	2	firstAid	1	Medical devices	Laparoscope
+314	1	2	firstAid	1	Medical devices	Insufflator
+315	1	2	firstAid	1	Medical devices	Arthroscope
+316	1	2	stapler	1	Medical devices	Gastrointestinal stapler
+317	1	2	firstAid	1	Medical devices	Vascular clamp
+319	1	2	firstAid	1	Medical devices	Dental elevator
+320	1	2	firstAid	1	Medical devices	Dental handpiece
+321	1	2	firstAid	1	Medical devices	Mercury sphygmomanometer
+322	2	3	monitor	1	Medical devices	Digital blood pressure monitor
+323	1	2	steth	1	Medical devices	3M Littmann stethoscope
+324	1	2	thermometer	1	Medical devices	Digital thermometer
+325	1	2	thermometer	1	Medical devices	Infrared forehead thermometer
+326	1	2	firstAid	1	Medical devices	Fingertip pulse oximeter
+327	1	2	firstAid	1	Medical devices	Blood glucose meter
+328	1	2	firstAid	1	Medical devices	Blood glucose test strips
+329	1	2	firstAid	1	Medical devices	Urinalysis test strips
+331	1	2	firstAid	1	Medical devices	Antigen test kit
+332	1	2	firstAid	1	Medical devices	Blood typing reagent
+333	1	2	firstAid	1	Medical devices	Electrocardiograph
+334	2	3	monitor	1	Medical devices	Multi-parameter patient monitor
+335	1	2	firstAid	1	Medical devices	Philips HeartStart defibrillator
+336	1	2	firstAid	1	Medical devices	Zoll AED Plus
+337	1	2	firstAid	1	Medical devices	Dräger Oxylog 3000 ventilator
+338	1	2	firstAid	1	Medical devices	Hamilton-T1 ventilator
+339	2	3	firstAid	1	Medical devices	Anesthesia machine
+340	1	2	firstAid	1	Medical devices	Oxygen concentrator
+341	1	2	gasCylinder	1	Medical devices	Medical oxygen cylinder
+342	2	3	pump	1	Medical devices	Infusion Pump
+343	2	3	syringe	1	Medical devices	Syringe pump
+344	1	2	firstAid	1	Medical devices	Suction unit
+345	1	2	firstAid	1	Medical devices	Steam sterilizer
+346	1	2	lamp	1	Medical devices	Ultraviolet disinfection lamp
+347	1	2	firstAid	1	Medical devices	Butterfly iQ portable ultrasound
+348	1	2	firstAid	1	Medical devices	GE Vscan ultrasound
+349	2	3	firstAid	1	Medical devices	Mobile X-ray machine
+350	2	3	firstAid	1	Medical devices	CT Scanner
+351	2	3	firstAid	1	Medical devices	MRI scanner
+352	2	3	firstAid	1	Medical devices	Abbott i-STAT blood gas analyzer
+353	2	3	firstAid	1	Medical devices	Automated biochemistry analyzer
+357	1	2	firstAid	1	Medical devices	ECMO system
+358	1	2	carbonSheet	1	Medical devices	Fiberoptic bronchoscope
+359	1	2	firstAid	1	Medical devices	Gastroscope
+360	1	2	firstAid	1	Medical devices	Ophthalmoscope
+361	1	2	firstAid	1	Medical devices	Otoscope
+362	1	2	firstAid	1	Medical devices	Reflex hammer
+363	1	2	lamp	1	Medical devices	Surgical light
+364	1	2	firstAid	1	Medical devices	Operating table
+365	1	2	firstAid	1	Medical devices	infant incubator
+366	2	3	monitor	1	Medical devices	fetal Doppler monitor
+367	1	2	firstAid	1	Medical devices	wheelchair
+368	1	2	firstAid	1	Medical devices	underarm crutches
+369	1	2	firstAid	1	Medical devices	forearm prosthesis
+370	1	2	firstAid	1	Medical devices	hearing aid
+371	1	1	ingot	2	Materials	Q195 steel
+372	1	1	ingot	2	Materials	Q235 steel
+398	1	1	ingot	2	Materials	HT250 gray cast iron
+399	1	1	ingot	2	Materials	QT450 ductile iron
+400	1	1	ingot	2	Materials	1060 pure aluminum
+401	1	1	ingot	2	Materials	2024 aluminum alloy
+402	1	1	ingot	2	Materials	5052 aluminum alloy
+406	1	1	ingot	2	Materials	T2 pure copper
+407	1	1	ingot	2	Materials	TU1 oxygen-free copper
+408	1	1	ingot	2	Materials	H62 brass
+409	1	1	ingot	2	Materials	H59 brass
+410	1	1	ding	2	Materials	QSn6.5-0.1 tin bronze
+411	1	1	ding	2	Materials	QBe2 beryllium bronze
+412	1	1	ingot	2	Materials	TA2 pure titanium
+415	1	1	ingot	2	Materials	N6 pure nickel
+416	1	1	ingot	2	Materials	Inconel 718
+417	1	1	ingot	2	Materials	Inconel 625
+418	1	1	ingot	2	Materials	Monel 400
+419	1	1	ingot	2	Materials	Hastelloy C276
+420	1	1	brickStack	2	Materials	YG8 cemented carbide
+421	1	1	weldRods	2	Materials	tungsten rod
+422	1	1	carbonSheet	2	Materials	molybdenum sheet
+423	1	1	ingot	2	Materials	zinc ingot
+424	1	1	ingot	2	Materials	lead ingot
+426	1	1	ingot	2	Materials	NdFeB Magnet (Neodymium Iron Boron Magnet)
+427	1	1	carbonSheet	2	Materials	PE (Polyethylene) Sheet
+434	1	1	weldRods	2	Materials	PA6 (Nylon 6) Rod
+435	1	1	ingot	2	Materials	PA66 (Nylon 66)
+439	1	1	carbonSheet	2	Materials	PI (Polyimide) Film
+442	1	1	ingot	2	Materials	NBR (Nitrile Butadiene Rubber)
+443	1	1	ingot	2	Materials	FKM (Fluoroelastomer) O-Ring
+444	1	1	ingot	2	Materials	EPDM (Ethylene Propylene Diene Monomer) Rubber
+446	1	1	ingot	2	Materials	CR (Chloroprene Rubber) / Neoprene
+448	1	1	ingot	2	Materials	Epoxy Resin E-44
+450	1	1	ingot	2	Materials	Unsaturated Polyester Resin
+452	1	1	carbonSheet	2	Materials	T300 Carbon Fiber
+454	1	1	carbonSheet	2	Materials	E-Glass Fiberglass Cloth
+457	1	1	carbonSheet	2	Materials	Ceramic Fiber Blanket
+458	1	1	ingot	2	Materials	Rock Wool
+460	1	1	carbonSheet	2	Materials	Graphite Plate
+461	1	1	ingot	2	Materials	Mica Board
+462	1	1	vase	2	Materials	Alumina Ceramic
+465	1	1	ingot	2	Materials	Sulfuric Acid
+472	1	1	ingot	2	Materials	Sodium Hydroxide
+474	1	1	bottle	2	Materials	Ammonia Water (Ammonia Solution)
+475	1	1	ingot	2	Materials	Sodium Carbonate (Soda Ash)
+476	1	1	ingot	2	Materials	Sodium Hypochlorite
+480	1	1	ingot	2	Materials	Methanol
+481	1	1	ingot	2	Materials	Isopropanol (IPA)
+483	1	1	ingot	2	Materials	Methyl Ethyl Ketone (MEK)
+484	1	1	ingot	2	Materials	Toluene
+485	1	1	ingot	2	Materials	Xylene
+487	1	1	ingot	2	Materials	Ethylene Glycol (MEG)
+489	1	1	bottle	2	Materials	Liquid Nitrogen
+490	1	1	bottle	2	Materials	Liquid Oxygen
+491	1	1	gasCylinder	2	Materials	Argon Gas Cylinder
+496	1	1	ingot	2	Materials	Silica Gel Desiccant
+497	1	1	ingot	2	Materials	Molecular Sieve
+498	1	1	ingot	2	Materials	Activated Carbon
+499	1	1	ingot	2	Materials	Ion Exchange Resin
+500	1	1	ingot	2	Materials	Reverse Osmosis Membrane
+501	1	1	bottle	2	Materials	L-HM46 Hydraulic Oil
+505	1	1	ingot	2	Materials	DOT4 Brake Fluid
+506	1	1	ingot	2	Materials	No.2 Lithium Base Grease
+512	1	1	ingot	2	Materials	704 Silicone Rubber Sealant
+515	1	1	ingot	2	Materials	J422 Carbon Steel Covered Electrode
+521	1	1	weldRods	2	Materials	ER50-6 Welding Wire
+525	1	1	weldRods	2	Materials	HS201 Copper Alloy Welding Rod
+527	1	1	weldRods	2	Materials	Aluminothermic Welding Powder
+531	1	1	grindingWheel	2	Materials	Abrasive Cutting Disc
+533	1	1	blade	2	Materials	Diamond Saw Blade
+534	1	1	ingot	2	Materials	Silicon Carbide Sandpaper
+536	1	1	weldRods	2	Materials	Wire Wheel Brush
+538	2	3	ingot	2	Materials	Twist Drill Bit
+539	1	1	ingot	2	Materials	Tap and Die Set
+540	1	1	ingot	2	Materials	Carbide End Mill
+541	1	1	ingot	2	Materials	CNMG120408 Carbide Turning Insert
+542	1	1	bearing	2	Materials	Deep Groove Ball Bearing
+546	1	1	ingot	2	Materials	Hex Head Bolt
+548	1	1	ingot	2	Materials	Washer
+550	1	1	faucet	2	Materials	Ball Valve
+555	1	1	ingot	2	Materials	O-ring
+556	1	1	ingot	2	Materials	V-belt
+558	1	1	gearMesh	2	Materials	Gear
+559	1	1	ingot	2	Materials	Coupling
+561	1	1	ingot	2	Materials	Linear Guide
+562	3	4	machine	3	Machinery	CA6140 conventional lathe
+563	3	4	machine	3	Machinery	C620 lathe
+564	3	4	machine	3	Machinery	X6132 horizontal milling machine
+565	3	4	machine	3	Machinery	X5032 vertical milling machine
+566	3	4	machine	3	Machinery	M7130 surface grinder
+567	3	4	machine	3	Machinery	Z3050 radial drilling machine
+568	3	4	machine	3	Machinery	Z516 bench drilling machine
+569	3	4	machine	3	Machinery	B6065 shaper
+570	3	4	machine	3	Machinery	Haas VF-2 machining center
+571	3	4	machine	3	Machinery	FANUC 0i-MF CNC system
+572	3	4	machine	3	Machinery	Siemens SINUMERIK 828D CNC system
+573	2	3	weldRods	3	Machinery	Wire EDM machine
+574	3	4	machine	3	Machinery	Die-sinking EDM machine
+575	2	3	laserCutter	3	Machinery	Fiber laser cutting machine
+576	2	3	laserCutter	3	Machinery	Plasma cutting machine
+577	2	3	laserCutter	3	Machinery	Waterjet cutting machine
+578	3	4	machine	3	Machinery	Hydraulic shearing machine
+579	3	4	machine	3	Machinery	CNC press brake
+580	3	4	machine	3	Machinery	Plate rolling machine
+581	3	4	machine	3	Machinery	Tube bending machine
+582	3	4	machine	3	Machinery	J23-40 punch press
+583	3	4	machine	3	Machinery	Hydraulic press
+584	3	4	machine	3	Machinery	Pneumatic forging hammer
+585	3	4	machine	3	Machinery	Medium-frequency induction furnace
+586	3	4	machine	3	Machinery	Box-type resistance furnace
+587	2	3	bottle	3	Machinery	Injection Molding Machine
+588	3	4	machine	3	Machinery	Single-screw extruder
+589	2	3	weldRods	3	Machinery	Wire drawing machine
+590	3	4	machine	3	Machinery	Thread rolling machine
+591	3	4	machine	3	Machinery	Belt sander
+594	2	3	printer3d	3	Machinery	Bambu Lab X1C 3D printer
+595	2	3	printer3d	3	Machinery	Prusa MK4 3D printer
+596	2	3	printer3d	3	Machinery	Formlabs Form 4 resin 3D printer
+597	1	2	pump	3	Machinery	Y series three-phase asynchronous motor
+598	1	2	pump	3	Machinery	Servo Motor
+599	1	2	pump	3	Machinery	Stepper motor
+600	1	2	gearMesh	3	Machinery	Worm gear reducer
+601	1	2	gearMesh	3	Machinery	Planetary gearbox
+602	3	4	machine	3	Machinery	ABB ACS580 variable frequency drive
+603	3	4	machine	3	Machinery	Siemens S7-1200 PLC
+604	3	4	machine	3	Machinery	Mitsubishi FX5U PLC
+605	2	3	compressor	3	Machinery	Piston air compressor
+606	2	3	compressor	3	Machinery	Atlas Copco screw air compressor
+607	2	3	pump	3	Machinery	Centrifugal water pump
+608	2	3	pump	3	Machinery	Submersible pump
+611	3	4	machine	3	Machinery	Roots blower
+613	3	4	machine	3	Machinery	Honda EU2200i generator
+614	3	4	machine	3	Machinery	Cummins diesel generator set
+615	3	4	machine	3	Machinery	Siemens gas turbine
+616	1	2	ore	3	Machinery	Coal-fired steam boiler
+617	1	1	transformer	3	Machinery	Oil-immersed transformer
+618	3	4	machine	3	Machinery	Electric chain hoist
+619	3	4	machine	3	Machinery	Hand Chain Hoist (Chain Block)
+620	3	4	machine	3	Machinery	Hydraulic Jack
+621	3	4	machine	3	Machinery	Manual Hydraulic Pallet Truck
+622	3	4	machine	3	Machinery	Toyota 8FG Forklift
+623	3	4	machine	3	Machinery	Overhead Travelling Crane (Bridge Crane)
+624	3	4	machine	3	Machinery	Winch (Hoist)
+625	1	2	conveyor	3	Machinery	Belt Conveyor
+626	3	4	machine	3	Machinery	Bucket Elevator
+627	3	4	machine	3	Machinery	Caterpillar 320 Excavator
+628	3	4	machine	3	Machinery	Komatsu PC200 Excavator
+629	3	4	machine	3	Machinery	Wheel Loader
+630	3	4	machine	3	Machinery	Bulldozer
+631	1	2	brickStack	3	Machinery	Concrete Mixer
+632	3	4	machine	3	Machinery	Diesel Pile Driver
+633	3	4	machine	3	Machinery	Roadheader
+634	3	4	machine	3	Machinery	Rock Drill
+635	3	4	machine	3	Machinery	Bosch GSB 13 RE Impact Drill
+636	3	4	machine	3	Machinery	Makita DHP486 Cordless Hammer Drill Driver
+637	3	4	machine	3	Machinery	DeWalt DCD796 Cordless Drill Driver
+638	3	4	machine	3	Machinery	Hilti TE 30 Rotary Hammer
+639	3	4	machine	3	Machinery	Makita GA5030 Angle Grinder
+640	3	4	machine	3	Machinery	STIHL MS 180 Chainsaw
+641	3	4	machine	3	Machinery	Circular Saw
+642	3	4	machine	3	Machinery	Jigsaw
+643	3	4	machine	3	Machinery	Heat Gun
+644	2	3	weldRods	3	Machinery	Butt Fusion Welding Machine
+645	2	3	weldRods	3	Machinery	Riland ZX7-250 Welding Machine
+648	3	4	machine	3	Machinery	Oxy-Acetylene Cutting Torch
+649	3	4	machine	3	Machinery	SATA Socket Set
+650	3	4	machine	3	Machinery	Adjustable Wrench
+651	3	4	machine	3	Machinery	Torque Wrench
+652	3	4	machine	3	Machinery	Hex Key (Allen Wrench)
+653	1	2	pipe	3	Machinery	Pipe Wrench
+654	3	4	machine	3	Machinery	Locking Pliers (Vise-Grip)
+655	3	4	machine	3	Machinery	Hydraulic Crimping Tool
+656	3	4	machine	3	Machinery	Bench Vise
+657	3	4	machine	3	Machinery	Anvil
+658	3	4	machine	3	Machinery	Pry Bar (Crowbar)
+659	3	4	machine	3	Machinery	Vernier Caliper
+660	3	4	machine	3	Machinery	Outside Micrometer
+661	3	4	machine	3	Machinery	Dial Indicator
+662	3	4	machine	3	Machinery	Feeler Gauge
+663	3	4	machine	3	Machinery	Gauge Block
+664	3	4	machine	3	Machinery	Spirit Level
+665	3	4	machine	3	Machinery	Leica DISTO Laser Distance Meter
+666	3	4	machine	3	Machinery	Total Station
+667	3	4	machine	3	Machinery	Optical Level
+668	3	4	machine	3	Machinery	Theodolite
+669	3	4	machine	3	Machinery	Fluke 17B+ Multimeter
+670	3	4	machine	3	Machinery	Fluke 376 Clamp Meter
+671	3	4	machine	3	Machinery	Megohmmeter (Insulation Tester)
+672	2	3	monitor	3	Machinery	RIGOL DS1054Z Oscilloscope
+673	3	4	machine	3	Machinery	FLIR E8 Thermal Imager
+674	3	4	machine	3	Machinery	Ultrasonic Thickness Gauge
+675	1	2	sensor	3	Machinery	Ultrasonic Flaw Detector
+676	3	4	machine	3	Machinery	Leeb Hardness Tester
+677	3	4	machine	3	Machinery	Rockwell Hardness Tester
+678	1	1	sensor	3	Machinery	Four-in-One Gas Detector
+679	3	4	machine	3	Machinery	Geiger counter
+680	3	4	machine	3	Machinery	pH meter
+682	3	4	machine	3	Machinery	Analytical balance
+683	3	4	machine	3	Machinery	Bench scale
+684	3	4	machine	3	Machinery	Pressure gauge
+685	3	4	machine	3	Machinery	Thermocouple
+687	1	2	pcb	4	Electronics	Raspberry Pi 4B
+688	1	2	pcb	4	Electronics	Raspberry Pi 5
+689	1	2	pcb	4	Electronics	Raspberry Pi Zero 2 W
+690	1	2	pcb	4	Electronics	Arduino Uno R3
+691	1	2	pcb	4	Electronics	Arduino Mega 2560
+692	1	2	pcb	4	Electronics	ESP32-DevKitC
+693	1	2	pcb	4	Electronics	ESP8266 NodeMCU
+694	1	2	pcb	4	Electronics	STM32F103C8T6
+695	1	2	pcb	4	Electronics	STM32F407VGT6
+696	1	2	pcb	4	Electronics	ATmega328P
+697	1	2	pcb	4	Electronics	RP2040
+698	1	2	pcb	4	Electronics	NVIDIA Jetson Orin Nano
+699	1	2	pcb	4	Electronics	Jetson AGX Orin
+700	1	2	pcb	4	Electronics	Google Coral USB Accelerator
+701	1	2	pcb	4	Electronics	GeForce GTX 1080 Ti
+702	1	2	pcb	4	Electronics	GeForce GTX 1660 Super
+703	1	2	pcb	4	Electronics	GeForce RTX 3060
+704	1	2	pcb	4	Electronics	GeForce RTX 3090
+707	1	2	pcb	4	Electronics	Radeon RX 6800 XT
+708	1	2	pcb	4	Electronics	Radeon RX 7900 XTX
+709	1	2	pcb	4	Electronics	Tesla V100
+710	1	2	pcb	4	Electronics	NVIDIA A100
+711	1	2	pcb	4	Electronics	NVIDIA H100
+712	1	2	pcb	4	Electronics	NVIDIA L40S
+713	1	2	pcb	4	Electronics	AMD Instinct MI300X
+714	1	2	pcb	4	Electronics	Intel Core i3-12100F
+715	1	2	pcb	4	Electronics	Intel Core i5-12400F
+716	1	2	pcb	4	Electronics	Intel Core i7-13700K
+717	1	2	pcb	4	Electronics	Intel Core i9-14900K
+718	1	2	pcb	4	Electronics	AMD Ryzen 5 5600
+719	1	2	pcb	4	Electronics	AMD Ryzen 7 7800X3D
+720	1	2	pcb	4	Electronics	AMD Ryzen 9 7950X
+721	1	2	pcb	4	Electronics	AMD EPYC 7763
+722	1	2	pcb	4	Electronics	AMD EPYC 9654
+723	1	2	pcb	4	Electronics	Intel Xeon Gold 6338
+724	1	2	pcb	4	Electronics	Intel Xeon Platinum 8480+
+725	1	2	laptop	4	Electronics	Apple MacBook Air M2
+726	1	2	pcb	4	Electronics	ThinkPad X1 Carbon
+727	1	2	pcb	4	Electronics	Panasonic Toughbook 40
+729	1	2	pcb	4	Electronics	HPE ProLiant DL380
+730	1	2	pcb	4	Electronics	Synology DS923+
+731	1	2	pcb	4	Electronics	Kingston DDR4 memory
+732	1	2	pcb	4	Electronics	Samsung DDR5 memory
+733	1	2	pcb	4	Electronics	Samsung 990 PRO SSD
+734	1	2	pcb	4	Electronics	WD_BLACK SN850X NVMe SSD
+735	1	2	pcb	4	Electronics	Seagate IronWolf HDD
+737	1	1	pcb	4	Electronics	LTO-9 tape
+738	1	2	pcb	4	Electronics	SanDisk USB flash drive
+739	1	2	pcb	4	Electronics	Corsair RM850x Power Supply
+740	1	2	pcb	4	Electronics	APC UPS Uninterruptible Power Supply
+741	1	2	pcb	4	Electronics	Baofeng UV-5R Two-Way Radio
+742	1	2	pcb	4	Electronics	Motorola GP328D Portable Radio
+743	1	2	pcb	4	Electronics	Hytera PD780 Portable Radio
+744	1	2	pcb	4	Electronics	Yaesu FT-891 HF Transceiver
+745	1	2	pcb	4	Electronics	Icom IC-7300 HF Transceiver
+747	1	2	pcb	4	Electronics	RTL-SDR Receiver
+748	2	3	satellite	4	Electronics	Iridium 9575 Satellite Phone
+749	2	3	satellite	4	Electronics	Thuraya XT-LITE Satellite Phone
+750	1	2	pcb	4	Electronics	Starlink Terminal
+751	1	2	pcb	4	Electronics	Garmin eTrex 32x Handheld GPS
+752	2	3	satellite	4	Electronics	Garmin inReach Mini 2 Satellite Communicator
+753	1	2	pcb	4	Electronics	Meshtastic LoRa Node
+754	1	2	pcb	4	Electronics	Cisco Catalyst 9200 Switch
+755	1	2	pcb	4	Electronics	Huawei S5735 Switch
+756	1	2	pcb	4	Electronics	MikroTik hEX Router
+757	1	2	pcb	4	Electronics	Ubiquiti UniFi Access Point
+758	1	2	carbonSheet	4	Electronics	Single-Mode Fiber Patch Cord
+759	1	1	pcb	4	Electronics	Cat6A Ethernet Cable
+760	1	2	carbonSheet	4	Electronics	Optical Fiber Fusion Splicer
+761	2	3	pcb	4	Electronics	DJI Mavic 3E Drone
+762	2	3	pcb	4	Electronics	DJI Matrice 350 RTK Drone
+763	2	3	cameraProp	4	Electronics	GoPro HERO12 Action Camera
+764	2	3	cameraProp	4	Electronics	Hikvision Network Camera
+765	2	3	cameraProp	4	Electronics	Reolink Solar-Powered Camera
+766	1	2	sensor	4	Electronics	HC-SR501 PIR Motion Sensor
+767	1	2	sensor	4	Electronics	HC-SR04 Ultrasonic Sensor Module
+768	1	2	sensor	4	Electronics	DHT22 Temperature and Humidity Sensor
+769	1	2	pcb	4	Electronics	MPU6050 Gyroscope and Accelerometer
+770	1	2	pcb	4	Electronics	NEO-6M GPS Module
+771	2	3	pcb	4	Electronics	RPLIDAR A1 Laser Scanner
+773	1	2	pcb	4	Electronics	Amazon Kindle E-Reader
+774	1	1	pcb	4	Electronics	1/4W Metal Film Resistor
+775	1	2	pcb	4	Electronics	Electrolytic Capacitor
+776	1	2	vase	4	Electronics	MLCC Ceramic Capacitor
+777	1	2	pcb	4	Electronics	Tantalum Capacitor
+778	1	2	pcb	4	Electronics	Axial Lead Inductor
+779	1	2	pcb	4	Electronics	1N4007 Rectifier Diode
+780	1	2	pcb	4	Electronics	1N5819 Schottky Diode
+781	1	2	pcb	4	Electronics	2N2222 NPN Transistor
+782	1	2	pcb	4	Electronics	S8050 NPN Transistor
+783	1	2	pcb	4	Electronics	IRF540N Power MOSFET
+784	1	2	pcb	4	Electronics	IGBT Module
+785	1	2	pcb	4	Electronics	LM7805 Voltage Regulator
+786	1	2	pcb	4	Electronics	LM317 Adjustable Voltage Regulator
+787	1	2	pcb	4	Electronics	NE555 Timer IC
+788	1	2	pcb	4	Electronics	LM358 Operational Amplifier
+789	1	2	pcb	4	Electronics	74HC595 Shift Register
+790	1	2	pcb	4	Electronics	SRD-05VDC Relay
+791	1	2	pcb	4	Electronics	Fuse
+792	1	2	pcb	4	Electronics	Miniature Circuit Breaker
+793	1	2	pcb	4	Electronics	Residual Current Device
+794	1	2	bread	4	Electronics	Breadboard
+795	1	2	pcb	4	Electronics	Perfboard
+796	1	2	pcb	4	Electronics	Copper-Clad Laminate
+797	1	2	battery	4	Electronics	Samsung INR18650-30Q Battery Cell
+798	1	2	battery	4	Electronics	Panasonic NCR18650B Battery Cell
+799	1	2	battery	4	Electronics	Molicel P45B Lithium-Ion Battery Cell
+801	1	2	battery	4	Electronics	12V Lead-Acid Battery
+802	1	2	battery	4	Electronics	Eneloop AA Ni-MH Rechargeable Battery
+803	1	2	battery	4	Electronics	Nanfu Alkaline Battery
+806	1	2	solarPanel	4	Electronics	Monocrystalline Silicon Solar Panel
+807	1	2	plc	4	Electronics	MPPT Solar Charge Controller
+808	1	2	pcb	4	Electronics	Pure Sine Wave Inverter
+809	1	2	pcb	4	Electronics	EcoFlow DELTA 2 Portable Power Station
+810	1	2	battery	4	Electronics	18650 Battery Charger
+811	1	2	battery	4	Electronics	Lithium Battery Protection Board (BMS)
+812	1	1	seedBag	5	Agriculture	Rice Seed
+813	1	1	seedBag	5	Agriculture	Winter Wheat Seed
+814	1	1	seedBag	5	Agriculture	Spring Wheat Seed
+815	1	1	seedBag	5	Agriculture	Barley Seed
+816	1	1	seedBag	5	Agriculture	Highland Barley Seed
+817	1	1	seedBag	5	Agriculture	Oat Seed
+818	1	1	seedBag	5	Agriculture	Rye Seed
+819	1	1	seedBag	5	Agriculture	Buckwheat Seed
+820	1	1	seedBag	5	Agriculture	Quinoa Seed
+821	1	1	seedBag	5	Agriculture	Maize (Corn) Seed
+822	1	1	seedBag	5	Agriculture	Sorghum Seed
+823	1	1	seedBag	5	Agriculture	Foxtail Millet Seed
+824	1	1	seedBag	5	Agriculture	Proso Millet Seed
+825	1	1	seedBag	5	Agriculture	Soybean Seed
+826	1	1	seedBag	5	Agriculture	Mung Bean Seed
+827	1	1	seedBag	5	Agriculture	Adzuki Bean Seed
+828	1	1	seedBag	5	Agriculture	Broad Bean (Faba Bean) Seed
+829	1	1	seedBag	5	Agriculture	Pea Seed
+830	1	1	seedBag	5	Agriculture	Chickpea Seed
+831	1	1	seedBag	5	Agriculture	Lentil Seed
+832	1	1	seedBag	5	Agriculture	Peanut Seed
+833	1	1	seedBag	5	Agriculture	Rapeseed Seed
+834	1	1	seedBag	5	Agriculture	Sunflower Seed
+835	1	1	seedBag	5	Agriculture	Sesame Seed
+836	1	1	seedBag	5	Agriculture	Oil Flax Seed
+837	1	1	seedBag	5	Agriculture	Cotton Seed
+840	1	1	seedBag	5	Agriculture	Sugarcane Seed Cane
+846	1	1	seedBag	5	Agriculture	Potato Seed Tuber
+847	1	2	seedBag	5	Agriculture	Sweet Potato Seedling
+854	1	1	seedBag	5	Agriculture	Tomato Seed
+859	1	2	pump	5	Agriculture	Pumpkin
+860	1	2	seedBag	5	Agriculture	Wax Gourd
+861	1	2	seedBag	5	Agriculture	Luffa
+863	1	2	seedBag	5	Agriculture	Zucchini
+864	1	2	seedBag	5	Agriculture	Watermelon
+865	1	2	seedBag	5	Agriculture	Melon
+866	1	2	seedBag	5	Agriculture	Chinese Cabbage
+867	1	2	seedBag	5	Agriculture	Pak Choi
+869	1	2	seedBag	5	Agriculture	Cauliflower
+870	1	2	seedBag	5	Agriculture	Broccoli
+871	1	2	seedBag	5	Agriculture	Spinach
+872	1	2	seedBag	5	Agriculture	Lettuce
+873	1	2	seedBag	5	Agriculture	Celery
+874	1	2	seedBag	5	Agriculture	Chinese Chives
+875	1	2	seedBag	5	Agriculture	Welsh Onion
+876	1	2	seedBag	5	Agriculture	Onion
+877	1	2	seedBag	5	Agriculture	Garlic
+878	1	2	seedBag	5	Agriculture	Ginger
+879	1	2	seedBag	5	Agriculture	Daikon Radish
+880	1	2	seedBag	5	Agriculture	Carrot
+881	1	2	seedBag	5	Agriculture	Turnip
+882	1	2	seedBag	5	Agriculture	Snap Bean
+883	1	2	seedBag	5	Agriculture	Cowpea
+884	1	2	seedBag	5	Agriculture	Okra
+885	1	2	seedBag	5	Agriculture	Lotus Root
+886	1	2	seedBag	5	Agriculture	Shiitake Mushroom Spawn
+889	1	2	seedBag	5	Agriculture	Strawberry
+890	1	2	pottedPlant	5	Agriculture	Apple Sapling
+896	1	2	seedBag	5	Agriculture	Grapevine Seedling
+902	1	2	seedBag	5	Agriculture	Ginseng
+903	1	2	seedBag	5	Agriculture	Notoginseng
+904	1	2	seedBag	5	Agriculture	Licorice
+905	1	2	seedBag	5	Agriculture	Astragalus
+906	1	2	seedBag	5	Agriculture	Chinese Angelica
+908	1	2	bottle	5	Agriculture	Honeysuckle
+909	1	2	seedBag	5	Agriculture	Mint
+910	1	2	seedBag	5	Agriculture	Aloe
+911	1	2	seedBag	5	Agriculture	Sweet Wormwood
+912	1	2	seedBag	5	Agriculture	Chamomile
+913	1	2	seedBag	5	Agriculture	Echinacea
+914	1	2	seedBag	5	Agriculture	Holstein Dairy Cow
+915	1	2	seedBag	5	Agriculture	Simmental Cattle
+917	1	1	seedBag	5	Agriculture	Water Buffalo
+918	1	2	seedBag	5	Agriculture	Duroc Pig
+921	1	2	seedBag	5	Agriculture	Boer goat
+923	1	2	seedBag	5	Agriculture	Small-tailed Han sheep
+925	1	2	seedBag	5	Agriculture	Mongolian horse
+926	1	2	seedBag	5	Agriculture	Mule
+927	1	2	seedBag	5	Agriculture	Donkey
+928	1	2	seedBag	5	Agriculture	New Zealand White rabbit
+929	1	2	seedBag	5	Agriculture	Leghorn chicken
+930	1	2	seedBag	5	Agriculture	Rhode Island Red chicken
+932	1	2	seedBag	5	Agriculture	Peking duck
+934	1	2	seedBag	5	Agriculture	Lion-head goose
+935	1	2	seedBag	5	Agriculture	Turkey
+936	1	2	seedBag	5	Agriculture	Quail
+937	1	2	seedBag	5	Agriculture	Meat pigeon
+938	1	2	bottle	5	Agriculture	Italian honeybee
+939	1	2	bottle	5	Agriculture	Chinese honeybee
+940	1	2	seedBag	5	Agriculture	Silkworm
+941	1	2	seedBag	5	Agriculture	Grass carp fry
+946	1	2	seedBag	5	Agriculture	Red swamp crayfish
+947	1	2	seedBag	5	Agriculture	German Shepherd Dog
+948	1	2	seedBag	5	Agriculture	Border Collie
+949	1	2	seedBag	5	Agriculture	Urea
+950	1	2	seedBag	5	Agriculture	Diammonium phosphate (DAP)
+951	1	2	seedBag	5	Agriculture	Calcium superphosphate
+952	1	2	seedBag	5	Agriculture	Potassium chloride fertilizer
+953	1	2	seedBag	5	Agriculture	Potassium sulfate
+956	1	2	seedBag	5	Agriculture	Composted manure
+957	1	2	seedBag	5	Agriculture	Vermicompost
+958	1	2	seedBag	5	Agriculture	Quicklime
+959	1	1	seedBag	5	Agriculture	Sulfur powder
+960	1	2	seedBag	5	Agriculture	Bordeaux mixture
+961	1	2	seedBag	5	Agriculture	Bacillus thuringiensis (Bt)
+964	1	2	seedBag	5	Agriculture	Carbendazim
+966	1	2	seedBag	5	Agriculture	Glyphosate
+969	1	1	carbonSheet	5	Agriculture	Agricultural mulch film
+971	1	1	seedBag	5	Agriculture	Drip irrigation tape
+972	1	2	seedBag	5	Agriculture	Sprinkler head
+973	1	2	seedBag	5	Agriculture	Knapsack sprayer
+974	2	3	seedBag	5	Agriculture	DJI T50 agricultural drone
+975	2	3	seedBag	5	Agriculture	Dongfanghong tractor
+977	2	3	seedBag	5	Agriculture	Kubota harvester
+978	1	1	seedBag	5	Agriculture	Rice transplanter
+980	1	2	seedBag	5	Agriculture	Rotary Tiller
+982	1	2	seedBag	5	Agriculture	Thresher
+983	2	3	seedBag	5	Agriculture	Rice Milling Machine
+984	1	1	seedBag	5	Agriculture	Flour Mill
+985	1	1	seedBag	5	Agriculture	Oil Press
+987	1	2	seedBag	5	Agriculture	Egg Incubator
+989	1	2	seedBag	5	Agriculture	Hoe
+990	1	2	seedBag	5	Agriculture	Shovel
+991	1	2	seedBag	5	Agriculture	Garden Rake
+993	1	2	seedBag	5	Agriculture	Pruning Shears
+994	1	2	seedBag	5	Agriculture	Grafting Knife
+995	2	3	microscope	6	Laboratory	Optical Microscope
+996	2	3	microscope	6	Laboratory	Stereo Microscope
+997	2	3	microscope	6	Laboratory	Fluorescence Microscope
+998	2	3	engine	6	Laboratory	Transmission Electron Microscope (TEM)
+1000	1	2	pipe	6	Laboratory	Eppendorf Pipette
+1001	1	2	pipe	6	Laboratory	Gilson Pipetman Pipette
+1002	2	3	microscope	6	Laboratory	Benchtop High-Speed Centrifuge
+1003	1	2	microscope	6	Laboratory	Ultracentrifuge
+1004	1	2	microscope	6	Laboratory	Bio-Rad T100 Thermal Cycler
+1005	1	2	microscope	6	Laboratory	ABI 7500 Real-Time PCR System
+1006	1	1	microscope	6	Laboratory	Gel Electrophoresis System
+1007	1	1	microscope	6	Laboratory	Gel Imaging System
+1008	1	2	microscope	6	Laboratory	Illumina MiSeq Sequencer
+1009	1	2	microscope	6	Laboratory	Illumina NovaSeq X Sequencer
+1010	1	2	microscope	6	Laboratory	Oxford Nanopore MinION
+1011	1	2	microscope	6	Laboratory	NanoDrop Spectrophotometer
+1012	1	2	microscope	6	Laboratory	Microplate Reader
+1013	1	2	microscope	6	Laboratory	Flow Cytometer
+1014	1	2	bottle	6	Laboratory	High-Performance Liquid Chromatograph (HPLC)
+1015	1	1	microscope	6	Laboratory	Gas Chromatography-Mass Spectrometer (GC-MS)
+1016	1	2	microscope	6	Laboratory	MALDI-TOF Mass Spectrometer
+1017	1	2	microscope	6	Laboratory	CO2 Incubator
+1018	1	2	microscope	6	Laboratory	Constant-Temperature Shaker
+1019	1	2	microscope	6	Laboratory	Class II A2 Biosafety Cabinet
+1020	1	2	microscope	6	Laboratory	Clean Bench
+1021	1	2	microscope	6	Laboratory	Autoclave
+1022	1	2	microscope	6	Laboratory	−80 °C Ultra-Low Temperature Freezer
+1023	1	2	bottle	6	Laboratory	Liquid Nitrogen Tank
+1024	1	2	microscope	6	Laboratory	Freeze Dryer (Lyophilizer)
+1025	1	2	bioreactor	6	Laboratory	Bioreactor
+1026	1	2	bioreactor	6	Laboratory	Fermenter / Bioreactor
+1028	1	2	microscope	6	Laboratory	Ultrasonic Homogenizer
+1029	1	2	microscope	6	Laboratory	Magnetic Stirrer
+1030	1	2	microscope	6	Laboratory	Vortex Mixer
+1031	1	1	microscope	6	Laboratory	Water Bath
+1032	1	2	microscope	6	Laboratory	Electronic Balance
+1034	1	2	microscope	6	Laboratory	DNA Synthesizer
+1035	1	2	microscope	6	Laboratory	Taq DNA Polymerase
+1036	1	2	microscope	6	Laboratory	Reverse Transcriptase
+1037	1	2	microscope	6	Laboratory	T4 DNA Ligase
+1038	1	2	microscope	6	Laboratory	EcoRI Restriction Enzyme
+1039	1	2	microscope	6	Laboratory	BamHI Restriction Enzyme
+1041	1	2	microscope	6	Laboratory	CRISPR-Cas9 Protein
+1042	1	2	microscope	6	Laboratory	Guide RNA (gRNA)
+1043	1	2	microscope	6	Laboratory	Primer
+1044	1	2	microscope	6	Laboratory	dNTP Mix
+1045	1	2	microscope	6	Laboratory	Proteinase K
+1046	1	2	microscope	6	Laboratory	Trypsin
+1047	1	2	microscope	6	Laboratory	Lysozyme
+1048	1	2	microscope	6	Laboratory	DNA Extraction Kit
+1049	1	2	microscope	6	Laboratory	RNA Extraction Kit
+1050	1	2	microscope	6	Laboratory	pUC19 Plasmid
+1051	1	2	microscope	6	Laboratory	pBR322 Plasmid
+1052	1	2	microscope	6	Laboratory	E. coli DH5α
+1053	1	2	microscope	6	Laboratory	E. coli BL21
+1054	1	2	microscope	6	Laboratory	Saccharomyces cerevisiae
+1055	1	2	microscope	6	Laboratory	Pichia pastoris
+1056	1	2	microscope	6	Laboratory	HeLa Cell Line
+1057	1	2	microscope	6	Laboratory	CHO Cell Line
+1059	1	2	microscope	6	Laboratory	DMEM Medium
+1060	1	2	microscope	6	Laboratory	RPMI 1640 Medium
+1061	1	2	microscope	6	Laboratory	Fetal Bovine Serum (FBS)
+1063	1	2	microscope	6	Laboratory	Agarose
+1064	1	1	microscope	6	Laboratory	Agar Powder
+1065	1	2	microscope	6	Laboratory	PBS Buffer
+1066	1	2	microscope	6	Laboratory	Tris Base
+1067	1	2	microscope	6	Laboratory	EDTA
+1068	1	2	microscope	6	Laboratory	SDS
+1069	1	2	microscope	6	Laboratory	Acrylamide
+1070	1	2	microscope	6	Laboratory	Coomassie Brilliant Blue
+1071	1	2	microscope	6	Laboratory	Gram Stain Kit
+1072	1	2	petri	6	Laboratory	Petri Dish
+1073	2	3	pipe	6	Laboratory	Centrifuge Tube
+1074	1	2	pipe	6	Laboratory	Pipette Tip
+1075	1	2	carbonSheet	6	Laboratory	96-Well Plate
+1076	1	2	microscope	6	Laboratory	PCR 8-Strip Tubes
+1077	1	2	microscope	6	Laboratory	Cryovial
+1078	1	2	microscope	6	Laboratory	0.22 μm Filter Membrane
+1079	2	3	microscope	6	Laboratory	Microscope Slide
+1080	1	2	microscope	6	Laboratory	Coverslip
+1081	1	2	microscope	6	Laboratory	Conical Flask
+1082	1	2	gasCylinder	6	Laboratory	Measuring Cylinder
+1083	1	2	microscope	6	Laboratory	Beaker
+1084	1	2	microscope	6	Laboratory	Monoclonal Antibody (Originator)
+1086	1	2	microscope	6	Laboratory	Colloidal Gold Test Strip
+1087	1	1	microscope	6	Laboratory	Probiotic Freeze-Dried Powder
+1088	1	2	microscope	6	Laboratory	Penicillium Culture
+1089	1	2	microscope	6	Laboratory	Rhizobium Inoculant
+1090	1	1	ingot	7	Valuables	Investment Gold Bar
+1091	1	1	ingot	7	Valuables	Investment Silver Ingot
+1092	1	1	coin	7	Valuables	Panda Gold Coin
+1096	1	1	gem	7	Valuables	South African Krugerrand
+1101	1	1	gem	7	Valuables	Rhodium powder
+1102	1	1	gem	7	Valuables	Diamond
+1103	1	1	gem	7	Valuables	Ruby
+1104	1	1	gem	7	Valuables	Sapphire
+1105	1	1	gem	7	Valuables	Emerald
+1108	1	1	gem	7	Valuables	Paraiba tourmaline
+1109	1	1	gem	7	Valuables	Tsavorite
+1110	1	1	gem	7	Valuables	Tanzanite
+1111	1	1	gem	7	Valuables	Spinel
+1112	1	1	gem	7	Valuables	Opal
+1113	1	1	gem	7	Valuables	Aquamarine
+1119	1	1	gem	7	Valuables	Turquoise
+1120	1	1	gem	7	Valuables	Lapis lazuli
+1121	1	1	gem	7	Valuables	Southern Red Agate
+1122	1	1	gem	7	Valuables	Beeswax amber
+1125	1	1	gem	7	Valuables	South Sea pearl
+1127	1	1	ore	7	Valuables	Chicken-blood stone
+1130	1	1	gem	7	Valuables	Rolex Submariner
+1132	1	1	gem	7	Valuables	Rolex Datejust
+1134	1	1	gem	7	Valuables	Patek Philippe Calatrava
+1136	1	1	gem	7	Valuables	Vacheron Constantin Overseas
+1137	1	1	gem	7	Valuables	Jaeger-LeCoultre Reverso
+1139	1	1	gem	7	Valuables	Omega Seamaster
+1140	1	1	gem	7	Valuables	Cartier Tank
+1143	1	1	gem	7	Valuables	Seiko 5
+1144	1	1	gem	7	Valuables	Casio F-91W
+1149	1	1	gem	7	Valuables	Tiffany & Co. six-prong diamond ring
+1150	1	1	handbag	7	Valuables	Hermès Birkin bag
+1152	1	1	gem	7	Valuables	Louis Vuitton Speedy
+1153	1	1	gem	7	Valuables	Zippo lighter
+1155	1	1	pen	7	Valuables	Montblanc 149 fountain pen
+1158	1	1	gem	7	Valuables	Wuliangye
+1159	1	1	bottle	7	Valuables	The Macallan 18 Year Old whisky
+1161	1	1	gem	7	Valuables	Cohiba Cigars
+1163	1	1	gem	7	Valuables	Changbai Mountain Wild Ginseng
+1164	1	1	gem	7	Valuables	Cordyceps (Chinese Caterpillar Fungus)
+1166	1	1	gem	7	Valuables	Natural Musk
+1169	1	1	gem	7	Valuables	Huanghuali Wood
+1170	1	1	stamp	8	Collectibles	1980 Year of the Monkey Stamp (T46)
+1172	1	2	teddy	8	Collectibles	Red Revenue Small One Dollar
+1173	1	1	card	8	Collectibles	Penny Black
+1174	1	1	card	8	Collectibles	Motherland's Rivers and Mountains Are All Red
+1175	1	1	card	8	Collectibles	The Whole Country Is Red
+1176	1	1	carbonSheet	8	Collectibles	Mei Lanfang Stage Art Souvenir Sheet
+1178	1	2	teddy	8	Collectibles	Yuan Shikai Silver Dollar (Year 3)
+1180	1	1	coin	8	Collectibles	Sun Yat-sen Founding of the Republic Commemorative Coin
+1182	1	1	card	8	Collectibles	Guangxu Yuanbao
+1183	1	1	coin	8	Collectibles	Great Qing Silver Coin, Xuantong Year 3
+1188	1	1	card	8	Collectibles	First Series Renminbi
+1189	1	1	card	8	Collectibles	Second Series Renminbi 10 Yuan (Black Ten)
+1190	1	1	card	8	Collectibles	Third Series Renminbi 1 Jiao (Back Green)
+1192	1	1	card	8	Collectibles	50th Anniversary of the Founding of the PRC Commemorative Note
+1193	1	1	card	8	Collectibles	Year 2000 Millennium Dragon Commemorative Note
+1195	1	1	coin	8	Collectibles	Ban Liang Coin
+1197	1	1	card	8	Collectibles	Kaiyuan Tongbao
+1203	1	1	coin	8	Collectibles	Xianfeng Large Cash Coins
+1206	1	1	card	8	Collectibles	1952 Topps Mickey Mantle Baseball Card
+1208	1	1	card	8	Collectibles	Vinyl LP "Abbey Road"
+1209	1	1	card	8	Collectibles	Vinyl LP "Thriller"
+1211	1	1	card	8	Collectibles	Nintendo Game Boy (Original)
+1212	1	1	card	8	Collectibles	Nintendo Famicom (Family Computer)
+1213	1	1	card	8	Collectibles	Atari 2600
+1215	1	1	card	8	Collectibles	Apple II
+1216	1	1	card	8	Collectibles	Original Macintosh 128K
+1217	1	2	phone	8	Collectibles	First-Generation iPhone
+1218	1	1	card	8	Collectibles	IBM Model M Keyboard
+1219	2	3	cameraProp	8	Collectibles	Leica M3 Camera
+1221	1	1	card	8	Collectibles	Nikon F
+1222	1	1	card	8	Collectibles	Polaroid SX-70
+1225	1	1	card	8	Collectibles	Olivetti Lettera 32 Typewriter
+1226	1	1	card	8	Collectibles	Singer 201K Sewing Machine
+1229	1	2	lamp	8	Collectibles	Red Lantern Radio
+1230	1	2	watch	8	Collectibles	Shanghai Watch
+1234	1	1	card	8	Collectibles	Military Canteen
+1235	1	1	seedBag	8	Collectibles	Grain Coupon
+1241	1	1	card	8	Collectibles	Fender Stratocaster 1954
+1242	1	1	card	8	Collectibles	Steinway D-274 Piano
+1244	1	2	ding	9	Antiques	Shang-Zhou Bronze Ding Cauldron
+1245	1	1	bottle	9	Antiques	Bronze Jue Wine Vessel
+1248	1	2	ding	9	Antiques	Bronze Gu Goblet
+1249	1	2	vase	9	Antiques	Bianzhong Chime Bells
+1255	1	1	brickStack	9	Antiques	Han Pictorial Brick
+1258	1	2	vase	9	Antiques	Yue Kiln Celadon
+1259	1	2	vase	9	Antiques	Xing Kiln White Porcelain
+1261	1	2	vase	9	Antiques	Guan Kiln Vase
+1268	1	2	vase	9	Antiques	Cizhou Kiln Pillow
+1282	1	1	bottle	9	Antiques	Snuff Bottle
+1283	1	2	book	9	Antiques	Xiangqi Endgame Manual
+1284	1	2	vase	9	Antiques	Duan Inkstone
+1288	1	1	vase	9	Antiques	Huizhou Ink Stick
+1289	1	2	vase	9	Antiques	Huzhou Brush
+1296	1	2	vase	9	Antiques	Shu Brocade
+1297	1	2	vase	9	Antiques	Kesi Silk Tapestry
+1301	1	2	vase	9	Antiques	Oracle Bone Fragment
+1304	1	2	vase	9	Antiques	Thread-bound Volume of the Yongle Dadian
+1309	1	2	vase	9	Antiques	Draft of a Memorial to My Nephew
+1314	1	2	vase	9	Antiques	Emperor Taizong Receiving the Tibetan Envoy
+1319	1	2	vase	9	Antiques	Zhang Daqian's Splashed-color Landscape
+1323	1	2	vase	9	Antiques	Sunflowers
+1325	1	2	vase	9	Antiques	The Great Wave off Kanagawa
+1327	1	2	vase	9	Antiques	Bust of Nefertiti
+1328	1	2	vase	9	Antiques	Mask of Tutankhamun
+1329	1	2	vase	9	Antiques	Antikythera Mechanism
+1332	1	2	vase	9	Antiques	Byzantine Solidus
+1336	1	2	vase	9	Antiques	Venetian Glassware
+1340	1	2	vase	9	Antiques	Louis XV-style Mantel Clock
+1341	1	2	vase	9	Antiques	Marine Sextant
+1351	1	2	vase	9	Antiques	Four-Ram Square Zun
+1358	1	2	vase	9	Antiques	Spear of Fuchai, King of Wu
+1366	1	2	ding	9	Antiques	Bronze Chariot and Horses of the Qin Mausoleum
+1369	1	2	ding	9	Antiques	Sanxingdui Bronze Sacred Tree
+1371	1	2	vase	9	Antiques	Sanxingdui Gold Scepter
+1374	1	2	vase	9	Antiques	Pottery Ding in the Shape of an Eagle
+1375	1	2	vase	9	Antiques	Painted Pottery Jar with Stork, Fish and Stone Axe
+1376	1	2	vase	9	Antiques	Jiahu Bone Flute
+1382	1	2	vase	9	Antiques	Silver Flask with Dancing Horse Holding a Cup
+1384	1	2	perfume	9	Antiques	Silver Perfume Pendant with Grape and Bird Design
+1386	1	2	vase	9	Antiques	Stone Reliefs of the Six Steeds of Zhaoling
+1387	1	2	vase	9	Antiques	Nestorian Stele (Xi'an Stele)
+1388	1	2	vase	9	Antiques	Stone Terrace Classic of Filial Piety
+1389	1	2	vase	9	Antiques	Ding Ware Boy Pillow
+1390	1	2	vase	9	Antiques	Ru Ware Sky-Blue Narcissus Basin
+1391	1	2	vase	9	Antiques	Yuan Blue-and-White Jar with Guiguzi Descending the Mountain
+1395	1	2	ore	9	Antiques	Meat-Shaped Stone
+1396	1	2	vase	9	Antiques	Horse Head of the Old Summer Palace
+1403	1	2	ding	9	Antiques	Du Tiger Tally (Qin Dynasty Bronze Tiger Tally)
+1405	1	2	ding	9	Antiques	Shang Yang Square Sheng (Qin Bronze Measure)
+1411	1	2	vase	9	Antiques	Pingfu Tie (Letter by Lu Ji)
+1416	1	2	vase	9	Antiques	Shu Su Tie (Poem on Silk) by Mi Fu
+1418	1	2	vase	9	Antiques	Spring Outing (Youchun Tu) by Zhan Ziqian
+1419	1	2	vase	9	Antiques	Five Oxen (Wu Niu Tu) by Han Huang
+1424	1	2	vase	9	Antiques	Travelers Among Mountains and Streams by Fan Kuan
+1426	1	2	vase	9	Antiques	Wind in Pines Among a Myriad Valleys by Li Tang
+1428	1	2	vase	9	Antiques	Sketches of Rare Birds (Xiesheng Zhenqin Tu) by Huang Quan
+1435	1	2	vase	9	Antiques	Prosperous Suzhou (Gusu Fanhua Tu) by Xu Yang
+1439	1	1	vase	9	Antiques	Epic of Gilgamesh Tablet
+1449	1	2	vase	9	Antiques	Portland Vase
+1453	1	2	vase	9	Antiques	Lewis Chessmen
+1454	1	2	vase	9	Antiques	Mask of Agamemnon
+1455	1	2	vase	9	Antiques	Crook and Flail of Tutankhamun
+1456	1	2	vase	9	Antiques	Sun Stone (Aztec Calendar Stone)
+1457	1	2	vase	9	Antiques	Emerald Buddha
+1458	1	2	ding	9	Antiques	Benin Bronzes
+1459	1	2	vase	9	Antiques	Moai Statues
+1465	1	2	vase	9	Antiques	Lion Man of Hohlenstein-Stadel
+1467	1	2	vase	9	Antiques	David
+1470	1	2	vase	9	Antiques	The Last Supper
+1475	1	2	vase	9	Antiques	Liberty Leading the People
+1481	1	2	vase	9	Antiques	Hope Diamond
+1939	1	1	seedBag	10	Food and drink	Rice
+1940	1	1	seedBag	10	Food and drink	Wheat Flour
+1941	1	2	boxPack	10	Food and drink	Dried Noodles
+1942	1	2	boxPack	10	Food and drink	Instant Noodles
+1943	1	2	boxPack	10	Food and drink	Pasta
+1944	1	2	boxPack	10	Food and drink	Frozen Dumplings
+1945	1	1	boxPack	10	Food and drink	Frozen Tangyuan (Glutinous Rice Balls)
+1946	1	2	boxPack	10	Food and drink	Frozen Steamed Buns
+1947	1	1	seedBag	10	Food and drink	Self-Heating Rice
+1948	1	2	boxPack	10	Food and drink	Instant Oatmeal
+1949	1	2	bread	10	Food and drink	Bread
+1950	1	2	bread	10	Food and drink	Biscuit
+1951	1	1	chipPack	10	Food and drink	Potato Chips
+1952	1	1	seedBag	10	Food and drink	Nuts and Roasted Seeds
+1953	1	1	seedBag	10	Food and drink	Roasted Sunflower Seeds
+1954	1	2	boxPack	10	Food and drink	Chocolate
+1955	1	2	boxPack	10	Food and drink	Candy
+1956	1	2	boxPack	10	Food and drink	Chewing Gum
+1957	1	2	boxPack	10	Food and drink	Jelly
+1958	1	2	boxPack	10	Food and drink	Eight-Treasure Congee
+1959	1	2	boxPack	10	Food and drink	Ham Sausage
+1960	1	1	can	10	Food and drink	Canned Luncheon Meat
+1961	1	1	can	10	Food and drink	Canned Meat
+1962	1	2	boxPack	10	Food and drink	Pickled Mustard Tuber
+1963	1	2	boxPack	10	Food and drink	Pork
+1964	1	2	boxPack	10	Food and drink	Beef
+1965	1	2	boxPack	10	Food and drink	Chicken
+1966	1	2	boxPack	10	Food and drink	Eggs
+1967	1	1	bottle	10	Food and drink	Milk
+1968	1	1	bottle	10	Food and drink	Yogurt
+1969	1	2	boxPack	10	Food and drink	Infant Formula
+1970	1	1	boxPack	10	Food and drink	Cheese
+1971	1	2	boxPack	10	Food and drink	Butter
+1972	1	1	bottle	10	Food and drink	Whipping Cream
+1973	1	1	bottle	10	Food and drink	Condensed Milk
+1974	1	1	bottle	10	Food and drink	Ice Cream
+1975	1	2	boxPack	10	Food and drink	Frozen Shrimp Meat
+1976	1	2	boxPack	10	Food and drink	Ham
+1977	1	2	boxPack	10	Food and drink	Bacon
+1978	1	2	boxPack	10	Food and drink	Apple
+1979	1	2	boxPack	10	Food and drink	Orange
+1980	1	2	boxPack	10	Food and drink	Banana
+1981	1	2	boxPack	10	Food and drink	Kiwifruit
+1982	1	2	boxPack	10	Food and drink	Blueberry
+1983	1	2	boxPack	10	Food and drink	Cherries
+1984	1	2	boxPack	10	Food and drink	Durian
+1985	1	2	boxPack	10	Food and drink	Avocado
+1986	1	2	boxPack	10	Food and drink	Dragon Fruit
+1987	1	2	boxPack	10	Food and drink	Longan
+1988	1	2	boxPack	10	Food and drink	Lychee
+1989	1	2	boxPack	10	Food and drink	Mango
+1990	1	2	boxPack	10	Food and drink	Pineapple
+1991	1	2	boxPack	10	Food and drink	Pomelo
+1992	1	2	boxPack	10	Food and drink	Lemon
+1993	1	2	boxPack	10	Food and drink	Fresh Tomatoes
+1994	1	2	boxPack	10	Food and drink	Fresh Cucumbers
+1995	1	2	boxPack	10	Food and drink	Chinese Cabbage
+1996	1	2	boxPack	10	Food and drink	Fresh Carrots
+1997	1	2	boxPack	10	Food and drink	Fresh Onions
+1998	1	2	boxPack	10	Food and drink	Fresh Garlic
+1999	1	2	boxPack	10	Food and drink	Fresh Chili Peppers
+2000	1	2	boxPack	10	Food and drink	Enoki Mushrooms
+2001	1	2	boxPack	10	Food and drink	King Oyster Mushrooms
+2002	1	1	bottle	10	Food and drink	Bottled Mineral Water
+2003	1	1	bottle	10	Food and drink	Purified Water
+2004	1	1	bottle	10	Food and drink	Sparkling Water
+2005	1	2	bottle	10	Food and drink	Carbonated Soft Drink
+2006	1	1	bottle	10	Food and drink	Fruit Juice
+2007	1	1	boxPack	10	Food and drink	Tea Beverages
+2008	1	2	boxPack	10	Food and drink	Functional Beverages
+2009	1	2	bottle	10	Food and drink	Sports Drink
+2010	1	1	boxPack	10	Food and drink	Herbal Tea
+2011	1	2	boxPack	10	Food and drink	Plant Protein Beverage
+2012	1	1	bottle	10	Food and drink	Coconut Juice
+2013	1	1	bottle	10	Food and drink	Soy Milk
+2014	1	1	bottle	10	Food and drink	Coffee Beverage
+2015	1	1	bottle	10	Food and drink	Ready-to-Drink Coffee
+2016	1	2	boxPack	10	Food and drink	Lactic Acid Bacteria Beverage
+2017	1	1	bottle	10	Food and drink	Milk Tea
+2018	1	1	bottle	10	Food and drink	Beer
+2019	1	1	bottle	10	Food and drink	Wine
+2020	1	2	boxPack	10	Food and drink	Baijiu
+2021	1	1	bottle	10	Food and drink	Huangjiu (Chinese Rice Wine)
+2022	1	2	boxPack	10	Food and drink	Vodka
+2023	1	2	boxPack	10	Food and drink	Gin
+2024	1	2	boxPack	10	Food and drink	Rum
+2025	1	2	boxPack	10	Food and drink	Sake
+2026	1	2	boxPack	10	Food and drink	RTD Cocktail
+2027	1	2	bottle	10	Food and drink	Sour Plum Drink
+2028	1	2	bottle	10	Food and drink	Vitamin Drink
+2029	1	1	bottle	10	Food and drink	Coconut Milk
+2030	1	2	boxPack	10	Food and drink	Almond Beverage
+2031	1	2	boxPack	10	Food and drink	Walnut Beverage
+2032	1	1	bottle	10	Food and drink	Soy Sauce
+2033	1	2	bottle	10	Food and drink	Vinegar
+2034	1	1	bottle	10	Food and drink	Oyster Sauce
+2035	1	2	boxPack	10	Food and drink	MSG (Monosodium Glutamate)
+2036	1	2	boxPack	10	Food and drink	Chicken Bouillon
+2037	1	1	seedBag	10	Food and drink	Edible Salt
+2038	1	2	seedBag	10	Food and drink	White Sugar
+2039	1	1	bottle	10	Food and drink	Edible Oil
+2040	1	1	bottle	10	Food and drink	Peanut Oil
+2041	1	1	bottle	10	Food and drink	Olive Oil
+2042	1	1	bottle	10	Food and drink	Chili Sauce
+2043	1	2	boxPack	10	Food and drink	Hot Pot Soup Base
+2044	1	2	boxPack	10	Food and drink	Thirteen Spices
+2045	1	2	boxPack	10	Food and drink	Yeast
+2046	1	1	bottle	10	Food and drink	Honey
+2047	1	1	boxPack	10	Food and drink	Tea
+2048	1	2	boxPack	10	Food and drink	Cigarettes
+2049	1	1	bottle	10	Food and drink	Steamed Fish Soy Sauce
+2050	1	1	bottle	10	Food and drink	Light Soy Sauce
+2051	1	1	bottle	10	Food and drink	Dark Soy Sauce
+2052	1	2	bottle	10	Food and drink	White Vinegar
+2053	1	2	bottle	10	Food and drink	Aged Vinegar
+2054	1	1	bottle	10	Food and drink	Chili Oil
+2055	1	2	boxPack	10	Food and drink	Peanut Butter
+2056	1	2	boxPack	10	Food and drink	Tomato Ketchup
+2057	1	1	boxPack	10	Food and drink	Soybean Paste
+2058	1	1	boxPack	10	Food and drink	Doubanjiang (Broad Bean Paste)
+2059	1	1	boxPack	10	Food and drink	Luosifen (River Snail Rice Noodles)
+2060	1	2	boxPack	10	Food and drink	Hot and Sour Noodles
+2061	1	2	boxPack	10	Food and drink	Fish Balls
+2062	1	2	boxPack	10	Food and drink	Beef Balls
+2063	1	2	boxPack	10	Food and drink	Shrimp Dumplings
+2064	1	2	boxPack	10	Food and drink	Siu Mai (Steamed Pork Dumplings)
+2065	1	2	boxPack	10	Food and drink	Hand-Grabbed Pancake
+2066	1	2	boxPack	10	Food and drink	Frozen Steamed Buns
+2067	1	1	boxPack	10	Food and drink	Zongzi (Glutinous Rice Dumplings)
+2068	1	2	boxPack	10	Food and drink	Mooncake
+2069	1	1	boxPack	10	Food and drink	Qingtuan (Green Rice Ball)
+2070	1	1	bread	10	Food and drink	Nian Gao (Rice Cake)
+2071	1	2	boxPack	10	Food and drink	Vermicelli (glass noodles)
+2072	1	2	boxPack	10	Food and drink	Latiao (spicy gluten strips)
+2073	1	2	boxPack	10	Food and drink	Duck neck
+2074	1	2	boxPack	10	Food and drink	Pickled pepper chicken feet
+2075	1	2	boxPack	10	Food and drink	Pistachios
+2076	1	2	boxPack	10	Food and drink	Cashews
+2077	1	2	boxPack	10	Food and drink	Fermented bean curd
+2078	1	1	bottle	10	Food and drink	Chinese cooking wine
+2079	1	1	boxPack	10	Food and drink	Pepper powder
+2080	1	2	boxPack	10	Food and drink	Ketchup (tomato ketchup)
+2081	1	2	boxPack	10	Food and drink	Salad dressing (mayonnaise)
+2082	1	1	boxPack	10	Food and drink	Sesame paste
+2083	1	2	boxPack	10	Food and drink	Red dates (jujubes)
+2084	1	2	boxPack	10	Food and drink	Goji berries (wolfberries)
+2085	1	2	boxPack	10	Food and drink	Aged tangerine peel (Chenpi)
+2086	1	2	boxPack	10	Food and drink	Edible bird's nest
+2087	1	2	boxPack	10	Food and drink	Walnuts
+2088	1	2	boxPack	10	Food and drink	Peanuts
+2089	1	1	seedBag	10	Food and drink	Lotus seeds
+2090	1	2	boxPack	10	Food and drink	Dried longan
+2091	1	2	boxPack	10	Food and drink	Dried lily bulbs
+2092	1	1	seedBag	10	Food and drink	Coix seed (Job's tears)
+2093	1	2	boxPack	10	Food and drink	Fox nut (Qian Shi)
+2094	1	2	boxPack	10	Food and drink	Monk fruit (Luo Han Guo)
+2095	1	2	boxPack	10	Food and drink	Malva nut (Pangdahai)
+2096	1	2	boxPack	10	Food and drink	Chrysanthemum (dried chrysanthemum flowers)
+2097	1	1	bottle	10	Food and drink	Honeysuckle tea
+2098	1	2	boxPack	10	Food and drink	American ginseng
+2099	1	2	boxPack	10	Food and drink	Korean ginseng
+2100	1	2	boxPack	10	Food and drink	Dendrobium officinale (Tiepi Shihu)
+2101	1	2	boxPack	10	Food and drink	Gastrodia elata (Tianma)
+2102	1	2	boxPack	10	Food and drink	Eucommia bark (Duzhong)
+2103	1	2	boxPack	10	Food and drink	Poria (Fuling)
+2104	1	2	boxPack	10	Food and drink	Chinese yam
+2105	1	2	boxPack	10	Food and drink	Deer antler velvet
+2106	1	2	boxPack	10	Food and drink	Reishi mushroom (Lingzhi)
+2107	1	2	boxPack	10	Food and drink	Royal jelly
+2108	1	1	bottle	10	Food and drink	Instant Coffee
+2109	1	1	bottle	10	Food and drink	Coffee Beans
+2110	1	1	boxPack	10	Food and drink	Green tea
+2111	1	1	boxPack	10	Food and drink	Black tea
+2112	1	1	boxPack	10	Food and drink	Pu'er tea
+2113	1	1	boxPack	10	Food and drink	Jasmine tea
+2114	1	1	bottle	10	Food and drink	Electrolyte water
+2115	1	1	bottle	10	Food and drink	Soy milk powder
+2116	1	1	boxPack	10	Food and drink	Black sesame paste
+2117	1	2	boxPack	10	Food and drink	Tofu
+2118	1	1	bottle	10	Food and drink	Soy milk
+2119	1	2	boxPack	10	Food and drink	Champagne
+2120	1	2	boxPack	10	Food and drink	Brandy
+2121	1	2	bottle	10	Food and drink	Whisky
+2122	1	2	boxPack	10	Food and drink	Wonton
+2123	1	2	boxPack	10	Food and drink	Wonton (Cantonese style)
+2124	1	2	boxPack	10	Food and drink	Fish tofu
+2125	1	1	boxPack	10	Food and drink	Crab sticks
+2126	1	1	boxPack	10	Food and drink	Shrimp paste (minced shrimp)
+2127	1	2	boxPack	10	Food and drink	Frozen chicken nuggets
+2128	1	2	boxPack	10	Food and drink	Knife-cut noodles
+2129	1	1	boxPack	10	Food and drink	Snow rice crackers
+2130	1	1	bottle	10	Food and drink	Mini milk biscuits (Xiao Mantou)
+2131	1	1	bread	10	Food and drink	Sachima (soft flour cake)
+2132	1	2	boxPack	10	Food and drink	Fish
+2133	1	2	boxPack	10	Food and drink	Shrimp
+2134	1	2	bread	10	Food and drink	Meat Floss Cake
+2135	1	2	boxPack	10	Food and drink	Dried Meat Jerky
+2136	1	2	boxPack	10	Food and drink	Beef Jerky
+2137	1	2	boxPack	10	Food and drink	Shredded Squid
+2138	1	2	boxPack	10	Food and drink	Roasted Seaweed
+2139	1	1	boxPack	10	Food and drink	Rice Cracker
+2140	1	1	boxPack	10	Food and drink	Senbei Rice Cracker
+2141	1	2	boxPack	10	Food and drink	Dried Fruit
+2142	1	2	boxPack	10	Food and drink	Raisins
+2143	1	2	boxPack	10	Food and drink	Dried Cranberries
+2144	1	2	boxPack	10	Food and drink	Dried Mango
+2145	1	1	bottle	10	Food and drink	Goat Milk Powder
+2146	1	1	bottle	10	Food and drink	Children's Milk Powder
+2147	1	1	bottle	10	Food and drink	Adult Milk Powder
+2148	1	1	bottle	11	Personal care	Shampoo
+2149	1	2	bottle	11	Personal care	Hair Conditioner
+2150	1	2	bottle	11	Personal care	Body Wash
+2151	1	1	soap	11	Personal care	Bar Soap
+2152	1	1	bottle	11	Personal care	Liquid Hand Soap
+2153	1	1	bottle	11	Personal care	Laundry Detergent
+2154	1	1	bottle	11	Personal care	Laundry Detergent Powder
+2155	1	1	soap	11	Personal care	Dish Soap
+2156	1	2	bottle	11	Personal care	Disinfectant
+2157	1	2	carbonSheet	11	Personal care	Fabric Softener
+2158	1	1	bottle	11	Personal care	Toothpaste
+2159	1	2	toothbrush	11	Personal care	Toothbrush
+2160	1	2	bottle	11	Personal care	Mouthwash
+2161	1	1	bottle	11	Personal care	Toilet Paper
+2162	1	2	bottle	11	Personal care	Facial Tissue
+2163	1	1	bottle	11	Personal care	Wet Wipes
+2164	1	2	bottle	11	Personal care	Sanitary Pads
+2165	1	2	bottle	11	Personal care	Diaper
+2166	1	2	bottle	11	Personal care	Condom
+2167	1	2	bottle	11	Personal care	Razor
+2168	1	2	bottle	11	Personal care	Shaving Foam
+2169	1	2	bottle	11	Personal care	Facial Cleanser
+2170	1	1	bottle	11	Personal care	Face Cream
+2171	1	2	bottle	11	Personal care	Sunscreen
+2172	1	2	bottle	11	Personal care	Lipstick
+2173	1	1	bottle	11	Personal care	Hand Cream
+2174	1	2	bottle	11	Personal care	Lip Balm
+2175	1	2	bottle	11	Personal care	Hair Dye
+2176	1	1	bottle	11	Personal care	Hair Oil
+2177	1	1	bottle	11	Personal care	Body Lotion
+2178	1	2	bottle	11	Personal care	Sunscreen Spray
+2179	1	2	bottle	11	Personal care	Liquid Foundation
+2180	1	2	bottle	11	Personal care	Mascara
+2181	1	1	bottle	11	Personal care	Micellar Water
+2182	1	2	bottle	11	Personal care	Face Mask
+2183	1	2	bottle	11	Personal care	Facial Serum
+2184	1	1	bottle	11	Personal care	Eye Cream
+2185	1	1	bottle	11	Personal care	Toner
+2186	1	1	bottle	11	Personal care	Facial Lotion
+2187	1	1	bottle	11	Personal care	Florida Water
+2188	1	2	bottle	11	Personal care	Disposable Face Towel
+2189	1	2	bottle	11	Personal care	Contact Lenses
+2190	1	2	bottle	11	Personal care	Contact Lens Solution
+2191	1	2	bottle	11	Personal care	Nail Clipper
+2192	1	1	blister	11	Personal care	Throat Lozenges
+2193	1	2	bottle	11	Personal care	Kitchen Degreaser
+2194	1	2	bottle	11	Personal care	Toilet Bowl Cleaner
+2195	1	2	bottle	11	Personal care	Hair Mask
+2196	1	2	bottle	11	Personal care	Lip Glaze
+2197	1	2	bottle	11	Personal care	Lip Gloss
+2198	1	1	pen	11	Personal care	Eyebrow Pencil
+2199	1	1	pen	11	Personal care	Eyeliner Pen
+2200	1	1	bottle	11	Personal care	Cleansing Oil
+2201	1	2	perfume	11	Personal care	Perfume
+2202	1	2	blade	11	Personal care	Razor Blades
+2203	1	1	bottle	11	Personal care	Shaving Cream
+2204	1	2	bottle	11	Personal care	Colored Contact Lenses
+2205	1	2	bottle	11	Personal care	Disposable Cotton Towel
+2206	1	2	bottle	11	Personal care	Povidone-Iodine Swabs
+2207	1	2	bottle	11	Personal care	Alcohol Prep Pads
+2208	1	2	bottle	11	Personal care	Pocket Tissues
+2209	1	1	bottle	11	Personal care	Kitchen Paper Towels
+2210	1	2	bottle	11	Personal care	Facial Cleanser
+2211	1	1	bottle	11	Personal care	Sunscreen Lotion
+2212	1	2	bottle	11	Personal care	Cushion Compact
+2213	1	2	bottle	11	Personal care	Eyeshadow
+2214	1	2	bottle	11	Personal care	Blush
+2215	1	1	bottle	11	Personal care	Contour Powder
+2216	1	2	bottle	11	Personal care	Highlighter
+2217	1	1	bottle	11	Personal care	Loose Setting Powder
+2218	1	2	bottle	11	Personal care	Concealer
+2219	1	2	bottle	11	Personal care	Face Primer
+2220	1	2	bottle	11	Personal care	Cotton Pads
+2221	1	2	bottle	11	Personal care	Makeup Remover Pads
+2222	1	2	bottle	11	Personal care	Panty Liners
+2223	1	2	bottle	11	Personal care	Period Pants
+2224	1	2	bottle	11	Personal care	Tampons
+2225	1	1	bottle	11	Personal care	Wet Toilet Paper
+2226	1	1	bottle	11	Personal care	Kitchen Wet Wipes
+2227	1	2	bottle	11	Personal care	Disposable Underwear
+2228	1	2	bottle	11	Personal care	Disposable Toilet Seat Covers
+2229	1	2	bottle	11	Personal care	Compressed Towels
+2230	1	1	bottle	11	Personal care	Disinfecting Wipes
+2231	1	2	bottle	11	Personal care	Hand Sanitizer
+2232	1	2	bottle	11	Personal care	Heat Patch
+2233	1	2	bottle	11	Personal care	Warm Patch
+2234	4	5	Mattress	12	Home	Mattress
+2235	3	4	sofa	12	Home	Sofa
+2236	1	2	appliance	12	Home	Umbrella
+2237	1	1	bottle	12	Home	Vacuum Insulated Bottle
+2238	1	2	appliance	12	Home	Kitchen Knife
+2239	1	2	appliance	12	Home	Cookware
+2240	1	2	appliance	12	Home	Non-Stick Pan
+2241	1	2	appliance	12	Home	Lighting Fixtures
+2242	1	2	lamp	12	Home	Desk Lamp
+2243	1	2	appliance	12	Home	Light Bulb
+2244	1	2	appliance	12	Home	Power Strip
+2245	1	1	appliance	12	Home	Rice Cooker
+2246	1	2	appliance	12	Home	Electric Pressure Cooker
+2247	1	2	appliance	12	Home	Electric Kettle
+2248	1	2	appliance	12	Home	Microwave Oven
+2249	1	2	appliance	12	Home	Electric Oven
+2250	1	2	appliance	12	Home	Induction Cooker
+2251	1	2	bottle	12	Home	Juicer
+2252	1	2	appliance	12	Home	High-Speed Blender
+2253	1	1	bottle	12	Home	Soy Milk Maker
+2254	1	2	appliance	12	Home	Air Fryer
+2255	2	3	bottle	12	Home	Coffee Machine
+2256	1	2	petri	12	Home	Dishwasher
+2257	1	2	appliance	12	Home	Range Hood
+2258	1	1	appliance	12	Home	Gas Stove
+2259	2	3	appliance	12	Home	Refrigerator
+2260	2	3	appliance	12	Home	Washing Machine
+2261	1	2	appliance	12	Home	Air Conditioner
+2262	2	3	monitor	12	Home	Television
+2263	2	3	appliance	12	Home	Robot Vacuum
+2264	1	2	appliance	12	Home	Vacuum Cleaner
+2265	1	2	appliance	12	Home	Electric Fan
+2266	1	2	appliance	12	Home	Hair Dryer
+2267	1	2	toothbrush	12	Home	Electric Toothbrush
+2268	1	2	appliance	12	Home	Electric Iron
+2269	1	2	appliance	12	Home	Humidifier
+2270	1	2	appliance	12	Home	Air Purifier
+2271	1	1	appliance	12	Home	Water Heater
+2272	1	1	appliance	12	Home	Water Purifier
+2273	1	2	speaker	12	Home	Smart Speaker
+2274	1	2	appliance	12	Home	Router
+2275	1	2	appliance	12	Home	Charger
+2276	1	2	battery	12	Home	Power Bank
+2277	1	1	appliance	12	Home	Data Cable
+2278	1	2	appliance	12	Home	Portable External Hard Drive
+2279	1	2	appliance	12	Home	USB Flash Drive
+2280	2	3	Monitor	12	Home	Monitor
+2281	1	1	Keyboard	12	Home	Keyboard
+2282	1	1	Mouse	12	Home	Mouse
+2283	2	3	appliance	12	Home	Printer
+2284	1	2	speaker	12	Home	Speaker System
+2285	1	2	appliance	12	Home	Headphones
+2286	3	4	sofa	12	Home	Bed
+2287	1	2	appliance	12	Home	Wardrobe
+2288	1	2	appliance	12	Home	Dining Table
+2289	1	1	bottle	12	Home	Coffee Table
+2290	1	2	appliance	12	Home	TV Stand
+2291	1	2	sneaker	12	Home	Shoe Cabinet
+2292	1	2	book	12	Home	Bookshelf
+2293	1	2	appliance	12	Home	Storage Rack
+2294	1	1	carbonSheet	12	Home	Bed Sheet
+2295	1	2	appliance	12	Home	Duvet Cover
+2296	1	2	appliance	12	Home	Pillowcase
+2297	1	2	Pillow	12	Home	Pillow
+2298	2	3	Quilt	12	Home	Quilt
+2299	1	2	appliance	12	Home	Blanket
+2300	1	2	appliance	12	Home	Summer Sleeping Mat
+2301	1	2	appliance	12	Home	Throw Pillow
+2302	1	2	appliance	12	Home	Towel
+2303	1	2	appliance	12	Home	Bath Towel
+2304	1	2	appliance	12	Home	Four-Piece Bedding Set
+2305	1	1	carbonSheet	12	Home	Fitted Sheet
+2306	1	2	appliance	12	Home	Mattress Protector
+2307	1	2	appliance	12	Home	Duvet Insert
+2308	1	2	appliance	12	Home	Pillow Insert
+2309	1	2	appliance	12	Home	Electric Steamer
+2310	1	2	appliance	12	Home	Electric Stew Pot
+2311	1	2	appliance	12	Home	Electric Griddle
+2312	1	2	appliance	12	Home	Electric Hot Pot
+2313	1	2	appliance	12	Home	Meat Grinder
+2314	1	2	appliance	12	Home	Noodle Maker
+2315	1	2	appliance	12	Home	Wok
+2316	1	2	appliance	12	Home	Frying Pan
+2317	1	2	appliance	12	Home	Soup Pot
+2318	1	2	appliance	12	Home	Knife Set
+2319	1	2	appliance	12	Home	Vacuum Flask
+2320	1	2	appliance	12	Home	Facial Tissue
+2321	1	1	appliance	12	Home	Kitchen Paper Towel
+2322	1	2	lamp	12	Home	Ceiling Light
+2323	1	2	appliance	12	Home	Downlight
+2324	1	2	appliance	12	Home	Electric Heater
+2325	1	2	appliance	12	Home	Bathroom Heater
+2326	1	2	appliance	12	Home	Floor Washer
+2327	1	2	appliance	12	Home	Hair Clipper
+2328	1	1	appliance	12	Home	Water Flosser
+2329	1	2	appliance	12	Home	Hair Curler
+2330	1	2	appliance	12	Home	Body Fat Scale
+2331	1	2	appliance	12	Home	Nebulizer
+2332	1	2	thermometer	12	Home	Ear Thermometer
+2333	1	2	appliance	12	Home	Plastic Wrap
+2334	1	2	handbag	12	Home	Food Storage Bag
+2335	1	2	appliance	12	Home	Food Storage Container
+2336	1	2	can	12	Home	Airtight Canister
+2337	1	2	handbag	12	Home	Garbage Bag
+2338	1	2	appliance	12	Home	Cleaning Cloth
+2339	1	1	appliance	12	Home	Steel Wool Scrubber
+2340	1	2	appliance	12	Home	Scouring Pad
+2341	1	2	appliance	12	Home	Rubber Gloves
+2342	1	2	appliance	12	Home	Disposable Gloves
+2343	1	2	appliance	12	Home	Disposable Cups
+2344	1	2	appliance	12	Home	Disposable Chopsticks
+2345	1	2	appliance	12	Home	Drinking Straws
+2346	1	2	appliance	12	Home	Takeaway Food Containers
+2347	1	2	appliance	12	Home	Toothpicks
+2348	1	2	appliance	12	Home	Cotton Swabs
+2349	6	6	Chest	12	Home	Storage Box
+2350	1	2	appliance	12	Home	Clothes Hanger
+2351	1	2	appliance	12	Home	Clothes Drying Rack
+2352	1	2	handbag	12	Home	Vacuum Storage Bag
+2353	1	2	appliance	12	Home	Clips
+2354	1	2	sneaker	12	Home	Shoe Box
+2355	1	2	appliance	12	Home	Trash Can
+2356	1	2	appliance	12	Home	Raincoat
+2357	1	2	appliance	12	Home	Mop
+2358	1	2	bottle	12	Home	Electric Mosquito Repellent Liquid
+2359	1	2	appliance	12	Home	Insecticide Aerosol Spray
+2360	1	2	appliance	12	Home	Electric Mosquito Swatter
+2361	1	2	suitcase	12	Home	Toolbox
+2362	1	2	appliance	12	Home	Multi-Functional Electric Cooking Pot
+2363	1	2	appliance	12	Home	Stand Mixer
+2364	1	2	appliance	12	Home	Disinfection Cabinet
+2365	1	2	appliance	12	Home	Integrated Stove
+2366	1	2	appliance	12	Home	Freezer
+2367	1	2	appliance	12	Home	Clothes Dryer
+2368	1	2	appliance	12	Home	Air Circulator Fan
+2369	1	2	appliance	12	Home	Dehumidifier
+2370	1	1	appliance	12	Home	Water Dispenser
+2371	1	2	appliance	12	Home	Electric Blanket
+2372	1	2	appliance	12	Home	Fan Heater
+2373	1	1	appliance	12	Home	Oil-Filled Radiator
+2374	1	2	appliance	12	Home	Exhaust Fan
+2375	1	2	appliance	12	Home	Garbage Disposal
+2376	1	2	bread	12	Home	Bread Maker
+2377	1	1	bottle	12	Home	Yogurt Maker
+2378	1	2	appliance	12	Home	Steamer Pot
+2379	1	2	appliance	12	Home	Pressure Cooker
+2380	1	2	appliance	12	Home	Electric Thermos Pot
+2381	1	2	vase	12	Home	Insulated Food Jar
+2382	1	2	appliance	12	Home	Bento Box
+2383	1	2	appliance	12	Home	Lunch Box
+2384	1	2	appliance	12	Home	Chopsticks
+2385	1	2	appliance	12	Home	Cutting Board
+2386	1	2	appliance	12	Home	Spatula
+2387	1	2	appliance	12	Home	Soup Ladle
+2388	1	2	appliance	12	Home	Slotted Spoon
+2389	1	2	appliance	12	Home	Steamer Basket
+2390	3	4	sofa	12	Home	Office Chair
+2391	1	2	appliance	12	Home	Storage Box
+2392	1	2	handbag	12	Home	Storage Bag
+2393	1	2	lamp	12	Home	Pendant Light
+2394	1	2	lamp	12	Home	Wall Lamp
+2395	1	2	lamp	12	Home	Floor Lamp
+2396	1	2	lamp	12	Home	Night Light
+2397	1	2	appliance	12	Home	Broom
+2398	1	2	appliance	12	Home	Dustpan
+2399	1	2	appliance	12	Home	Toilet Brush
+2400	1	2	appliance	12	Home	Cleaning Brush
+2401	1	2	appliance	12	Home	Lint Roller
+2402	1	1	appliance	12	Home	Laundry Detergent Pods
+2403	1	2	jacket	13	Clothing	T-Shirt
+2404	1	2	jacket	13	Clothing	Shirt
+2405	1	2	jacket	13	Clothing	Jeans
+2406	1	2	jacket	13	Clothing	Suit
+2407	1	2	jacket	13	Clothing	Down Jacket
+2408	1	2	jacket	13	Clothing	Jacket
+2409	1	2	jacket	13	Clothing	Athletic Footwear
+2410	1	2	sneaker	13	Clothing	Running Shoes
+2411	1	2	sneaker	13	Clothing	Leather Shoes
+2412	1	2	sneaker	13	Clothing	Boots
+2414	1	2	jacket	13	Clothing	Underwear
+2415	1	2	jacket	13	Clothing	Bra
+2416	1	2	suitcase	13	Clothing	Luggage
+2417	1	2	jacket	13	Clothing	Sunglasses
+2418	1	2	jacket	13	Clothing	Ring
+2419	1	2	jacket	13	Clothing	Necklace
+2420	1	2	jacket	13	Clothing	Earrings
+2421	1	2	jacket	13	Clothing	Track Pants
+2422	1	2	jacket	13	Clothing	Sportswear
+2423	1	2	jacket	13	Clothing	Hardshell Jacket
+2424	1	2	jacket	13	Clothing	Fleece Jacket
+2425	1	2	jacket	13	Clothing	Quick-Dry Top
+2427	1	2	sneaker	13	Clothing	Rain Boots
+2428	1	2	jacket	13	Clothing	Flip-Flops
+2429	1	2	jacket	13	Clothing	Clogs
+2430	1	2	jacket	13	Clothing	Athletic Socks
+2431	1	2	jacket	13	Clothing	No-Show Socks
+2432	1	2	jacket	13	Clothing	Pantyhose
+2433	1	2	jacket	13	Clothing	Thermal Underwear
+2434	1	2	jacket	13	Clothing	Long Johns
+2435	1	2	jacket	13	Clothing	Swim Trunks
+2436	1	2	cap	13	Clothing	Swim Cap
+2437	1	2	jacket	13	Clothing	Leather Belt
+2438	1	2	brace	13	Clothing	Bracelet
+2439	1	2	jacket	13	Clothing	Bangle
+2440	1	2	jacket	13	Clothing	Comb
+2441	1	2	jacket	13	Clothing	Hoodie
+2442	1	2	jacket	13	Clothing	Sweater
+2443	1	2	jacket	13	Clothing	Knitwear
+2444	1	2	jacket	13	Clothing	Cardigan
+2445	1	2	jacket	13	Clothing	Trench Coat
+2446	1	2	jacket	13	Clothing	Overcoat
+2447	1	2	jacket	13	Clothing	Padded Jacket
+2449	1	2	jacket	13	Clothing	Casual Pants
+2450	1	2	jacket	13	Clothing	Dress Trousers
+2451	1	2	jacket	13	Clothing	Shorts
+2452	1	2	jacket	13	Clothing	Dress
+2453	1	2	jacket	13	Clothing	Skirt
+2454	1	2	jacket	13	Clothing	Briefs
+2455	1	2	jacket	13	Clothing	Tank Top
+2456	1	2	jacket	13	Clothing	Base Layer Top
+2457	1	2	jacket	13	Clothing	Socks
+2458	1	2	jacket	13	Clothing	Tights
+2459	1	2	sneaker	13	Clothing	Snow Boots
+2460	1	2	jacket	13	Clothing	Scarf
+2461	1	2	suitcase	13	Clothing	Carry-On Suitcase
+2462	1	2	jacket	13	Clothing	Sun Umbrella
+2463	1	1	bottle	14	Baby and toys	Infant Formula Milk Powder
+2464	1	2	blocks	14	Baby and toys	Baby Diapers
+2465	1	1	bottle	14	Baby and toys	Baby Bottle
+2466	1	2	blocks	14	Baby and toys	Pacifier
+2467	1	2	blocks	14	Baby and toys	Baby Stroller
+2468	3	4	sofa	14	Baby and toys	Child Car Seat
+2469	1	2	blocks	14	Baby and toys	Baby Body Wash
+2470	1	1	bottle	14	Baby and toys	Baby Shampoo
+2471	1	1	bottle	14	Baby and toys	Baby Moisturizing Cream
+2472	1	2	blocks	14	Baby and toys	Baby Cotton Swabs
+2473	1	2	blocks	14	Baby and toys	Baby Pushchair
+2474	1	2	blocks	14	Baby and toys	Baby Walker
+2475	1	2	blocks	14	Baby and toys	Baby Carrier
+2476	1	2	blocks	14	Baby and toys	Baby Play Mat
+2477	1	2	blocks	14	Baby and toys	Playpen
+2478	1	1	blocks	14	Baby and toys	Kids Water Cup
+2479	1	1	bottle	14	Baby and toys	Bottle Brush
+2480	1	1	bottle	14	Baby and toys	Bottle Sterilizer
+2481	1	2	blocks	14	Baby and toys	Hip Seat Carrier
+2483	1	2	blocks	14	Baby and toys	Building Blocks
+2484	1	2	blocks	14	Baby and toys	Action Figure
+2485	1	2	blocks	14	Baby and toys	Scale Model
+2486	1	2	blocks	14	Baby and toys	Playing Cards
+2487	2	3	blocks	14	Baby and toys	RC Car
+2488	1	2	blocks	14	Baby and toys	Modeling Clay
+2489	1	2	blocks	14	Baby and toys	Crayons
+2490	1	2	blocks	14	Baby and toys	Jigsaw Puzzle
+2491	1	2	teddy	14	Baby and toys	Barbie Doll
+2492	1	2	transformer	14	Baby and toys	Transformers
+2493	1	2	blocks	14	Baby and toys	Ultraman
+2494	1	2	blocks	14	Baby and toys	Plastic Model Kit
+2496	1	2	blocks	14	Baby and toys	Watercolor Markers
+2497	1	1	blocks	14	Baby and toys	Infant Rice Cereal
+2498	1	2	blocks	14	Baby and toys	Fruit Puree
+2499	1	2	bread	14	Baby and toys	Teething Biscuits
+2501	1	1	bottle	14	Baby and toys	Breast Milk Storage Bags
+2502	1	1	blocks	14	Baby and toys	Baby Wipes
+2503	1	2	blocks	14	Baby and toys	Pull-Up Diapers
+2504	1	1	blocks	14	Baby and toys	Baby Powder
+2505	1	1	bottle	14	Baby and toys	Diaper Rash Cream
+2506	1	2	blocks	14	Baby and toys	Baby Nail Clippers
+2507	2	3	blocks	14	Baby and toys	Drone
+2508	1	2	blocks	14	Baby and toys	Paint Brushes
+2509	1	2	book	14	Baby and toys	Children's Books
+2510	2	3	blocks	14	Baby and toys	Kids Scooter
+2512	1	2	blocks	14	Baby and toys	Kids Inline Skates
+2513	1	2	blocks	14	Baby and toys	Kids Smartwatch
+2514	1	2	toothbrush	14	Baby and toys	Kids Toothbrush
+2515	1	2	petBowl	15	Pets	Pet Food
+2516	1	2	petBowl	15	Pets	Dog Food
+2517	1	2	petBowl	15	Pets	Cat Food
+2518	1	2	petBowl	15	Pets	Pet Treats
+2519	1	2	petBowl	15	Pets	Pet Deworming Medicine (Originator)
+2520	1	2	petBowl	15	Pets	Pet Leash
+2521	1	2	petBowl	15	Pets	Pet Collar
+2522	1	2	petBowl	15	Pets	Pet Bowl
+2523	1	1	petBowl	15	Pets	Pet Water Fountain
+2524	1	2	petBowl	15	Pets	Pet Toys
+2525	1	2	petBowl	15	Pets	Pet Grooming Comb
+2526	1	2	petBowl	15	Pets	Pet Nail Clippers
+2527	1	1	bottle	15	Pets	Pet Shampoo
+2528	1	2	petBowl	15	Pets	Pet Training Pads
+2529	1	2	petBowl	15	Pets	Pet Carrier
+2530	1	2	petBowl	15	Pets	Pet Clothing
+2531	1	2	petBowl	15	Pets	Pet Grooming Clipper
+2532	1	2	petBowl	15	Pets	Pet Probiotics
+2533	1	1	blister	15	Pets	Pet Calcium Tablets
+2536	1	2	petBowl	15	Pets	Pet Chew Treats
+2537	1	2	petBowl	15	Pets	Cat Litter Box
+2538	1	2	petBowl	15	Pets	Cat Litter Scoop
+2539	1	2	petBowl	15	Pets	Cat Scratching Board
+2540	1	2	petBowl	15	Pets	Cat Tree
+2541	3	4	sofa	15	Pets	Pet Bed
+2542	1	2	petBowl	15	Pets	Dog Leash
+2543	1	2	petBowl	15	Pets	Dog Muzzle
+2544	3	4	sofa	15	Pets	Dog Bed
+2545	1	2	petBowl	15	Pets	Pet Vaccine
+2546	1	2	petBowl	15	Pets	Aquarium
+2548	1	2	petBowl	15	Pets	Turtle Tank
+2549	1	2	handbag	15	Pets	Cat Carrier Bag
+2550	1	2	petBowl	15	Pets	Pet Stroller
+2551	1	2	handbag	15	Pets	Pet Backpack Carrier
+2552	1	2	sneaker	15	Pets	Pet Shoes
+2553	1	2	petBowl	15	Pets	Pet Raincoat
+2554	1	2	petBowl	15	Pets	Pet Toilet
+2555	1	2	petBowl	15	Pets	Cat Tunnel
+2556	1	2	petBowl	15	Pets	Cat Hammock
+2557	1	2	petBowl	15	Pets	Cat Scratching Mat
+2558	1	2	petBowl	15	Pets	Cat Litter Mat
+2559	1	2	petBowl	15	Pets	Cat Collar
+2560	1	2	petBowl	15	Pets	Dog Clothing
+2561	1	2	petBowl	15	Pets	Dog Mat
+2562	1	2	petBowl	15	Pets	Dog Toy
+2563	1	2	petBowl	15	Pets	Dog Chew Treats
+2565	1	1	bottle	15	Pets	Dog Milk Powder
+2566	1	1	blister	15	Pets	Dog Calcium Tablets
+2567	1	2	petBowl	15	Pets	Dog Probiotics
+2568	1	1	pen	16	Office	Gel Pen
+2569	1	1	pen	16	Office	Pencil
+2570	1	2	notebook	16	Office	Highlighter
+2571	1	2	notebook	16	Office	Notebook
+2572	1	2	notebook	16	Office	Folder
+2573	1	2	notebook	16	Office	Archive Box
+2574	1	2	stapler	16	Office	Stapler
+2575	1	1	notebook	16	Office	Paper Clip
+2577	1	1	bottle	16	Office	Glue
+2578	1	1	notebook	16	Office	Clear Tape
+2579	1	2	notebook	16	Office	Eraser
+2580	1	2	notebook	16	Office	Ruler
+2581	1	2	notebook	16	Office	Calculator
+2582	1	1	pen	16	Office	Marker Pen
+2583	1	1	notebook	16	Office	Printing Paper
+2584	1	1	notebook	16	Office	Paper Shredder
+2585	2	3	notebook	16	Office	Scanner
+2586	1	2	notebook	16	Office	Safe
+2587	3	4	sofa	16	Office	Ergonomic Office Chair
+2589	1	2	notebook	16	Office	Phone Stand
+2590	1	1	notebook	16	Office	Tablet
+2591	1	2	laptop	16	Office	Laptop
+2592	1	2	notebook	16	Office	Desktop Computer
+2593	1	2	notebook	16	Office	Mechanical Keyboard
+2594	1	2	weldRods	16	Office	Wireless Mouse
+2595	1	2	notebook	16	Office	Webcam
+2596	1	2	speaker	16	Office	Bluetooth Speaker
+2597	1	2	weldRods	16	Office	Wireless Charger
+2598	1	2	notebook	16	Office	Docking Station
+2610	2	3	cameraProp	16	Office	Camera
+2611	2	3	cameraProp	16	Office	Camera Lens
+2612	1	2	ding	16	Office	Tripod
+2613	1	2	notebook	16	Office	Memory Card
+2614	1	2	cameraProp	16	Office	Projector
+2615	1	2	notebook	16	Office	TV Box
+2616	1	2	notebook	16	Office	Game Console
+2617	1	2	battery	16	Office	Rechargeable Battery
+2619	3	4	car	17	Vehicles	Sedan
+2620	3	4	car	17	Vehicles	SUV
+2621	3	4	car	17	Vehicles	Pickup Truck
+2622	3	4	car	17	Vehicles	Electric Vehicle
+2623	2	3	bike	17	Vehicles	Electric Bicycle
+2624	2	3	bike	17	Vehicles	Motorcycle
+2625	1	2	tire	17	Vehicles	Tire
+2626	2	3	bottle	17	Vehicles	Engine Oil
+2627	1	2	battery	17	Vehicles	Automotive Battery
+2628	3	4	car	17	Vehicles	Spark Plug
+2629	3	4	car	17	Vehicles	Windshield Wiper
+2630	3	4	car	17	Vehicles	Air Filter
+2631	3	4	car	17	Vehicles	Oil Filter
+2632	3	4	car	17	Vehicles	Cabin Air Filter
+2633	1	2	lamp	17	Vehicles	Automotive Lamp
+2634	1	1	carbonSheet	17	Vehicles	Automotive Window Film
+2635	3	4	car	17	Vehicles	Dash Cam
+2636	3	4	car	17	Vehicles	Car Charger
+2637	3	4	car	17	Vehicles	Car Floor Mats
+2638	3	4	car	17	Vehicles	Car Phone Mount
+2639	3	4	car	17	Vehicles	Car Vacuum Cleaner
+2640	1	2	tire	17	Vehicles	Tire Inflator
+2641	3	4	car	17	Vehicles	Windshield Washer Fluid
+2642	3	4	car	17	Vehicles	Antifreeze
+2643	1	2	engine	17	Vehicles	Transmission Fluid
+2644	3	4	car	17	Vehicles	Fuel Additive
+2645	3	4	car	17	Vehicles	Car Wax
+2646	2	3	bottle	17	Vehicles	Car Wash Shampoo
+2647	3	4	car	17	Vehicles	Jump Starter
+2648	3	4	car	17	Vehicles	Car Power Inverter
+2649	3	4	car	17	Vehicles	Seat Cover
+2650	3	4	car	17	Vehicles	Steering Wheel Cover
+2651	3	4	car	17	Vehicles	Car Headrest Pillow
+2652	3	4	car	17	Vehicles	Lumbar Support Cushion
+2653	3	4	car	17	Vehicles	Neck Pillow
+2654	3	4	car	17	Vehicles	Car Refrigerator
+2655	3	4	car	17	Vehicles	Car Air Freshener
+2656	3	4	car	17	Vehicles	Car Air Freshener
+2657	3	4	car	17	Vehicles	Windshield Sunshade
+2658	3	4	car	17	Vehicles	Car Cover
+2659	2	3	cameraProp	17	Vehicles	Backup Camera
+2660	1	2	sensor	17	Vehicles	Parking Sensor
+2661	1	1	brickStack	18	Tools	Cement
+2662	1	2	boxPack	18	Tools	Rebar
+2663	1	1	brickStack	18	Tools	Ceramic Tile
+2664	1	2	boxPack	18	Tools	Flooring
+2665	1	2	boxPack	18	Tools	Gypsum Board
+2666	1	2	boxPack	18	Tools	Waterproofing Membrane
+2667	1	2	boxPack	18	Tools	Waterproof Coating
+2668	1	2	boxPack	18	Tools	Blockboard
+2669	1	2	boxPack	18	Tools	Glass
+2670	1	2	boxPack	18	Tools	Thermal Insulation Wool
+2671	1	2	boxPack	18	Tools	Latex Paint
+2672	1	2	boxPack	18	Tools	Wood Paint
+2673	1	2	pipe	18	Tools	PVC Pipe
+2674	1	1	pipe	18	Tools	PPR Water Pipe
+2675	1	2	weldRods	18	Tools	Electrical Wire
+2676	1	2	boxPack	18	Tools	Switches and Sockets
+2677	1	2	boxPack	18	Tools	Circuit Breaker
+2678	1	2	boxPack	18	Tools	Distribution Box
+2679	1	2	lamp	18	Tools	LED Strip Light
+2680	1	2	faucet	18	Tools	Faucet
+2681	1	2	boxPack	18	Tools	Shower Head
+2682	1	2	boxPack	18	Tools	Toilet
+2683	1	2	boxPack	18	Tools	Door Lock
+2684	1	2	boxPack	18	Tools	Hinge
+2685	1	2	boxPack	18	Tools	Screw
+2686	1	2	boxPack	18	Tools	Wrench
+2687	1	1	boxPack	18	Tools	Tape Measure
+2688	2	2	Drill	18	Tools	Electric Drill
+2689	1	1	grindingWheel	18	Tools	Abrasive Paper
+2690	1	2	boxPack	18	Tools	Floor Drain
+2691	1	2	faucet	18	Tools	Angle Valve
+2692	1	2	pipe	18	Tools	Flexible Hose
+2693	1	1	boxPack	18	Tools	Putty Powder
+2694	1	2	boxPack	18	Tools	Primer
+2695	1	1	boxPack	18	Tools	Tile Adhesive
+2696	1	2	pipe	18	Tools	PE Pipe
+2697	1	1	carbonSheet	18	Tools	Steel Plate
+2698	1	1	carbonSheet	18	Tools	Aluminum Plate
+2699	1	1	carbonSheet	18	Tools	Stainless Steel Plate
+2700	1	2	boxPack	18	Tools	Ecological Board
+2701	1	2	boxPack	18	Tools	Sand
+2702	1	2	boxPack	18	Tools	Gravel
+2703	1	1	brickStack	18	Tools	Red Brick
+2704	1	1	brickStack	18	Tools	Hollow Brick
+2705	1	2	boxPack	18	Tools	AAC Block
+2706	1	2	boxPack	18	Tools	Lime
+2707	1	2	boxPack	18	Tools	Gypsum
+2708	1	2	boxPack	18	Tools	Varnish
+2709	1	2	boxPack	18	Tools	Anti-rust Paint
+2710	1	1	boxPack	18	Tools	Tile Grout
+2711	1	2	boxPack	18	Tools	Structural Adhesive
+2712	1	2	boxPack	18	Tools	Foam Sealant
+2713	1	2	pipe	18	Tools	Copper Pipe
+2714	1	2	pipe	18	Tools	Galvanized Pipe
+2715	1	1	boxPack	18	Tools	Angle Steel
+2716	1	1	boxPack	18	Tools	Channel Steel
+2717	1	1	weldRods	18	Tools	Steel Wire Rope
+2718	1	2	boxPack	18	Tools	Self-Tapping Screw
+2719	1	2	boxPack	18	Tools	Door Stopper
+2720	1	2	boxPack	18	Tools	Door Handle
+2721	1	2	boxPack	18	Tools	Drawer Slide
+2722	1	2	boxPack	18	Tools	Door Closer
+2723	1	2	boxPack	18	Tools	Doorbell
+2724	1	1	boxPack	18	Tools	Aluminum Alloy Door and Window
+2725	1	1	boxPack	18	Tools	Thermal Break Aluminum Door and Window
+2726	1	2	boxPack	18	Tools	Insulation Board
+2727	1	2	boxPack	18	Tools	Extruded Polystyrene (XPS) Board
+2728	1	2	boxPack	18	Tools	Glass Wool
+2729	1	2	boxPack	18	Tools	Soundproofing Cotton
+2730	1	2	boxPack	18	Tools	Calcium Silicate Board
+2731	1	2	carbonSheet	18	Tools	Medium Density Fiberboard (MDF)
+2732	1	1	chipPack	18	Tools	Particleboard (Chipboard)
+2733	1	1	boxPack	18	Tools	Tile Grout Sealer (Tile Joint Filler)
+2734	1	2	boxPack	18	Tools	Security Door
+2735	1	2	boxPack	18	Tools	Wooden Door
+2736	1	2	boxPack	18	Tools	Screwdriver
+2737	1	2	boxPack	18	Tools	Combination Pliers (Linesman Pliers)
+2738	1	2	boxPack	18	Tools	Needle-Nose Pliers
+2739	1	2	boxPack	18	Tools	Diagonal Cutting Pliers
+2740	1	2	weldRods	18	Tools	Wire Cutter Pliers (Lineman's Pliers)
+2741	1	2	boxPack	18	Tools	Wrench Set
+2742	1	2	boxPack	18	Tools	Socket Wrench
+2743	1	2	boxPack	18	Tools	Utility Knife
+2744	1	2	boxPack	18	Tools	Hammer
+2745	1	2	boxPack	18	Tools	Angle Grinder
+2746	1	2	boxPack	18	Tools	Rotary Hammer
+2747	1	2	boxPack	18	Tools	Demolition Hammer (Jackhammer)
+2748	1	2	boxPack	18	Tools	Electric Planer
+2749	1	2	boxPack	18	Tools	Electric Screwdriver
+2750	1	2	boxPack	18	Tools	Impact Driver
+2751	1	2	boxPack	18	Tools	Switch
+2752	1	2	boxPack	18	Tools	Socket Outlet
+2753	1	2	boxPack	18	Tools	Plug
+2754	1	2	boxPack	18	Tools	Travel Adapter (Conversion Plug)
+2755	1	2	boxPack	18	Tools	Extension Cord
+2756	1	1	boxPack	18	Tools	Insulation Tape
+2757	1	2	boxPack	18	Tools	Multimeter
+2758	1	2	boxPack	18	Tools	Thermo-Hygrometer
+2759	1	1	boxPack	18	Tools	Double-Sided Tape
+2760	1	2	boxPack	18	Tools	Lighter
+2761	1	2	boxPack	18	Tools	Air Freshener
+2762	1	2	boxPack	18	Tools	Mothballs
+2763	1	2	wateringCan	19	Outdoors	Potting Soil
+2764	1	2	wateringCan	19	Outdoors	Pruning Shears
+2765	1	2	wateringCan	19	Outdoors	Lawn Mower
+2766	1	2	wateringCan	19	Outdoors	Barbecue Grill
+2767	1	2	wateringCan	19	Outdoors	Flashlight
+2768	1	2	wateringCan	19	Outdoors	Binoculars
+2769	1	2	wateringCan	19	Outdoors	Portable Power Station
+2770	1	2	wateringCan	19	Outdoors	Solar Charging Panel
+2771	1	2	wateringCan	19	Outdoors	Flower Fertilizer
+2772	1	2	wateringCan	19	Outdoors	Hedge Trimmer
+2773	1	2	wateringCan	19	Outdoors	Barbecue Tongs
+2774	1	2	wateringCan	19	Outdoors	Barbecue Brush
+2775	1	2	wateringCan	19	Outdoors	Camping Tarp (Canopy)
+2776	1	2	wateringCan	19	Outdoors	Shovel
+2777	1	2	wateringCan	19	Outdoors	Garden Tool Set
+2778	1	2	wateringCan	19	Outdoors	Picnic Basket
+2779	3	4	sofa	19	Outdoors	Folding Chair
+2780	1	2	wateringCan	19	Outdoors	Folding Table
+2781	1	2	ball	20	Fitness	Basketball
+2782	1	2	ball	20	Fitness	Soccer Ball
+2783	1	2	dumbbell	20	Fitness	Volleyball
+2784	1	2	ball	20	Fitness	Table Tennis Ball
+2785	1	2	dumbbell	20	Fitness	Shuttlecock
+2786	1	2	ball	20	Fitness	Tennis Ball
+2787	1	2	dumbbell	20	Fitness	Treadmill
+2788	1	2	dumbbell	20	Fitness	Yoga Mat
+2789	1	1	dumbbell	20	Fitness	Jump Rope
+2790	1	2	dumbbell	20	Fitness	Dumbbell
+2791	1	2	bike	20	Fitness	Exercise Bike
+2792	1	2	dumbbell	20	Fitness	Elliptical Trainer
+2793	2	3	dumbbell	20	Fitness	Rowing Machine
+2794	1	2	dumbbell	20	Fitness	Dumbbell Bench
+2795	1	1	dumbbell	20	Fitness	Pull-up Bar
+2796	1	2	dumbbell	20	Fitness	Push-up Stand
+2797	1	2	dumbbell	20	Fitness	Ab Roller
+2799	1	2	dumbbell	20	Fitness	Resistance Band
+2800	1	2	dumbbell	20	Fitness	Swimsuit
+2801	1	2	dumbbell	20	Fitness	Swimming Goggles
+2802	1	2	weldRods	20	Fitness	Fishing Rod
+2803	1	2	dumbbell	20	Fitness	Badminton Racket
+2804	1	2	dumbbell	20	Fitness	Tennis Racket
+2805	1	2	dumbbell	20	Fitness	Table Tennis Racket
+2806	1	2	ball	20	Fitness	Soccer Cleats
+2807	1	2	sneaker	20	Fitness	Basketball Shoe
+2808	1	2	sneaker	20	Fitness	Hiking Shoes
+2809	1	2	watch	20	Fitness	Sports Watch
+2810	1	2	tent	20	Fitness	Tent
+2811	1	2	handbag	20	Fitness	Sleeping Bag
+2812	1	2	dumbbell	20	Fitness	Camping Mat
+2813	3	4	sofa	20	Fitness	Folding Table and Chairs
+2815	1	2	dumbbell	20	Fitness	Grill
+2816	1	2	dumbbell	20	Fitness	Multi-tool Pliers
+2817	2	3	helmet	20	Fitness	Bicycle Helmet
+2819	2	3	pump	20	Fitness	Bike Pump
+2820	1	2	dumbbell	20	Fitness	Cycling Jersey
+2821	1	2	dumbbell	20	Fitness	Fishing Line
+2822	1	2	dumbbell	20	Fitness	Fish Hook
+2823	1	2	dumbbell	20	Fitness	Fishing Bait
+2824	1	2	dumbbell	20	Fitness	Skateboard
+2825	1	2	dumbbell	20	Fitness	Inline Skates
+2826	2	3	dumbbell	20	Fitness	Scooter
+2827	2	3	dumbbell	20	Fitness	Self-balancing Scooter
+2829	1	1	dumbbell	20	Fitness	Gas Stove
+2830	1	1	can	20	Fitness	Gas Canister
+2831	1	2	dumbbell	20	Fitness	Camping Cookware
+2832	3	4	sofa	20	Fitness	Folding Bed
+2833	1	2	dumbbell	20	Fitness	Hammock
+2834	1	2	dumbbell	20	Fitness	Camping Wagon
+2835	1	2	dumbbell	20	Fitness	Mosquito Repellent
+2836	1	2	cap	20	Fitness	Sun Hat
+2837	1	2	extinguisher	21	Emergency	Fire Extinguisher
+2838	1	2	sensor	21	Emergency	Smoke Alarm
+2839	1	1	sensor	21	Emergency	Gas Alarm
+2840	1	2	helmet	21	Emergency	Respirator Mask
+2841	1	2	helmet	21	Emergency	Safety Helmet
+2842	1	2	helmet	21	Emergency	Safety Glasses
+2843	1	2	helmet	21	Emergency	Earplug
+2844	1	2	helmet	21	Emergency	Protective Suit
+2845	1	2	helmet	21	Emergency	Protective Gloves
+2846	1	1	helmet	21	Emergency	Safety Rope
+2847	1	2	lamp	21	Emergency	Emergency Light
+2848	1	2	bread	21	Emergency	Compressed Biscuits
+2849	1	2	helmet	21	Emergency	Emergency Radio
+2850	1	2	helmet	21	Emergency	Reflective Vest
+2851	1	1	helmet	21	Emergency	Reflective Tape
+2852	1	2	helmet	21	Emergency	Dust Mask
+2853	1	2	helmet	21	Emergency	Particulate Respirator
+2854	1	2	helmet	21	Emergency	Safety Goggles
+2855	1	2	helmet	21	Emergency	Ear Muffs
+2856	1	1	blister	22	Health	Ganmaoling Granules
+2857	1	1	capsule	22	Health	Lianhua Qingwen Capsules (Originator)
+2858	1	1	bottle	22	Health	Huoxiang Zhengqi Oral Liquid
+2859	1	1	blister	22	Health	Banlangen Granules
+2860	1	1	blister	22	Health	Liuwei Dihuang Pill
+2861	1	1	blister	22	Health	Ejiao
+2862	1	1	blister	22	Health	Wuji Baifeng Pill
+2863	1	1	blister	22	Health	Adhesive Bandage
+2864	1	1	bottle	22	Health	Fengyoujing Medicated Oil
+2865	1	1	blister	22	Health	Cooling Balm
+2866	1	1	blister	22	Health	Zhenggushui (Originator)
+2867	1	1	bottle	22	Health	Huoluo Oil
+2868	1	1	blister	22	Health	Medicated Plaster
+2869	1	1	blister	22	Health	Fever Cooling Patch
+2870	1	1	blister	22	Health	Medical Cotton Swabs
+2871	1	1	blister	22	Health	Yunnan Baiyao Aerosol (Originator)
+2872	1	1	blister	22	Health	Yunnan Baiyao Plaster (Originator)
+2873	1	1	blister	22	Health	Jianwei Xiaoshi Tablets
+2874	1	1	blister	22	Health	Lactasin Tablets
+2875	1	1	blister	22	Health	Jinkui Shenqi Pill
+2876	1	1	blister	22	Health	Zhibai Dihuang Pill
+2877	1	1	blister	22	Health	Qiju Dihuang Pill
+2878	1	1	blister	22	Health	Xiaoyao Pill
+2879	1	1	blister	22	Health	Jiawei Xiaoyao Pill
+2880	1	1	blister	22	Health	Xiangsha Yangwei Pill
+2881	1	1	blister	22	Health	Fuzi Lizhong Pill
+2882	1	1	blister	22	Health	Buzhong Yiqi Pill
+2885	1	1	blister	22	Health	Niuhuang Jiedu Tablets
+2886	1	1	blister	22	Health	Calcium Tablets
+2887	1	1	bottle	22	Health	Fish Oil
+2888	1	1	blister	22	Health	Protein Powder
+2889	1	1	blister	22	Health	Probiotics
+2890	1	1	blister	22	Health	Vitamin B Complex
+2891	1	1	blister	22	Health	Vitamin E
+2892	1	1	blister	22	Health	Vitamin D
+2893	1	1	blister	22	Health	Lecithin
+2894	1	1	blister	22	Health	Collagen
+2895	1	1	blister	22	Health	Lutein
+2896	1	1	blister	22	Health	Coenzyme Q10
+2897	1	1	blister	22	Health	Glucosamine
+2898	1	1	blister	22	Health	Melatonin
+2899	1	1	seedBag	22	Health	Grape Seed Extract
+2901	1	1	blister	22	Health	Electric Shaver
+2902	1	1	brace	22	Health	Knee Brace
+2903	1	1	blister	22	Health	Lumbar Support
+2904	1	1	brace	22	Health	Wrist Brace
+2905	1	1	book	23	Books and audio	Books
+2906	1	1	book	23	Books and audio	Textbooks
+2907	1	1	book	23	Books and audio	Character Dictionaries
+2908	1	1	book	23	Books and audio	Maps
+2909	1	1	book	23	Books and audio	Magazines
+2910	1	1	book	23	Books and audio	Newspapers
+2911	1	1	book	23	Books and audio	Comics / Manga
+2913	1	1	grindingWheel	23	Books and audio	CD (Compact Disc)
+2914	1	1	vinyl	23	Books and audio	Vinyl Records
+2915	1	1	grindingWheel	23	Books and audio	Blu-ray Discs
+2916	1	1	stamp	23	Books and audio	Postage Stamps
+2917	1	1	book	23	Books and audio	Novels
+2918	1	1	book	23	Books and audio	Essays / Prose
+2919	1	1	book	23	Books and audio	Poetry
+2920	1	1	book	23	Books and audio	Popular Science Books
+2921	1	1	book	23	Books and audio	Reference Books
+2922	1	1	book	23	Books and audio	Dictionaries
+2923	1	1	book	23	Books and audio	Supplementary Teaching Materials
+2924	1	1	book	23	Books and audio	Wall Calendars
+2926	1	1	book	23	Books and audio	Postcards
+2927	1	1	grindingWheel	23	Books and audio	Game Discs
+2928	1	1	dvd	23	Books and audio	DVD
+2929	1	1	chipPack	24	Chips	AI Accelerator
+2930	1	1	chipPack	24	Chips	Graphics Processing Unit
+2931	1	1	chipPack	24	Chips	Central Processing Unit
+2932	1	1	chipPack	24	Chips	Field-programmable Gate Array
+2933	1	1	chipPack	24	Chips	DSP (Digital Signal Processor)
+2934	1	1	chipPack	24	Chips	Microcontroller Unit
+2935	1	1	chipPack	24	Chips	Memory Chip
+2936	1	1	chipPack	24	Chips	High Bandwidth Memory
+2937	1	2	sensor	24	Chips	CMOS Image Sensor
+2938	1	1	chipPack	24	Chips	RF Chip
+2939	1	1	chipPack	24	Chips	Power Management IC
+2940	1	1	chipPack	24	Chips	Power Semiconductor
+2941	1	1	chipPack	24	Chips	Silicon Carbide MOSFET
+2942	1	1	chipPack	24	Chips	Gallium Nitride HEMT
+2943	1	1	chipPack	24	Chips	SoC (System on Chip)
+2944	1	1	chipPack	24	Chips	Baseband Chip
+2945	1	1	chipPack	24	Chips	Wi-Fi Chips
+2946	1	1	chipPack	24	Chips	Bluetooth Chips
+2947	1	1	chipPack	24	Chips	GNSS Chips
+2948	1	1	chipPack	24	Chips	Automotive-grade Chip
+2949	1	1	chipPack	24	Chips	AI Training Chips
+2950	1	1	chipPack	24	Chips	Compute-in-Memory Chips
+2953	1	1	chipPack	24	Chips	Silicon Photonics Module
+2954	1	1	chipPack	24	Chips	Optical Transceiver
+2955	1	1	chipPack	24	Chips	CPO (Co-Packaged Optics)
+2956	1	1	chipPack	24	Chips	Advanced Packaging
+2957	1	1	chipPack	24	Chips	Chiplet
+2958	1	2	wafer	24	Chips	Large Silicon Wafers
+2959	1	1	chipPack	24	Chips	Photoresist
+2960	1	1	chipPack	24	Chips	Electronic Specialty Gases
+2961	1	1	chipPack	24	Chips	CMP Slurry
+2963	1	1	chipPack	24	Chips	Sputtering Target
+2964	1	1	chipPack	24	Chips	IC Packaging Substrates
+2965	1	1	chipPack	24	Chips	Lead Frames
+2966	1	2	weldRods	24	Chips	Bonding Wires
+2967	1	1	chipPack	24	Chips	Molding Compounds
+2968	1	1	chipPack	24	Chips	Photomasks
+2969	1	1	chipPack	24	Chips	Wet Electronic Chemicals
+2970	1	1	chipPack	24	Chips	Lithography System
+2971	1	1	chipPack	24	Chips	Etching System
+2972	1	1	chipPack	24	Chips	Thin-film Deposition System
+2973	1	1	chipPack	24	Chips	Ion Implanter
+2974	1	1	chipPack	24	Chips	CMP Equipment
+2975	1	2	wafer	24	Chips	Wafer Cleaning System
+2976	1	1	chipPack	24	Chips	Coater/Developer (Track) Equipment
+2978	1	2	wafer	24	Chips	Wafer Tester
+2979	1	2	wafer	24	Chips	Wafer Probers
+2980	1	1	chipPack	24	Chips	Test Handlers / Sorters
+2981	1	1	chipPack	24	Chips	Packaging Equipment
+2982	1	2	wafer	24	Chips	Wafer Dicing Saws
+2983	1	1	chipPack	24	Chips	Single-Crystal Growth Furnaces
+2984	1	1	chipPack	24	Chips	Epitaxial Reactors
+2985	1	1	chipPack	24	Chips	OLED Panel
+2986	1	1	chipPack	24	Chips	MiniLED Backlight
+2987	1	1	chipPack	24	Chips	MicroLED Chips
+2988	2	3	monitor	24	Chips	Flexible OLED Displays
+2990	1	1	chipPack	24	Chips	E-Paper
+2991	1	1	chipPack	24	Chips	Touch Screens / Touch Panels
+2992	2	3	monitor	24	Chips	Display Driver ICs (DDIC)
+2993	1	1	chipPack	24	Chips	Polarizer
+2994	1	1	chipPack	24	Chips	Cover Glass
+2995	1	1	chipPack	24	Chips	Optical Lens
+2996	2	3	cameraProp	24	Chips	Camera Module
+2997	1	1	chipPack	24	Chips	Acoustic Components
+2998	1	1	chipPack	24	Chips	VR Headset
+2999	1	1	chipPack	24	Chips	AR Glasses
+3000	1	1	chipPack	24	Chips	Smartwatch
+3001	1	2	weldRods	24	Chips	True Wireless Earbuds
+3003	1	2	phone	24	Chips	Foldable Smartphone
+3004	2	3	satellite	24	Chips	Satellite Communication Phone
+3005	1	2	phone	24	Chips	AI Smartphone
+3006	1	1	chipPack	24	Chips	AI PC
+3007	1	1	carbonSheet	25	Aero materials	Aerospace Titanium Alloy
+3011	1	1	carbonSheet	25	Aero materials	Nickel-based Superalloy
+3014	1	1	carbonSheet	25	Aero materials	Rare-earth Permanent Magnet
+3015	1	1	carbonSheet	25	Aero materials	Superconducting Material
+3018	1	1	carbonSheet	25	Aero materials	Aerospace Carbon Fiber
+3019	1	1	carbonSheet	25	Aero materials	Carbon/Carbon Composite
+3026	1	1	carbonSheet	25	Aero materials	Carbon Nanotube
+3031	1	1	bottle	25	Aero materials	Aerospace Honeycomb Core
+3032	1	1	carbonSheet	25	Aero materials	Aerospace Sealant
+3033	1	1	carbonSheet	25	Aero materials	Aerospace Coating
+3041	1	1	carbonSheet	25	Aero materials	Aviation Fuel
+3046	1	1	carbonSheet	25	Aero materials	Aerospace Fastener
+3047	1	1	bearing	25	Aero materials	Aerospace Bearing
+3049	1	1	carbonSheet	25	Aero materials	Aerospace Connector
+3050	1	1	sensor	25	Aero materials	Aerospace Sensor
+3053	1	1	carbonSheet	25	Aero materials	Carbon Fiber Prepreg
+3060	1	1	carbonSheet	25	Aero materials	Silicone Rubber Insulation Layer
+3061	1	1	carbonSheet	25	Aero materials	Ablative Thermal Protection Material
+3065	1	1	carbonSheet	25	Aero materials	Foam Core
+3070	1	1	vase	25	Aero materials	Ballistic Ceramic
+3071	1	1	carbonSheet	25	Aero materials	Ballistic Steel Plate
+3072	1	1	carbonSheet	25	Aero materials	Stab-Resistant Vest
+3074	2	3	blade	25	Aero materials	Single-crystal Turbine Blade
+3081	1	1	pipe	25	Aero materials	Combustor Flame Tube
+3084	2	3	engine	25	Aero materials	Aero-engine main shaft
+3085	1	1	carbonSheet	25	Aero materials	Aerospace seals
+3086	1	1	carbonSheet	25	Aero materials	Spacecraft structural panel
+3094	1	1	carbonSheet	25	Aero materials	Space-grade cable
+3095	1	1	carbonSheet	25	Aero materials	Space connector
+3096	1	1	carbonSheet	25	Aero materials	Space relay
+3097	1	1	chipPack	25	Aero materials	Radiation-hardened chip
+3099	1	1	battery	25	Aero materials	Space lithium-ion battery
+3101	1	1	carbonSheet	25	Aero materials	Spaceborne lidar
+3106	2	3	bottle	25	Aero materials	Liquid rocket engine
+3107	1	1	pump	25	Aero materials	Solid rocket motor
+3109	1	1	rocket	25	Aero materials	Rocket propellant tank
+3111	1	1	rocket	25	Aero materials	Spacecraft-rocket separation device
+3116	1	1	carbonSheet	25	Aero materials	Industrial CT
+3120	3	4	plane	26	Aerospace	Large Commercial Aircraft
+3121	3	4	plane	26	Aerospace	Helicopter
+3122	3	4	plane	26	Aerospace	General aviation aircraft
+3123	3	4	plane	26	Aerospace	Aeroengine
+3124	3	4	plane	26	Aerospace	Gas Turbine
+3125	2	3	rocket	26	Aerospace	Launch Vehicle
+3126	2	3	satellite	26	Aerospace	Communication Satellite
+3127	2	3	satellite	26	Aerospace	Earth Observation Satellite
+3128	2	3	satellite	26	Aerospace	Navigation Satellite
+3130	2	3	satellite	26	Aerospace	Satellite Bus
+3131	2	3	satellite	26	Aerospace	Satellite Solar Array
+3132	3	4	plane	26	Aerospace	On-board Computer
+3133	3	4	plane	26	Aerospace	Star tracker
+3134	2	3	grindingWheel	26	Aerospace	Reaction wheel
+3135	3	4	plane	26	Aerospace	Hall Effect Thruster
+3136	3	4	plane	26	Aerospace	Ion thruster
+3137	2	3	satellite	26	Aerospace	Satellite antenna
+3138	3	4	plane	26	Aerospace	Spaceborne transponder
+3139	2	3	cameraProp	26	Aerospace	Remote sensing camera
+3140	2	3	cameraProp	26	Aerospace	Multispectral camera
+3141	2	3	cameraProp	26	Aerospace	Hyperspectral camera
+3142	2	3	sonar	26	Aerospace	Synthetic Aperture Radar
+3143	3	4	plane	26	Aerospace	Laser communication terminal
+3144	3	4	plane	26	Aerospace	Electric Vertical Take-off and Landing Aircraft
+3145	3	4	plane	26	Aerospace	Industrial Drone
+3146	3	4	plane	26	Aerospace	Cargo Drone
+3148	3	4	plane	26	Aerospace	Flying car
+3149	2	3	engine	26	Aerospace	Video transmission module
+3150	2	3	cameraProp	26	Aerospace	Gimbal Camera
+3151	3	4	plane	26	Aerospace	Crewed Spacecraft
+3152	3	4	plane	26	Aerospace	Space station
+3153	3	4	plane	26	Aerospace	Lunar probe
+3155	3	4	plane	26	Aerospace	Lunar rover
+3156	3	4	plane	26	Aerospace	Mars rover
+3157	3	4	plane	26	Aerospace	Spacesuit
+3158	3	4	plane	26	Aerospace	Space food
+3159	3	4	robotArm	26	Aerospace	Space robotic arm
+3160	1	2	battery	27	Energy	Solid-state battery
+3161	1	2	battery	27	Energy	Sodium-ion battery
+3162	1	1	battery	27	Energy	Hydrogen Fuel Cell
+3163	1	2	battery	27	Energy	Electrolyzer
+3164	1	2	battery	27	Energy	Hydrogen Storage Tank
+3165	1	2	battery	27	Energy	PV Module
+3166	1	2	battery	27	Energy	TOPCon solar cell
+3167	1	2	battery	27	Energy	Nuclear Reactor
+3168	1	1	battery	27	Energy	Nuclear Fuel Assembly
+3169	1	2	battery	27	Energy	Tokamak Device
+3170	1	2	battery	27	Energy	Superconducting Magnet
+3171	1	2	battery	27	Energy	Perovskite Solar Cell
+3172	1	1	battery	27	Energy	Thin-Film Solar Cell
+3173	1	2	battery	27	Energy	PV Inverter
+3174	1	2	solarPanel	27	Energy	Photovoltaic Polysilicon
+3175	1	2	wafer	27	Energy	Photovoltaic Silicon Wafer
+3177	1	2	solarPanel	27	Energy	Photovoltaic Glass
+3178	1	1	solarPanel	27	Energy	Photovoltaic Encapsulation Film
+3179	2	3	windTurbine	27	Energy	Wind Turbine Blade
+3180	2	3	windTurbine	27	Energy	Wind Turbine Gearbox
+3181	2	3	windTurbine	27	Energy	Wind Turbine Bearing
+3182	2	3	windTurbine	27	Energy	Wind Turbine Tower
+3183	2	3	battery	27	Energy	Offshore Wind Submarine Cable
+3184	2	3	windTurbine	27	Energy	Wind Turbine
+3185	2	3	battery	27	Energy	Steam Generator
+3186	1	2	faucet	27	Energy	Nuclear-grade Valve
+3187	1	2	pipe	27	Energy	Nuclear-grade Pipe
+3188	1	1	battery	27	Energy	Nuclear Fuel
+3189	1	2	pump	27	Energy	Pumped-Storage Hydro Unit
+3190	1	2	battery	27	Energy	Flow Battery
+3191	1	2	battery	27	Energy	Lithium-ion Battery Energy Storage System
+3192	1	2	battery	27	Energy	PCS
+3194	3	4	robotArm	28	Robotics	Industrial Robotic Arm
+3195	2	3	robot	28	Robotics	Collaborative Robot
+3196	2	3	robot	28	Robotics	Humanoid Robot
+3197	2	3	robot	28	Robotics	Quadruped Robot
+3198	2	3	robot	28	Robotics	Surgical Robot
+3199	2	3	robot	28	Robotics	Logistics Robot
+3200	2	3	robot	28	Robotics	Robot Speed Reducer
+3201	2	3	pump	28	Robotics	Robot Servo Motor
+3203	2	3	robot	28	Robotics	Automotive LiDAR
+3204	2	3	sonar	28	Robotics	Millimeter-wave Radar
+3205	2	3	plc	28	Robotics	Intelligent Driving Domain Controller
+3206	2	3	robot	28	Robotics	Smart Cockpit
+3207	2	3	battery	28	Robotics	Battery Swap Station
+3208	2	3	robot	28	Robotics	EV Charging Pile
+3209	2	3	robot	28	Robotics	Service Robot
+3210	2	3	robot	28	Robotics	Food Delivery Robot
+3211	2	3	robot	28	Robotics	Cleaning Robot
+3212	2	3	robot	28	Robotics	Companion Robot
+3213	2	3	robot	28	Robotics	Educational Robot
+3215	2	3	robot	28	Robotics	Robotic Dexterous Hand
+3216	2	3	sensor	28	Robotics	Torque Sensor
+3217	2	3	robot	28	Robotics	Encoder
+3218	2	3	cameraProp	28	Robotics	3D Vision Camera
+3219	2	3	plc	28	Robotics	Motion Controller
+3220	2	3	robot	28	Robotics	Robot Joint Module
+3221	3	4	serverRack	29	Computing	Quantum Computer
+3222	1	1	chipPack	29	Computing	Quantum Chip
+3223	3	4	serverRack	29	Computing	Dilution Refrigerator
+3224	3	4	serverRack	29	Computing	Quantum Communication Equipment
+3225	3	4	serverRack	29	Computing	Quantum Key Distribution Terminal
+3226	3	4	serverRack	29	Computing	Superconducting Qubit
+3228	3	4	serverRack	29	Computing	AI Server
+3229	3	4	serverRack	29	Computing	Data Center Switch
+3230	3	4	serverRack	29	Computing	Data Processing Unit (DPU)
+3231	3	4	serverRack	29	Computing	Optical Quantum Computer
+3232	3	4	serverRack	29	Computing	Quantum Dot
+3233	1	2	sensor	29	Computing	Quantum Sensor
+3234	1	2	sonar	29	Computing	Quantum Radar
+3235	3	4	serverRack	29	Computing	Supercomputer
+3236	1	2	bottle	29	Computing	Liquid-Cooled Server
+3238	1	1	bottle	30	Biotech	Gene Editing Therapy (Originator)
+3242	1	1	bottle	30	Biotech	Cell Culture Medium
+3245	1	1	bottle	30	Biotech	High-throughput Sequencer
+3252	1	1	bottle	30	Biotech	Deep Brain Stimulator
+3256	3	4	submersible	31	Marine	Manned Submersible
+3257	3	4	submersible	31	Marine	Unmanned Underwater Vehicle
+3258	3	4	submersible	31	Marine	Submarine Optical Cable
+3259	3	4	submersible	31	Marine	ROV Underwater Robot
+3260	3	4	submersible	31	Marine	AUV Autonomous Underwater Vehicle
+3261	2	3	sonar	31	Marine	Sonar
+3262	3	4	submersible	31	Marine	Underwater Acoustic Communication
+3264	3	4	submersible	31	Marine	Icebreaker
+3265	3	4	submersible	31	Marine	Polar Research Vessel
+3266	2	3	printer3d	32	Manufacturing	Metal 3D Printer
+3267	3	4	machine	32	Manufacturing	Bioprinter
+3268	3	4	machine	32	Manufacturing	Titanium Alloy Powder
+3269	2	3	carbonSheet	32	Manufacturing	Fiber Laser
+3270	3	4	machine	32	Manufacturing	Laser Processing Equipment
+3271	3	4	machine	32	Manufacturing	Biodegradable Plastic
+3272	3	4	machine	32	Manufacturing	Bio-based Polyamide
+3273	3	4	machine	32	Manufacturing	PHA
+3274	3	4	machine	32	Manufacturing	High-entropy Alloy
+3275	3	4	machine	32	Manufacturing	Metallic Glass
+3276	3	4	machine	32	Manufacturing	Metal Matrix Composite
+3277	2	3	vase	32	Manufacturing	Ultra-high Temperature Ceramic
+3278	2	3	vase	32	Manufacturing	Zirconia Ceramic
+3279	2	3	vase	32	Manufacturing	Piezoelectric Ceramic
+3280	3	4	machine	32	Manufacturing	Magnetic Material
+3281	3	4	machine	32	Manufacturing	Rare Earth Luminescent Material
+3282	3	4	machine	32	Manufacturing	Catalytic Material
+3283	3	4	machine	32	Manufacturing	Separation Membrane
+3284	3	4	machine	32	Manufacturing	Ion Exchange Membrane
+3285	3	4	machine	32	Manufacturing	Proton Exchange Membrane
+3286	3	4	machine	32	Manufacturing	Solid Electrolyte
+3288	3	4	machine	32	Manufacturing	Lithium Iron Phosphate Cathode
+3289	3	4	machine	32	Manufacturing	Ternary Cathode
+3291	2	3	battery	32	Manufacturing	Battery Electrolyte
+3292	2	3	battery	32	Manufacturing	Battery Separator
+3293	1	1	carbonSheet	32	Manufacturing	Copper Foil
+3294	1	1	carbonSheet	32	Manufacturing	Aluminum Foil
+3295	1	2	sensor	33	Smart home	Smart Door Lock
+3296	1	2	sensor	33	Smart home	Smart Bulb
+3297	1	2	sensor	33	Smart home	Smart Socket
+3299	2	3	cameraProp	33	Smart home	Smart Camera
+3300	1	2	sensor	33	Smart home	Smart Doorbell
+3301	1	2	sensor	33	Smart home	Smart Gateway
+3302	1	2	sensor	33	Smart home	Smart Clothes Drying Rack
+3303	1	2	sensor	33	Smart home	Smart Band
+3304	1	2	sensor	33	Smart home	E-reader
+3305	1	2	sensor	33	Smart home	Over-ear Headphones
+3306	2	3	cameraProp	33	Smart home	Action Camera
+3307	1	2	sensor	33	Smart home	Handheld Gimbal
+3308	1	2	sensor	33	Smart home	GaN Charger
+3309	1	1	ingot	34	Raw materials	Structural Steel
+3312	1	1	brickStack	34	Raw materials	Cemented Carbide
+3313	1	1	ingot	34	Raw materials	Copper and Copper Alloys
+3314	1	1	ingot	34	Raw materials	Metal Powder
+3318	1	1	wafer	34	Raw materials	Electronic-grade Silicon Wafer
+3319	1	1	carbonSheet	34	Raw materials	Carbon Fiber
+3325	1	1	ingot	34	Raw materials	Polyurethane Material
+3326	1	1	ingot	34	Raw materials	Epoxy Resin
+3328	1	1	ingot	34	Raw materials	Polyolefin
+3329	1	1	ingot	34	Raw materials	PTFE
+3330	1	1	gasCylinder	34	Raw materials	Industrial Gas
+3333	1	1	ingot	34	Raw materials	Helium
+3335	1	1	ingot	34	Raw materials	Electronic-grade Hydrogen Peroxide
+3338	1	1	ingot	34	Raw materials	Industrial Lubricant
+3339	1	1	ingot	34	Raw materials	Metalworking Fluid
+3341	1	1	carbonSheet	34	Raw materials	Aerospace Carbon Fiber Prepreg
+3343	1	1	ingot	34	Raw materials	Aerospace Titanium Forging
+3346	1	1	ingot	34	Raw materials	Titanium Alloy Bar
+3349	1	1	bearing	34	Raw materials	Bearing Steel
+3353	1	1	carbonSheet	34	Raw materials	PTFE Sheet
+3356	1	1	ingot	34	Raw materials	Epoxy Prepreg
+3357	1	1	carbonSheet	34	Raw materials	Structural Adhesive Film
+3359	2	3	ingot	34	Raw materials	Carbide Drill
+3360	1	1	faucet	34	Raw materials	Tap
+3362	1	1	grindingWheel	34	Raw materials	Abrasive Belt
+3363	1	1	ingot	34	Raw materials	Polishing Compound
+3366	3	4	machine	35	Industrial tools	Five-axis Machining Center
+3367	3	4	machine	35	Industrial tools	CNC Lathe
+3368	2	3	laserCutter	35	Industrial tools	Laser Cutting Machine
+3370	2	3	book	35	Industrial tools	Tool Magazine
+3371	2	3	plc	35	Industrial tools	CNC Controller
+3372	3	4	machine	35	Industrial tools	Precision Spindle
+3373	3	4	machine	35	Industrial tools	Precision Ball Screw
+3374	3	4	machine	35	Industrial tools	Precision Fixture
+3375	3	4	machine	35	Industrial tools	CMP Polisher
+3376	3	4	machine	35	Industrial tools	Coater/Developer
+3377	2	3	wafer	35	Industrial tools	Wafer Dicer
+3378	2	3	pump	35	Industrial tools	Vacuum Pump
+3379	2	3	plc	35	Industrial tools	Mass Flow Controller
+3380	3	4	machine	35	Industrial tools	Ultrafast Laser
+3381	2	3	weldRods	35	Industrial tools	Laser Welding Machine
+3382	2	3	printer3d	35	Industrial tools	Polymer 3D Printer
+3383	2	3	printer3d	35	Industrial tools	Composite 3D Printer
+3384	3	4	machine	35	Industrial tools	3D Printing Material
+3385	2	3	pump	35	Industrial tools	Industrial Motor
+3386	3	4	machine	35	Industrial tools	Variable Frequency Drive
+3387	3	4	machine	35	Industrial tools	Robot Joint Reducer
+3388	2	3	pump	35	Industrial tools	Industrial Pump
+3389	2	3	faucet	35	Industrial tools	Industrial Valve
+3390	2	3	compressor	35	Industrial tools	Air Compressor
+3391	3	4	machine	35	Industrial tools	Vacuum System
+3393	3	4	machine	35	Industrial tools	Pneumatic Component
+3394	2	3	gearMesh	35	Industrial tools	Industrial Gearbox
+3395	3	4	robotArm	35	Industrial tools	Industrial Robot
+3396	3	4	machine	35	Industrial tools	SCARA Robot
+3398	3	4	machine	35	Industrial tools	Machine Vision System
+3399	3	4	machine	35	Industrial tools	PLC
+3400	3	4	machine	35	Industrial tools	DCS
+3401	2	3	sensor	35	Industrial tools	Industrial Sensor
+3402	2	3	cameraProp	35	Industrial tools	Machine Vision Camera
+3403	3	4	machine	35	Industrial tools	Coordinate Measuring Machine
+3404	3	4	machine	35	Industrial tools	Laser Interferometer
+3405	3	4	machine	35	Industrial tools	Optical Spectrometer
+3407	2	3	microscope	35	Industrial tools	Electron Microscope
+3408	3	4	machine	35	Industrial tools	Laser Distance Meter
+3409	2	3	cameraProp	35	Industrial tools	Infrared Thermal Camera
+3410	3	4	machine	35	Industrial tools	Industrial Endoscope
+3411	3	4	machine	35	Industrial tools	Tension Meter
+3412	3	4	machine	35	Industrial tools	Vibration Analyzer
+3413	3	4	machine	35	Industrial tools	Linear Module
+3414	2	3	gasCylinder	35	Industrial tools	Electric Cylinder
+3415	3	4	machine	35	Industrial tools	Rotary Table
+3416	3	4	machine	35	Industrial tools	Chuck
+3417	3	4	machine	35	Industrial tools	Industrial Spring
+3419	3	4	machine	35	Industrial tools	Brake
+3420	3	4	machine	35	Industrial tools	Clutch
+3421	3	4	machine	35	Industrial tools	Industrial Filter
+3422	3	4	machine	35	Industrial tools	Filter Element
+3423	3	4	machine	35	Industrial tools	Oil-water Separator
+3424	3	4	machine	35	Industrial tools	Desiccant Dryer
+3425	3	4	machine	35	Industrial tools	Nitrogen Generator
+3426	3	4	machine	35	Industrial tools	Industrial Mixer
+3427	3	4	machine	35	Industrial tools	Reactor Vessel
+3428	3	4	machine	35	Industrial tools	Storage Tank
+3430	3	4	machine	35	Industrial tools	Industrial Chiller
+3431	2	3	pump	35	Industrial tools	Heat Pump
+3432	3	4	machine	35	Industrial tools	Dust Collector
+3433	3	4	machine	35	Industrial tools	Wastewater Treatment Equipment
+3434	3	4	machine	35	Industrial tools	Membrane Module
+3435	3	4	machine	35	Industrial tools	Air Separation Unit
+3436	3	4	machine	35	Industrial tools	Industrial Lighting
+3438	3	4	machine	35	Industrial tools	Switchgear Cabinet
+3439	3	4	machine	35	Industrial tools	UPS
+3440	3	4	machine	35	Industrial tools	Soft Starter
+3441	3	4	machine	35	Industrial tools	Fuse
+3442	3	4	machine	35	Industrial tools	Surge Protector
+3443	3	4	machine	35	Industrial tools	Aeroengine Module
+3444	3	4	machine	35	Industrial tools	Superconducting Magnet
+3445	3	4	machine	35	Industrial tools	Superconducting Quantum Computer
+3446	1	1	chipPack	35	Industrial tools	AI Inference Chip
+3447	3	4	machine	35	Industrial tools	Diesel Generator Set
+3448	3	4	machine	35	Industrial tools	Hydraulic Excavator
+3449	3	4	machine	35	Industrial tools	Mining Dump Truck
+3450	3	4	machine	35	Industrial tools	Wheeled Tractor
+3451	3	4	machine	35	Industrial tools	Rock Drilling Rig
+3452	2	3	engine	35	Industrial tools	Marine Low-speed Engine
+3453	3	4	machine	35	Industrial tools	Dynamic Positioning System
+3455	2	3	gearMesh	35	Industrial tools	Gearmotor
+3456	2	3	faucet	35	Industrial tools	Modular Hydraulic Valve
+3457	2	3	compressor	35	Industrial tools	Oil-free Air Compressor
+3458	2	3	windTurbine	35	Industrial tools	Offshore Wind Turbine
+3459	1	2	sensor	36	Automation	Photoelectric Sensor
+3460	1	2	sensor	36	Automation	Proximity Sensor
+3462	1	2	plc	36	Automation	Flow Meter
+3463	1	2	plc	36	Automation	Temperature Transmitter
+3464	1	2	plc	36	Automation	Level Gauge
+3465	1	2	plc	36	Automation	Barcode Reader
+3466	1	2	plc	36	Automation	Safety Light Curtain
+3467	1	2	plc	36	Automation	Servo Drive
+3468	1	2	plc	36	Automation	Contactor
+3470	1	2	plc	36	Automation	Safety Relay
+3471	1	2	plc	36	Automation	Industrial HMI
+3472	1	2	plc	36	Automation	Industrial PC
+3473	1	2	plc	36	Automation	Industrial Power Supply
+3474	1	2	faucet	36	Automation	Pneumatic Solenoid Valve
+3475	1	2	gasCylinder	36	Automation	Pneumatic Cylinder
+3476	1	2	plc	36	Automation	Air Preparation Unit
+3477	2	3	pump	36	Automation	Hydraulic Pump
+3478	1	2	faucet	36	Automation	Hydraulic Valve
+3479	1	2	gasCylinder	36	Automation	Hydraulic Cylinder
+3480	1	2	pump	36	Automation	Hydraulic Motor
+3482	1	2	plc	36	Automation	Seal
+3483	1	2	plc	36	Automation	O-ring
+3484	1	2	plc	36	Automation	Mechanical Seal
+3485	1	2	plc	36	Automation	Timing Belt
+3486	1	2	plc	36	Automation	Drive Chain
+3487	2	3	heatExchanger	37	Process equipment	Plate Heat Exchanger
+3488	2	3	heatExchanger	37	Process equipment	Shell and Tube Heat Exchanger
+3489	2	3	reactor	37	Process equipment	Centrifugal Separator
+3490	2	3	reactor	37	Process equipment	Homogenizer
+3491	2	3	reactor	37	Process equipment	Aseptic Filling Machine
+3492	2	3	reactor	37	Process equipment	Labeling Machine
+3494	2	3	reactor	37	Process equipment	Offset Printing Press
+3495	2	3	reactor	37	Process equipment	Extruder
+3496	2	3	reactor	37	Process equipment	Hot Runner System
+3497	2	3	reactor	37	Process equipment	Mold Base
+3498	2	3	reactor	37	Process equipment	Robot End Effector
+3499	2	3	reactor	37	Process equipment	Automated Assembly Line
+3500	2	3	reactor	37	Process equipment	Warehouse Automation System
+3501	1	1	boxPack	38	Supplies	Industrial Wipe
+3502	1	2	boxPack	38	Supplies	Industrial Adhesive
+3503	1	2	boxPack	38	Supplies	Industrial Sealant
+3504	1	2	boxPack	38	Supplies	Anti-corrosion Coating
+3505	1	2	grindingWheel	38	Supplies	Abrasive
+3506	1	2	grindingWheel	38	Supplies	Grinding Wheel
+3507	1	1	grindingWheel	38	Supplies	Cutting Disc
+3508	1	2	boxPack	38	Supplies	Polishing Pad
+3509	1	2	boxPack	38	Supplies	Industrial Filter Membrane
+3510	1	2	boxPack	38	Supplies	Industrial Activated Carbon
+3512	1	2	boxPack	38	Supplies	Respiratory Protection Mask
+3513	1	2	boxPack	38	Supplies	Chemical-resistant Glove
+3514	1	2	battery	38	Supplies	Battery Separator
+3515	1	2	battery	38	Supplies	Battery Cathode Material
+3516	1	2	battery	38	Supplies	Battery Anode Material
+3517	1	2	vase	38	Supplies	Industrial Ceramic
+3518	1	2	boxPack	38	Supplies	Industrial Glass
+3519	1	2	boxPack	38	Supplies	Graphite Material
+3521	1	2	engine	38	Supplies	Engineering Plastic
+3522	1	2	weldRods	38	Supplies	Welding Electrode
+3523	1	2	weldRods	38	Supplies	Welding Wire
+3524	1	2	weldRods	38	Supplies	Welding Flux
+3525	1	1	boxPack	38	Supplies	Solder Paste
+3526	1	2	boxPack	38	Supplies	Brazing Filler Metal
+3527	1	2	pipe	38	Supplies	Heat Shrink Tubing
+3529	1	2	boxPack	38	Supplies	Thermal Pad
+3530	1	2	boxPack	38	Supplies	Industrial Connector
+3531	1	1	boxPack	38	Supplies	Cable Carrier
+3532	1	2	boxPack	38	Supplies	Terminal Block
+3533	1	2	boxPack	38	Supplies	Copper Busbar
+3534	1	2	boxPack	38	Supplies	Busway
+3535	1	1	boxPack	38	Supplies	Cable Tray
+3536	1	1	chipPack	39	Components	MLCC
+3537	1	1	chipPack	39	Components	Connector
+3538	1	1	chipPack	39	Components	Relay
+3539	1	2	sensor	39	Components	MEMS Sensor
+3540	1	1	chipPack	39	Components	LiDAR
+3542	1	1	chipPack	39	Components	Industrial Ethernet Switch
+3543	2	3	cameraProp	39	Components	Industrial Camera
+3544	2	3	engine	39	Components	Projection Optical Engine
+3545	1	1	chipPack	39	Components	Laser Source
+3546	3	4	serverRack	39	Components	Server
+3547	1	1	chipPack	39	Components	Enterprise SSD
+3548	1	1	chipPack	39	Components	Hard Disk Drive
+3549	1	1	chipPack	39	Components	Network Switch
+3550	1	1	chipPack	39	Components	5G Base Station
+3551	1	1	chipPack	39	Components	Optical Transport Equipment
+3552	1	1	chipPack	39	Components	GNSS Module
+3554	1	2	phone	39	Components	Smartphone
+3555	2	3	cameraProp	39	Components	Digital Camera
+3556	1	1	chipPack	39	Components	Game Console
+3557	1	1	chipPack	39	Components	Cylindrical Lithium-ion Cell
+3558	1	1	chipPack	39	Components	Prismatic Lithium-ion Cell
+3559	1	2	battery	39	Components	EV Battery Module
+3560	1	1	chipPack	39	Components	Energy Storage Cell
+3561	1	2	wafer	39	Components	300mm Logic Wafer
+3562	1	2	wafer	39	Components	Wafer Foundry Service
+3563	1	2	pcb	39	Components	Motherboard
+3564	1	2	laptop	39	Components	Gaming Laptop
+3565	1	2	pcb	39	Components	Memory Module
+3566	1	2	battery	39	Components	Power Bank
+3567	2	3	transformer	40	Power	Steam Turbine
+3568	2	3	transformer	40	Power	Industrial Boiler
+3569	2	3	transformer	40	Power	High-voltage Transformer
+3570	2	3	transformer	40	Power	Switchgear
+3571	1	1	transformer	40	Power	Power Cable
+3572	3	4	plane	41	Transport	Business Jet
+3573	3	4	plane	41	Transport	Regional Aircraft
+3574	3	4	plane	41	Transport	Avionics System
+3575	2	3	gearMesh	41	Transport	Landing Gear
+3576	3	4	plane	41	Transport	Deep Space Probe
+3577	2	3	plc	41	Transport	UAV Flight Controller
+3578	3	4	plane	41	Transport	Hybrid Vehicle
+3579	1	1	chipPack	41	Transport	Autonomous Driving Chip
+3580	2	3	tire	41	Transport	Automotive Tire
+3581	3	4	plane	41	Transport	High-speed Train
+3582	3	4	plane	41	Transport	Industrial Locomotive
+3583	3	4	plane	41	Transport	Container Ship
+3585	3	4	plane	41	Transport	Luxury Sedan
+3586	3	4	plane	41	Transport	Luxury SUV
+3587	3	4	plane	41	Transport	Passenger Car
+3588	3	4	plane	41	Transport	Off-road Vehicle
+3589	3	4	plane	41	Transport	Commercial Vehicle
+3590	2	3	engine	41	Transport	Automotive Engine
+3591	2	3	engine	41	Transport	Automotive Transmission
+3592	3	4	plane	41	Transport	Automotive Braking System
+3593	3	4	plane	41	Transport	Automotive Steering System
+3595	3	4	sofa	41	Transport	Automotive Seat
+3596	3	4	plane	41	Transport	Automotive Wiring Harness
+3597	3	4	plane	41	Transport	Automotive Lighting
+3598	3	4	plane	41	Transport	Military Aircraft
+3599	3	4	plane	41	Transport	Military Helicopter
+3600	2	3	satellite	41	Transport	Military Satellite
+3601	3	4	plane	41	Transport	Economy Car
+3602	3	4	plane	41	Transport	Full-size American SUV
+3603	3	4	plane	41	Transport	Startup Electric Sedan
+3604	3	4	plane	41	Transport	Luxury Electric Sedan
+3605	3	4	plane	41	Transport	Autonomous Driving System
+3606	1	1	firstAid	42	Health technology	Small-molecule Innovative Drug (Originator)
+3607	1	1	firstAid	42	Health technology	Vaccine (Originator)
+3608	1	1	firstAid	42	Health technology	Insulin (Originator)
+3614	1	1	firstAid	42	Health technology	Ultrasound System
+3616	1	1	firstAid	42	Health technology	Vascular Stent
+3618	1	1	firstAid	42	Health technology	In Vitro Diagnostic Reagent
+3619	1	1	firstAid	42	Health technology	DNA Sequencer
+3620	1	1	firstAid	42	Health technology	Chromatography System
+3626	1	1	firstAid	42	Health technology	Statin (Originator)
+3627	1	1	firstAid	42	Health technology	Antihypertensive Drug (Originator)
+3628	1	1	firstAid	42	Health technology	Antidepressant (Originator)
+3629	1	1	firstAid	42	Health technology	Gastrointestinal Drug (Originator)
+3631	1	1	firstAid	42	Health technology	Biosimilar (Generic)
+3634	1	1	bottle	43	Lifestyle	Coffee
+3635	1	2	handbag	43	Lifestyle	Spirits
+3636	1	2	handbag	43	Lifestyle	Luxury Handbag
+3637	1	2	watch	43	Lifestyle	Luxury Watch
+3638	1	2	handbag	43	Lifestyle	Luxury Ready-to-wear
+3639	1	2	handbag	43	Lifestyle	Outdoor Hardshell Jacket
+3640	1	2	handbag	43	Lifestyle	Fast-fashion Apparel
+3641	1	2	handbag	43	Lifestyle	Fine Jewelry
+3642	1	2	handbag	43	Lifestyle	Sportswear
+3644	1	2	handbag	43	Lifestyle	Power Tool
+3645	1	2	handbag	43	Lifestyle	Hand Tool
+3646	1	1	handbag	43	Lifestyle	Industrial Tape
+3647	1	2	handbag	43	Lifestyle	Skincare Product
+3648	1	2	handbag	43	Lifestyle	Makeup
+3649	1	2	handbag	43	Lifestyle	Designer Handbag
+3650	1	2	handbag	43	Lifestyle	American Casual Apparel
+3651	1	1	bottle	44	Mining	Crude Oil
+3653	1	1	ore	44	Mining	Polyethylene
+3654	1	1	ore	44	Mining	Polypropylene
+3656	1	1	ore	44	Mining	Iron Ore
+3658	1	1	ore	44	Mining	Copper Concentrate
+3659	1	1	ore	44	Mining	Lithium Hydroxide
+3661	1	2	watch	45	Consumer goods	Dive Watch
+3662	1	2	watch	45	Consumer goods	Chronograph Watch
+3663	1	2	watch	45	Consumer goods	Dress Watch
+3664	1	2	watch	45	Consumer goods	Fine Necklace
+3665	1	2	watch	45	Consumer goods	Diamond Ring
+3666	1	2	watch	45	Consumer goods	Cashmere Scarf
+3667	1	2	watch	45	Consumer goods	Silk Scarf
+3668	1	2	watch	45	Consumer goods	Leather Belt
+3669	1	2	handbag	45	Consumer goods	Travel Bag
+3670	1	2	watch	45	Consumer goods	Tailored Suit
+3671	1	2	watch	45	Consumer goods	Denim Jacket
+3672	1	2	sneaker	45	Consumer goods	Running Shoe
+3673	1	2	sneaker	45	Consumer goods	Hiking Boot
+3674	1	2	handbag	45	Consumer goods	Backpack
+3675	1	2	handbag	45	Consumer goods	Leather Wallet
+3676	1	1	bottle	45	Consumer goods	Premium Face Cream
+3677	2	3	cameraProp	45	Consumer goods	Camera Lens
+3678	1	2	watch	45	Consumer goods	Luxury Coupe
+3679	2	3	watch	45	Consumer goods	Multi-purpose Vehicle
+3680	1	2	watch	45	Consumer goods	Strength Training Equipment
+3681	3	4	sofa	45	Consumer goods	Designer Chair
