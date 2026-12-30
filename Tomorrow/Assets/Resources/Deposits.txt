@@ -1,0 +1,8756 @@
+Li Na K Rb Cs Fr Be Mg Ca Sr Ba Ra Sc Y Ti Zr Hf V Nb Ta Cr Mo W Mn Tc Re Fe Ru Os Co Rh Ir Ni Pd Pt Cu Ag Au Zn Cd Hg Al Ga In Tl Sn Pb Bi Po La Ce Pr Nd Pm Sm Eu Gd Tb Dy Ho Er Tm Yb Lu Ac Th Pa U Np Pu Am Cm Bk Cf Es Fm Md No Lr Rf Db Sg Bh Hs Mt Ds Rg Cn Nh Fl Mc Lv
+297755|Gas Oil|
+301209|Gas Oil|
+302936|Gas Oil|
+302938|Gas Oil|
+304663|Gas Oil|
+306372|Coal|
+306395|Gas|
+306396|Gas Oil|
+308119|Gas Oil|
+309842|Gas|
+309848|Gas Oil|
+313301|Gas Oil|
+316754|Gas Oil|
+318469|Coal|
+325388|Gas Oil|
+325389|Gas Oil|
+327113|Gas Oil|
+344407|Au|
+358229|Gas Oil|
+358231|Gas Oil|
+358232|Gas Oil|
+358233|Gas Oil|
+358234|Gas Oil|
+358236|Gas Oil|
+359954|Gas Oil|
+359957|Gas Oil|
+359958|Gas Oil|
+359959|Gas Oil|
+359960|Gas Oil|
+359962|Gas Oil|
+359963|Gas Oil|
+361682|Gas Oil|
+361683|Gas Oil|
+361684|Gas Oil|
+361685|Gas Oil|
+361686|Gas Oil|
+363411|Gas Oil|
+363412|Gas Oil|
+363413|Gas Oil|
+364554|Coal|
+365142|Gas Oil|
+365143|Gas Oil|
+365144|Gas Oil|
+365145|Gas Oil|
+366277|Coal|
+366278|Coal|
+366869|Gas Oil|
+366870|Gas Oil|
+366871|Gas Oil|
+366872|Gas Oil|
+366873|Gas Oil|
+366874|Gas Oil|
+366875|Gas Oil|
+366876|Gas Oil|
+369740|Coal|
+371474|Au W|
+373786|Gas Oil|
+387033|Coal|
+392786|Ag Pb|Bi
+393824|Coal|
+395670|Coal|
+397274|Cu|Ag Au Mo Re
+397398|Coal REE Ti Zr|Ce Dy Er Eu Gd Hf Ho La Lu Nd Pr Sc Sm Tb Tm V Y Yb
+397399|Coal|
+397400|Coal|
+397401|Coal|
+399127|Coal|
+399128|Coal|
+399129|Au Coal|
+400730|Cu Pb Zn|Ag Au Bi Cd Ga In Mo Re Tl
+400855|Coal REE Ti Zr|Ce Dy Er Eu Gd Hf Ho La Lu Nd Pr Sc Sm Tb Tm V Y Yb
+400856|Coal|
+400857|Coal|
+402471|Coal|
+406045|Mg|
+411815|Na|
+416281|Gas Oil|
+416416|Gas Oil|
+416419|Gas Oil|
+419872|Gas Oil|
+419876|Gas Oil|
+420432|Cu|Ag Au Mo Re
+421452|Gas|
+422162|Gas Oil|
+422170|Gas Oil|
+423332|Gas Oil|
+423333|Gas Oil|
+423889|Gas Oil|
+423890|Gas Oil|
+423891|Gas Oil|
+423892|Cu Gas Oil|Ag Au Mo Re
+423893|Gas Oil|
+423894|Gas Oil|
+423895|Gas Oil|
+423896|Gas Oil|
+423897|Gas Oil|
+423898|Gas Oil|
+425060|Gas Oil|
+425618|Gas Oil|
+425619|Gas Oil|
+425620|Gas Oil|
+425621|Gas Oil|
+425623|Gas Oil|
+425624|Gas Oil|
+425628|Gas Oil|
+426638|Gas Oil|
+427346|Gas Oil|
+427347|Gas Oil|
+427348|Gas Oil|
+427349|Gas Oil|
+427350|Gas Oil|
+427351|Gas Oil|
+427354|Gas Oil|
+429074|Gas Oil|
+429075|Gas Oil|
+429076|Gas Oil|
+429077|Gas Oil|
+429078|Gas Oil|
+429079|Gas Oil|
+429080|Gas Oil|
+429081|Gas Oil|
+429082|Gas Oil|
+430110|Coal|
+430111|Coal|
+430116|Gas Oil|
+430118|Gas Oil|
+430119|Gas Oil|
+430121|Gas Oil|
+430122|Gas|
+430803|Gas Oil|
+430804|Gas Oil|
+430805|Gas Oil|
+430806|Gas Oil|
+430807|Gas Oil|
+430809|Gas Oil|
+430810|Gas Oil|
+430811|Gas Oil|
+432531|Gas Oil|
+432532|Gas Oil|
+434259|Gas Oil|
+434260|Gas Oil|
+434261|Gas Oil|
+434264|Gas Oil|
+434265|Gas Oil|
+435432|Coal|
+435987|Gas Oil|
+435988|Gas Oil|
+435989|Gas Oil|
+435991|Gas Oil|
+435992|Gas Oil|
+437158|Fe Ta|
+437164|Au|
+437713|Gas Oil|
+437714|Gas Oil|
+437715|Gas Oil|
+437716|Gas Oil|
+438726|REE Ti Zr|Ce Dy Er Eu Gd Hf Ho La Lu Nd Pr Sc Sm Tb Tm V Y Yb
+438888|Coal|
+439442|Gas Oil|
+439443|Gas Oil|
+439444|K Na|Rb
+442186|REE Ti Zr|Ce Dy Er Eu Gd Hf Ho La Lu Nd Pr Sc Sm Tb Tm V Y Yb
+446353|Gas Oil|
+446355|Gas Oil|
+448081|Gas Oil|
+448525|Gas Oil|
+449811|Gas Oil|
+450255|Gas Oil|
+451980|Gas Oil|
+454994|Gas Oil|
+456724|Ca|
+457729|REE Ti Zr|Ce Dy Er Eu Gd Hf Ho La Lu Nd Pr Sc Sm Tb Tm V Y Yb
+459501|Ba|Sr
+461233|Coal|
+461236|Coal|
+461902|Ca|
+462962|Coal|
+462963|Coal|
+462964|Coal|
+463630|Cu Mo|Ag Au Re
+466249|Gas Oil|
+466252|Li|Be Cs Rb Ta
+467095|Gas Oil|
+468820|Gas Oil|
+468821|Gas Oil|
+468822|Gas Oil|
+469709|Coal|
+469834|REE Ti Zr|Ce Dy Er Eu Gd Hf Ho La Lu Nd Pr Sc Sm Tb Tm V Y Yb
+469866|Au Cu|Ag Mo Re
+469871|Coal|
+469872|Coal|
+470542|Cu Mo|Ag Au Re
+470548|Gas Oil|
+470549|Gas Oil|
+470550|Gas Oil|
+471600|Coal|
+471606|Coal|
+471607|Coal|
+472277|Gas Oil|
+473165|Al|Ga Sc
+473266|Fe|
+473318|Au Cu|Ag Mo Re
+473327|Coal|
+473334|Coal|
+473335|Coal|
+475062|Coal|
+475063|Coal|
+475722|Cu|Ag Au Mo Re
+476199|Fe REE Ti Zr|Ce Dy Er Eu Gd Hf Ho La Lu Nd Pr Sc Sm Tb Tm V Y Yb
+476788|Coal|
+476789|Coal|
+477459|Au Cu|Ag Mo Re
+477460|Cu|Ag Au Mo Re
+478511|Coal|
+478512|Coal|
+478515|Coal|
+478516|Coal|
+478517|Coal|
+478521|Coal|
+479186|Au Cu|Ag Mo Re
+480238|Coal|
+480243|Coal|
+480244|Coal|
+480249|Coal|
+480918|Ca|
+481927|Ag Pb Zn|Bi Cd Ga In Tl
+482637|Cu Mo|Ag Au Re
+484366|Cu Mo|Ag Au Re
+484446|Coal|
+486173|Coal|
+486517|Fe Ti Zr|Hf Sc V
+487131|Ag Pb Zn|Bi Cd Ga In Tl
+487154|Coal|
+488744|Cu Ni|Ag Au Co Mo Pd Pt Re
+488882|Coal|
+489631|Cu|Ag Au Mo Re
+489977|Cu REE U Zr|Ac Ag Au Ce Dy Er Eu Gd Hf Ho La Lu Mo Nd Pa Pr Ra Re Sm Tb Tm Y Yb
+490028|Ag Au Cu Ni|Co Mo Pd Pt Re
+490608|Coal|
+491694|Gas|
+492169|REE Ti Zr|Ce Dy Er Eu Gd Hf Ho La Lu Nd Pr Sc Sm Tb Tm V Y Yb
+492170|REE Ti Zr|Ce Dy Er Eu Gd Hf Ho La Lu Nd Pr Sc Sm Tb Tm V Y Yb
+492199|Au|
+492337|Coal|
+493428|Ti Zr|Hf Sc V
+494000|Cu Pb U|Ac Ag Au Bi Mo Pa Ra Re
+494008|Coal|
+494062|Coal|
+494063|Coal|
+494064|Coal|
+494729|Au Cu|Ag Mo Re
+494742|Ca|
+494817|Coal|
+496550|Coal|
+496551|Coal|
+496552|Coal|
+496947|Fe REE Ti Zr|Ce Dy Er Eu Gd Hf Ho La Lu Nd Pr Sc Sm Tb Tm V Y Yb
+498635|Cu Pb Zn|Ag Au Bi Cd Ga In Mo Re Tl
+499081|REE Ti Zr|Ce Dy Er Eu Gd Hf Ho La Lu Nd Pr Sc Sm Tb Tm V Y Yb
+499919|Ag Au|
+500322|Gas Oil|
+500341|Ag Au Cu PGE|Ir Mo Os Pd Pt Re Rh Ru
+501643|Au|
+501663|Ag Au|
+502049|Oil|
+502050|Gas Oil|
+502069|W|
+502537|Gas|
+503802|Ag Cu Pb Zn|Au Bi Cd Ga In Mo Re Tl
+504263|Gas Oil|
+504264|Gas Oil|
+504269|Fe|
+505115|Cu Mo|Ag Au Re
+505530|Ag Cu Pb Zn|Au Bi Cd Ga In Mo Re Tl
+506930|Coal|
+507234|Oil|
+507253|W|
+507320|REE Ti Zr|Ce Dy Er Eu Gd Hf Ho La Lu Nd Pr Sc Sm Tb Tm V Y Yb
+508555|Ti|Sc V
+508560|Au Cu|Ag Mo Re
+508982|Cu|Ag Au Mo Re
+508986|Li Nb Ta|Be Cs Rb
+509050|Zr|Hf
+510386|Coal|
+510694|Gas|
+510722|Sn W|In Nb Ta
+512433|W|
+512462|Fe|
+512463|Fe|
+512480|Ag Au U|Ac Pa Ra
+512481|Ag Au PGE|Ir Os Pd Pt Rh Ru
+512504|Coal|
+512506|Coal|
+514160|Cu Pb Zn|Ag Au Bi Cd Ga In Mo Re Tl
+514190|Fe Mn|
+514207|Ag Au PGE U|Ac Ir Os Pa Pd Pt Ra Rh Ru
+514208|Ag Au PGE U|Ac Ir Os Pa Pd Pt Ra Rh Ru
+514224|Coal|
+514756|Gas|
+514805|Coal|
+515471|Cu|Ag Au Mo Re
+515475|Au Cu|Ag Mo Re
+515918|Fe Mn|
+515936|Ag Au PGE U|Ac Ir Os Pa Pd Pt Ra Rh Ru
+515951|Coal|
+515952|Coal|
+515956|Coal|
+516386|Cu Ni|Ag Au Co Mo Pd Pt Re
+516483|Gas Oil|
+517197|Au Cu|Ag Mo Re
+517680|Coal|
+518268|Coal|
+518272|REE Ti Zr|Ce Dy Er Eu Gd Hf Ho La Lu Nd Pr Sc Sm Tb Tm V Y Yb
+518931|Au Cu|Ag Mo Re
+518944|Ag Au Cu|Mo Re
+518946|Cu Mo|Ag Au Re
+519374|Fe Mn|
+519380|Pb Zn|Ag Bi Cd Ga In Tl
+519408|Coal|
+519843|Cu Ni|Ag Au Co Mo Pd Pt Re
+519989|Gas|
+520002|REE Ti Zr|Ce Dy Er Eu Gd Hf Ho La Lu Nd Pr Sc Sm Tb Tm V Y Yb
+520660|Au Cu|Ag Mo Re
+520672|Au Cu|Ag Mo Re
+521101|Fe Mn|
+521102|Mn|
+521134|Coal|
+521138|Coal|
+521716|Gas|
+521717|Gas|
+521719|Coal|
+522847|Au U|Ac Pa Ra
+522848|Ag Au PGE|Ir Os Pd Pt Rh Ru
+522853|Coal|
+522866|Coal|
+522867|Li Nb Ta|Be Cs Rb
+522869|Fe|
+522872|Coal|
+523441|Gas|
+523443|Coal|
+523444|Coal|
+524115|Ag Au|
+524575|Ag Au PGE|Ir Os Pd Pt Rh Ru
+524576|Ag Au PGE U|Ac Ir Os Pa Pd Pt Ra Rh Ru
+524581|Coal|
+524582|Coal|
+524584|Au|
+524588|Coal|
+525162|Gas|
+525169|Coal|
+525170|Gas|
+525176|Coal|
+525838|Cu|Ag Au Mo Re
+525842|Au Cu|Ag Mo Re
+525843|Au Cu|Ag Mo Re
+525968|Gas Oil|
+526307|Au U|Ac Pa Ra
+526310|Coal|
+526312|Ag Au PGE|Ir Os Pd Pt Rh Ru
+526315|Ag Au Coal PGE|Ir Os Pd Pt Rh Ru
+526316|Ag Au Coal PGE|Ir Os Pd Pt Rh Ru
+526317|Coal|
+526318|Coal|
+526320|Coal|
+526326|Sn|In Nb Ta
+526890|Gas|
+526896|Gas|
+526897|Coal|
+527569|Au Cu|Ag Mo Re
+527680|Gas Oil|
+528034|Ag Au PGE|Ir Os Pd Pt Rh Ru
+528035|Ag Au PGE U|Ac Ir Os Pa Pd Pt Ra Rh Ru
+528036|Ag Au PGE|Ir Os Pd Pt Rh Ru
+528039|Ag Au PGE U|Ac Ir Os Pa Pd Pt Ra Rh Ru
+528040|Ag Au PGE U|Ac Ir Os Pa Pd Pt Ra Rh Ru
+528042|Coal|
+528043|Coal|
+528044|Coal|
+528045|Coal|
+528046|Coal|
+528047|Coal|
+528056|Coal|
+528620|Gas|
+528621|Gas|
+528623|Coal|
+529745|PGE|Ir Os Pd Pt Rh Ru
+529761|Mn|
+529765|Ag Au PGE U|Ac Ir Os Pa Pd Pt Ra Rh Ru
+529766|Ag Au PGE|Ir Os Pd Pt Rh Ru
+529767|Ag Au PGE|Ir Os Pd Pt Rh Ru
+529768|Ag Au PGE|Ir Os Pd Pt Rh Ru
+529769|Ag Au Coal PGE|Ir Os Pd Pt Rh Ru
+529770|Coal|
+529771|Coal|
+529772|Coal|
+529773|Coal|
+529774|Coal|
+529775|Coal|
+529776|Coal|
+529777|Coal|
+529781|Fe Sn|In Nb Ta
+530351|Coal Gas|
+530353|Coal|
+531138|Gas Oil|
+531152|Gas Oil|
+531491|Au Coal Nb Sn Ta W|In
+531498|Coal|
+531499|Coal|
+531500|Coal|
+531501|Coal|
+531502|Coal|
+531503|Coal|
+531508|Ag Au PGE|Ir Os Pd Pt Rh Ru
+532074|Coal|
+532077|Coal|
+532880|Gas Oil|
+532881|Gas Oil|
+532882|Gas Oil|
+532890|Gas Oil|
+533213|Pb Zn|Ag Bi Cd Ga In Tl
+533214|Cr|
+533219|Ag Au Cr Cu Fe Ni PGE|Co Ir Mo Os Pd Pt Re Rh Ru
+533220|Ag Au Cr Cu Fe Ni PGE|Co Ir Mo Os Pd Pt Re Rh Ru
+533221|Fe Ti V|Sc
+533223|Ca|
+533226|Coal|
+533228|Coal|
+533229|Coal|
+533230|Coal|
+533231|Coal|
+533232|Coal|
+533234|Cr Cu Ni PGE|Ag Au Co Ir Mo Os Pd Pt Re Rh Ru
+533237|Ag Au Cu PGE Pb Zn|Bi Cd Ga In Ir Mo Os Pd Pt Re Rh Ru Tl
+533238|Ag Au PGE|Ir Os Pd Pt Rh Ru
+533240|Coal|
+533731|Gas Oil|
+533806|Coal|
+534604|Gas Oil|
+534607|Gas Oil|
+534945|PGE|Ir Os Pd Pt Rh Ru
+534946|Au Cu Ni PGE|Ag Co Ir Mo Os Pd Pt Re Rh Ru
+534947|PGE|Ir Os Pd Pt Rh Ru
+534951|Fe|
+534953|Coal|
+534956|Cu Ni PGE|Ag Au Co Ir Mo Os Pd Pt Re Rh Ru
+534966|Mg|
+535527|Gas|
+535531|Gas|
+535534|Gas|
+536222|Li|Be Cs Rb Ta
+536327|Gas Oil|
+536333|Gas Oil|
+536338|Gas Oil|
+536340|Gas Oil|
+536666|Mn|
+536667|Mn|
+536673|Cr Ni|Co Pd Pt
+536680|Fe|
+536687|Fe Ti V|Sc
+537951|Ag Au|
+537955|Cu Pb|Ag Au Bi Mo Re
+538065|Gas Oil|
+538066|Gas Oil|
+538067|Gas Oil|
+538397|Ag Cr Fe PGE|Ir Os Pd Pt Rh Ru
+538400|Cr|
+538401|Cr|
+538416|PGE|Ir Os Pd Pt Rh Ru
+538497|REE Ti Zr|Ce Dy Er Eu Gd Hf Ho La Lu Nd Pr Sc Sm Tb Tm V Y Yb
+539793|Gas Oil|
+539795|Gas Oil|
+539796|Gas Oil|
+540121|Mn|
+540122|Ag|
+540123|Mn|
+540131|PGE V|Ir Os Pd Pt Rh Ru
+540144|Au Cr Ni PGE|Co Ir Os Pd Pt Rh Ru
+540718|Coal|
+541402|Na|
+541407|Na|
+541496|Ca Nb Ti Zr|Hf Sc V
+541519|Gas Oil|
+541522|Gas Oil|
+541523|Gas Oil|
+541525|Gas Oil|
+541852|Au|
+541858|Cr Cu Ni PGE|Ag Au Co Ir Mo Os Pd Pt Re Rh Ru
+541859|Fe|
+541860|Cu Sn|Ag Au In Mo Nb Re Ta
+541872|Cr Cu PGE|Ag Au Ir Mo Os Pd Pt Re Rh Ru
+541888|Ti Zr|Hf Sc V
+542443|Gas|
+542447|Coal|
+542463|REE Ti Zr|Ce Dy Er Eu Gd Hf Ho La Lu Nd Pr Sc Sm Tb Tm V Y Yb
+543131|Au Cu|Ag Mo Re
+543135|Au Cu|Ag Mo Re
+543244|Gas Oil|
+543252|Gas Oil|
+543593|Au Cr Cu Fe Mo Ni PGE Pb REE Sn|Ag Bi Ce Co Dy Er Eu Gd Ho In Ir La Lu Nb Nd Os Pd Pr Pt Re Rh Ru Sm Ta Tb Tm Y Yb
+543600|Au Cr PGE|Ir Os Pd Pt Rh Ru
+543601|Ag Cr Fe PGE|Ir Os Pd Pt Rh Ru
+544168|Coal|
+544848|Na|
+544852|Au Cu|Ag Mo Re
+544874|Fe|
+544978|Gas Oil|
+545322|Cr|
+545326|Cu Ni PGE|Ag Au Co Ir Mo Os Pd Pt Re Rh Ru
+545327|Ag Au Co Cr Cu Fe Ni PGE|Ir Mo Os Pd Pt Re Rh Ru
+545328|PGE|Ir Os Pd Pt Rh Ru
+545729|Na|
+545897|Gas|
+545906|Coal|
+546603|Cu|Ag Au Mo Re
+546707|Gas|
+546711|Gas Oil|
+547036|Coal|
+547050|Au Cu Ni PGE Sn W Zn|Ag Cd Co Ga In Ir Mo Nb Os Pd Pt Re Rh Ru Ta Tl
+547058|Ag Au Cu Zn|Cd Ga In Mo Re Tl
+547061|Ag Au Cu Fe U Zr|Ac Hf Mo Pa Ra Re
+547063|Au|
+547544|Gas Oil|
+547622|Coal|
+547624|Coal|
+547631|Coal|
+548315|Fe|
+548446|Gas Oil|
+548765|Coal|
+548778|Au Cr Cu Ni PGE|Ag Co Ir Mo Os Pd Pt Re Rh Ru
+548787|Ag Au Hg PGE|Ir Os Pd Pt Rh Ru
+549350|Coal|
+549353|Coal|
+550039|K Li|Be Cs Rb Ta
+550157|Gas Oil|
+550448|Ag Cu|Au Mo Re
+550496|Coal|
+550498|Coal|
+550499|Coal|
+550500|Coal|
+551070|Coal|
+551082|Coal|
+551083|Coal|
+551084|Coal|
+551759|Cu|Ag Au Mo Re
+551762|Cu|Ag Au Mo Re
+551765|Cu|Ag Au Mo Re
+551896|Gas Oil|
+551897|Gas Oil|
+551898|Gas Oil|
+551903|Gas Oil|
+552169|Cu|Ag Au Mo Re
+552305|Ti|Sc V
+552312|Coal|
+552670|Fe|
+552796|Coal|
+552798|Coal|
+552805|Coal|
+552806|Coal|
+552807|Coal|
+552808|Coal|
+552810|Coal|
+552811|Coal|
+553508|Ag Pb|Bi
+553626|Gas Oil|
+553631|Gas|
+553906|Au Cu|Ag Mo Re
+553970|Fe|
+554535|Coal|
+554536|Coal|
+554539|Coal|
+555220|Cu|Ag Au Mo Re
+555354|Gas Oil|
+555355|Gas Oil|
+555356|Gas Oil|
+555621|Ti Zr|Hf Sc V
+555633|Ag Cu|Au Mo Re
+556254|Coal|
+556260|Coal|
+556264|Coal|
+556266|Coal|
+556272|Mg|
+556972|Gas Oil|
+557084|Gas Oil|
+557085|Gas Oil|
+557086|Gas Oil|
+557410|Fe Mn|
+557421|Coal|
+557422|Coal|
+557423|Coal|
+557987|Coal|
+557988|Coal|
+557993|Coal|
+558003|REE Ti Zr|Ce Dy Er Eu Gd Hf Ho La Lu Nd Pr Sc Sm Tb Tm V Y Yb
+558675|Cu|Ag Au Mo Re
+558688|Ag Sn|In Nb Ta
+558701|Gas Oil|
+558811|Gas Oil|
+558812|Gas Oil|
+558813|Gas Oil|
+558814|Gas Oil|
+558815|Gas Oil|
+559088|Cu|Ag Au Mo Re
+559137|Coal|
+559154|Mg|
+559715|Coal|
+559720|Coal|
+559726|Coal|
+560405|Cu Mo|Ag Au Re
+560429|Gas Oil|
+560541|Gas Oil|
+560542|Gas Oil|
+560543|Gas Oil|
+560544|Gas Oil|
+560808|U|Ac Pa Ra
+560818|Au Cu PGE Zn|Ag Cd Ga In Ir Mo Os Pd Pt Re Rh Ru Tl
+560879|Cu|Ag Au Mo Re
+560880|Au Cu PGE|Ag Ir Mo Os Pd Pt Re Rh Ru
+561448|Coal|
+562133|Cu Mo|Ag Au Re
+562156|Gas Oil|
+562158|Gas Oil|
+562269|Gas Oil|
+562270|Gas Oil|
+562271|Gas Oil|
+562272|Gas Oil|
+562540|Li|Be Cs Rb Ta
+562547|Cu|Ag Au Mo Re
+562606|Coal|
+562607|Coal|
+563174|Coal|
+563175|Coal|
+563861|Cu|Ag Au Mo Re
+563885|Gas|
+564000|Gas Oil|
+564001|Gas Oil|
+564265|Ca|
+564267|Li Ta|Be Cs Rb
+564268|Au|
+564325|Co Cu Ni|Ag Au Mo Pd Pt Re
+564740|Gas Oil|
+564894|Coal|
+564902|Coal|
+564903|Coal|
+564904|Coal|
+565698|Al|Ga Sc
+566088|Gas Oil|
+566089|Gas Oil|
+566146|Cr Ni|Co Pd Pt
+566596|Ag Pb Zn|Bi Cd Ga In Tl
+566629|Coal|
+566630|Coal|
+566632|Coal|
+567342|Gas|
+567456|Gas Oil|
+567778|Coal|
+568196|Gas Oil|
+568199|Gas Oil|
+568358|Coal|
+568359|Coal|
+568360|Coal|
+568445|Co Cu Ni|Ag Au Mo Pd Pt Re
+569183|Gas Oil|
+569185|Gas Oil|
+569462|Mn|
+569508|Cu Ni PGE|Ag Au Co Ir Mo Os Pd Pt Re Rh Ru
+569543|Gas Oil|
+569926|Gas Oil|
+570087|Coal|
+570171|Co Cu Ni|Ag Au Mo Pd Pt Re
+570781|Ag Pb|Bi
+570798|Gas|
+570911|Gas Oil|
+570912|Gas Oil|
+570913|Gas Oil|
+571175|Nb Sn Ta|In
+571236|Au|
+571803|Coal|
+571813|Coal|
+571814|Coal|
+571898|Co Cu Ni|Ag Au Mo Pd Pt Re
+572501|Cu|Ag Au Mo Re
+572502|Cu Mo|Ag Au Re
+572513|Ag Pb|Bi
+572514|Sn W|In Nb Ta
+572622|Au|
+572899|Sn W|In Nb Ta
+572959|Cu|Ag Au Mo Re
+572970|Au|
+572971|Au|
+572976|Cr|
+572985|Coal|
+573382|Gas Oil|
+573383|Gas Oil|
+573408|Cu Mo|Ag Au Re
+574254|Gas|
+574638|REE|Ce Dy Er Eu Gd Ho La Lu Nd Pr Sm Tb Tm Y Yb
+574685|Na|
+574697|Au|
+574709|Au Cu|Ag Mo Re
+575112|Gas Oil|
+575228|Ag Cu Pb Zn|Au Bi Cd Ga In Mo Re Tl
+575269|Coal|
+575970|Ag|
+576076|Fe|
+576397|Cu|Ag Au Mo Re
+576425|Coal|
+576428|Ni|Co Pd Pt
+576429|Au|
+576431|Cr Fe|
+576833|Gas Oil|
+576834|Gas Oil|
+576840|Gas Oil|
+576956|Ag Pb Zn|Bi Cd Ga In Tl
+576984|Coal|
+576997|Coal|
+577696|Ag Zn|Cd Ga In Tl
+578153|Au W|
+578154|Ag Au|
+578159|Au Cu Ni PGE|Ag Co Ir Mo Os Pd Pt Re Rh Ru
+578161|Au|
+578567|Gas Oil|
+578573|Gas Oil|
+579411|Cu|Ag Au Mo Re
+579419|Li|Be Cs Rb Ta
+579427|Au|
+579438|Gas|
+579534|Fe|
+579553|Gas Oil|
+579554|Gas Oil|
+579818|Sn W|In Nb Ta
+579824|Ba|Sr
+579881|Au|
+579887|Cr|
+580289|Gas Oil|
+580302|Gas Oil|
+580439|Coal|
+581247|Nb Ti|Sc V
+581261|Ag Au|
+581264|Au|
+581282|Gas Oil|
+581610|Au|
+581616|Cr|
+581623|Li REE Sn Ta|Be Ce Cs Dy Er Eu Gd Ho In La Lu Nb Nd Pr Rb Sm Tb Tm Y Yb
+582015|Gas|
+582021|Gas Oil|
+582024|Gas|
+582025|Gas Oil|
+582027|Gas Oil|
+582884|Ag Sn|In Nb Ta
+582974|Ti|Sc V
+582991|Fe|
+583284|Cu Pb|Ag Au Bi Mo Re
+583338|Au|
+583340|Cu Ni PGE|Ag Au Co Ir Mo Os Pd Pt Re Rh Ru
+583343|Cr|
+583755|Gas Oil|
+583756|Gas Oil|
+583757|Gas Oil|
+583760|Gas Oil|
+584739|Gas Oil|
+585016|Pb V Zn|Ag Bi Cd Ga In Tl
+585072|Cr|
+585076|Au|
+585471|Gas|
+585485|Gas Oil|
+585486|Gas Oil|
+585487|Gas Oil|
+586738|Ag Cu Pb V Zn|Au Bi Cd Ga In Mo Re Tl
+586740|Ag Cu Pb Zn|Au Bi Cd Ga In Mo Re Tl
+586800|Cr|
+586802|Ag Au Cu|Mo Re
+588108|Mn|
+588158|Ti|Sc V
+588192|Gas Oil|
+588526|Fe Mn|
+588527|Fe|
+588529|Cr|
+588536|Fe|
+588949|Oil|
+588954|Gas Oil|
+588956|Oil|
+590254|Au|
+590257|Au Cr Ni PGE|Co Ir Os Pd Pt Rh Ru
+590268|Ag Au|
+590269|Ag Cu|Au Mo Re
+590343|Co Cr Ni Ti|Pd Pt Sc V
+590807|Co Cu Ni|Ag Au Mo Pd Pt Re
+591506|Cu|Ag Au Mo Re
+591632|Fe|
+591966|Coal|
+591983|Hg|
+591986|Cr|
+592056|Gas Oil|
+592505|Pb Zn|Ag Bi Cd Ga In Tl
+593246|Sn Zn|Cd Ga In Nb Ta Tl
+593248|Sn W|In Nb Ta
+593662|Gas|
+593694|Coal|
+593695|Coal|
+593708|Co Cu Ni|Ag Au Mo Pd Pt Re
+593709|Au|
+593710|Au|
+593713|Cr|
+593714|Fe|
+594975|Sn Zn|Cd Ga In Nb Ta Tl
+594991|Pt|
+594994|Gas Oil|
+595066|Nb|
+595422|Coal|
+595423|Coal|
+595426|Nb Sn Ta W|In
+595439|Au W|
+595440|Au|
+595441|Au|
+595450|Cu|Ag Au Mo Re
+596701|Ag Sn|In Nb Ta
+597167|Au Cu Ni|Ag Co Mo Pd Pt Re
+597169|Cu PGE|Ag Au Ir Mo Os Pd Pt Re Rh Ru
+597259|Cr|
+597261|Ti Zr|Hf Sc V
+597613|Oil|
+597878|Au Cu Mo|Ag Re
+598428|Ag Au|
+598526|Zn|Cd Ga In Tl
+598884|Coal|
+598892|Ag Au Cu Pb Zn|Bi Cd Ga In Mo Re Tl
+598895|Cr|
+598898|Cr|
+598899|Cr|
+598902|Ag Au|
+599342|Gas Oil|
+600152|Cu|Ag Au Mo Re
+600609|Coal|
+600626|Cr|
+600707|Cr|
+601331|Au|
+601886|Sn Zn|Cd Ga In Nb Ta Tl
+601887|W|
+601899|Gas|
+601906|Gas|
+602338|Coal|
+602344|Coal|
+602352|Au Fe|
+602355|Cr|
+602356|Ag Au|
+602358|Au Co Cu Ni W|Ag Mo Pd Pt Re
+602359|Au|
+602391|REE Ti Zr|Ce Dy Er Eu Gd Hf Ho La Lu Nd Pr Sc Sm Tb Tm V Y Yb
+602436|Cr|
+603596|Cu Mo|Ag Au Re
+603607|Cu|Ag Au Mo Re
+604067|Coal|
+604079|Cu|Ag Au Mo Re
+604083|Cr|
+605325|Cu|Ag Au Mo Re
+605341|Sn W|In Nb Ta
+605356|Gas Oil|
+605807|Ag Cu|Au Mo Re
+605809|Ag Au Cu|Mo Re
+605811|Cr|
+605812|Cr|
+605817|Co Cu Ni|Ag Au Mo Pd Pt Re
+605819|Ta|
+605848|REE Ti|Ce Dy Er Eu Gd Ho La Lu Nd Pr Sc Sm Tb Tm V Y Yb
+607067|Sn W|In Nb Ta
+607082|Gas|
+607190|Li|Be Cs Rb Ta
+607526|Cu|Ag Au Mo Re
+607579|REE Ti Zr|Ce Dy Er Eu Gd Hf Ho La Lu Nd Pr Sc Sm Tb Tm V Y Yb
+608776|Cu|Ag Au Mo Re
+609263|Cu|Ag Au Mo Re
+609302|Nb Ta|
+609351|Cr|
+609773|Ag Pb Zn|Bi Cd Ga In Tl
+610522|W|
+611038|REE Ti Zr|Ce Dy Er Eu Gd Hf Ho La Lu Nd Pr Sc Sm Tb Tm V Y Yb
+612722|Gas Oil|
+612735|Coal|
+612737|Coal|
+612738|Coal|
+614098|Fe|
+614462|Coal|
+614474|Al|Ga Sc
+614488|Nb Ta Ti|Sc V
+614495|Ti Zr|Hf Sc V
+614992|Au|
+616215|Li Ta|Be Cs Rb
+616217|Ta|
+616225|Ti Zr|Hf Sc V
+617435|Gas|
+617890|Fe|
+617917|Coal|
+617931|REE Ta|Ce Dy Er Eu Gd Ho La Lu Nd Pr Sm Tb Tm Y Yb
+617943|Li Ta|Be Cs Rb
+619620|Cu|Ag Au Mo Re
+619624|Ag Cu|Au Mo Re
+619625|Cu Fe|Ag Au Mo Re
+619626|Fe|
+619657|Ca|
+619658|Mn Nb|
+620092|Al|Ga Sc
+620981|Co Ni|Pd Pt
+621293|Fe|
+621347|Fe|
+621383|Ba REE Sr|Ce Dy Er Eu Gd Ho La Lu Nd Pr Sm Tb Tm Y Yb
+622601|Cu|Ag Au Mo Re
+622602|Au Cu|Ag Mo Re
+623073|Ag Au Cu|Mo Re
+624748|Fe|
+624798|Cu|Ag Au Mo Re
+624801|Ag Au Cu|Mo Re
+626168|Co Ni|Pd Pt
+626536|Ag Pb V Zn|Bi Cd Ga In Tl
+626537|Fe Mn|
+627781|Fe|
+627790|Cu Sn|Ag Au In Mo Nb Re Ta
+627928|Mg|
+628269|Co Cu Ni|Ag Au Mo Pd Pt Re
+629656|Mg|
+629657|Mg|
+629658|Mg|
+631397|Gas Oil|
+631723|Au Cu|Ag Mo Re
+632175|Gas Oil|
+632200|Gas Oil|
+634853|Gas Oil|
+635159|Cu|Ag Au Mo Re
+635180|Fe Mn|
+635181|Au Cu|Ag Mo Re
+636904|Cu|Ag Au Mo Re
+638130|Cu|Ag Au Mo Re
+638309|Na|
+638630|Co Cu|Ag Au Mo Ni Re
+638633|Cu|Ag Au Mo Re
+638682|Ca|
+639093|Gas|
+640018|Pb Zn|Ag Bi Cd Ga In Tl
+640039|Gas Oil|
+640359|Co Cu|Ag Au Mo Ni Re
+640912|Fe|
+641767|Gas Oil|
+642085|Co Cu|Ag Au Mo Ni Re
+642086|Ag Au Cu|Mo Re
+642589|Au U|Ac Pa Ra
+642632|Al|Ga Sc
+643496|Gas Oil|
+643813|Co Cu|Ag Au Mo Ni Re
+643814|Cu|Ag Au Mo Re
+644336|Al|Ga Sc
+645223|Gas Oil|
+645224|Gas Oil|
+645492|Gas Oil|
+645531|Cu|Ag Au Mo Re
+645534|Cu|Ag Au Mo Re
+645540|Co Cu U|Ac Ag Au Mo Ni Pa Ra Re
+645541|Co Cu|Ag Au Mo Ni Re
+648512|Gas|
+648513|Gas|
+648514|Gas|
+648994|Ag Cu Pb Zn|Au Bi Cd Ga In Mo Re Tl
+650226|Cu|Ag Au Mo Re
+650240|Gas Oil|
+650331|Gas Oil|
+650404|Au|
+651967|Gas|
+652142|Gas Oil|
+652145|Gas Oil|
+653870|Gas|
+653872|Gas Oil|
+653873|Gas Oil|
+655473|Sn|In Nb Ta
+655598|Gas Oil|
+655601|Gas Oil|
+655602|Gas Oil|
+655843|Cu|Ag Au Mo Re
+655903|Co Cu|Ag Au Mo Ni Re
+655904|Au Co Cu Mo Ni PGE U|Ac Ag Ir Os Pa Pd Pt Ra Re Rh Ru
+655972|Gas Oil|
+655973|Gas Oil|
+657135|Coal|
+657138|Pb Zn|Ag Bi Cd Ga In Tl
+657325|K Na|Rb
+657326|Gas Oil|
+657327|Gas Oil|
+657615|Mn|
+657626|Au Co Cu PGE V Zn|Ag Cd Ga In Ir Mo Ni Os Pd Pt Re Rh Ru Tl
+657630|Co Cu|Ag Au Mo Ni Re
+657631|Co Cu|Ag Au Mo Ni Re
+657667|Coal|
+657668|Coal|
+657675|Coal|
+657701|Gas Oil|
+658109|Gas Oil|
+659423|Gas|
+659427|Gas Oil|
+661127|Coal|
+661154|Gas Oil|
+662747|Oil|
+662748|Gas Oil|
+662850|Coal|
+662882|Gas Oil|
+664224|Cu|Ag Au Mo Re
+664583|Fe Ti V|Sc
+664610|Gas|
+665970|Gas Oil|
+665971|Gas Oil|
+666335|Gas|
+666770|Gas|
+667499|Ag Au|
+667502|Cu Zn|Ag Au Cd Ga In Mo Re Tl
+667572|Sn|In Nb Ta
+667931|Gas Oil|
+667943|Fe|
+668033|Coal|
+668066|Gas|
+669659|Oil|
+669668|Fe|
+669764|Coal|
+669791|Gas|
+669793|Gas Oil|
+669794|Gas|
+670225|Gas Oil|
+671487|Nb|
+671522|Gas|
+671889|Ag Au Cu|Mo Re
+673660|Gas Oil|
+676643|Mo Nb Sn|In Re Ta
+676701|Gas|
+676704|Gas Oil|
+680119|Coal|
+681748|Gas Oil|
+681753|Gas Oil|
+681754|Oil|
+681826|Nb Sn Ta|In
+683046|Au|
+683479|Oil|
+683480|Oil|
+683481|Gas Oil|
+683482|Gas Oil|
+683975|Gas Oil|
+684776|Au Cu|Ag Mo Re
+685207|Gas Oil|
+685208|Gas Oil|
+685210|Oil|
+685281|Nb Sn Ta|In
+685283|Li Nb Sn|Be Cs In Rb Ta
+685695|Gas Oil|
+685696|Gas Oil|
+685698|Gas|
+685701|Gas Oil|
+685847|Gas|
+686934|Oil|
+686938|Oil|
+686939|Oil|
+687011|Li Sn Ta|Be Cs In Nb Rb
+687058|REE Zn|Cd Ce Dy Er Eu Ga Gd Ho In La Lu Nd Pr Sm Tb Tl Tm Y Yb
+687067|Gas|
+687415|Gas Oil|
+687416|Gas Oil|
+687417|Gas Oil|
+687574|Gas Oil|
+688231|Au|
+688232|Au Cu|Ag Mo Re
+688421|Cu|Ag Au Mo Re
+688667|Oil|
+688668|Oil|
+689152|Gas|
+689958|Au Cu|Ag Mo Re
+690407|Pb V|Ag Bi
+690516|Mg|
+690879|Gas Oil|
+692577|Coal|
+692581|Gas|
+692606|Gas Oil|
+693411|Cu|Ag Au Mo Re
+693844|Gas Oil|
+693845|Gas Oil|
+693849|Gas|
+693863|Cu|Ag Au Mo Re
+693941|Ag Au|
+693958|Gas|
+694329|Gas|
+694538|Cu Mo|Ag Au Re
+695139|Cu|Ag Au Mo Re
+695278|Mn|
+695571|Gas Oil|
+695572|Oil|
+695573|Oil|
+695574|Gas Oil|
+695575|Gas Oil|
+696032|Coal|
+696033|Au Coal|
+696057|Gas|
+697006|Au Cu Fe|Ag Mo Re
+697009|Au Pd|
+697301|Oil|
+697763|Gas|
+697764|Gas Oil|
+698734|Au Cu|Ag Mo Re
+698735|Mn|
+698763|Gas Oil|
+698764|Gas Oil|
+699031|Oil|
+699033|Gas Oil|
+699673|Ag Au Cu|Mo Re
+700522|Gas Oil|
+700523|Gas Oil|
+700757|Gas Oil|
+700758|Oil|
+700759|Gas Oil|
+701390|Ag Au|
+702050|Fe|
+702074|Gas Oil|
+702251|Gas Oil|
+702255|Gas Oil|
+702487|Gas Oil|
+702488|Gas Oil|
+702489|Gas Oil|
+703981|Gas Oil|
+703982|Gas Oil|
+703984|Gas Oil|
+704215|Gas Oil|
+704216|Gas Oil|
+704662|Coal|
+704837|Au Cu Mo|Ag Re
+705569|Gas Oil|
+705574|Gas Oil|
+705575|Gas Oil|
+705675|Gas Oil|
+705713|Gas|
+705714|Gas Oil|
+705944|Gas Oil|
+705945|Gas Oil|
+707231|Cu Zn|Ag Au Cd Ga In Mo Re Tl
+707300|Gas Oil|
+707301|Gas Oil|
+707400|Gas Oil|
+707402|Gas Oil|
+707439|Gas Oil|
+707671|Gas Oil|
+708114|Coal|
+708128|Gas Oil|
+708191|Coal|
+708205|Coal|
+708296|Ag Au Cu|Mo Re
+708954|Gas Oil|
+709128|Gas Oil|
+709129|Gas Oil|
+709397|Gas Oil|
+709399|Gas Oil|
+709402|Gas K Mg Oil|Rb
+709410|Pb Zn|Ag Bi Cd Ga In Tl
+709412|Cu Pb V Zn|Ag Au Bi Cd Ga In Mo Re Tl
+709532|Nb REE|Ce Dy Er Eu Gd Ho La Lu Nd Pr Sm Tb Tm Y Yb
+709533|Ti Zr|Hf Sc V
+710681|Gas Oil|
+710682|Gas Oil|
+712422|Au Cu|Ag Mo Re
+712850|Gas Oil|
+712981|Mg|
+713292|Coal|
+713297|Coal|
+713299|Coal|
+713300|Coal|
+713351|Coal|
+713352|Coal|
+713384|Co Cu Ni|Ag Au Mo Pd Pt Re
+714684|Au|
+714718|Pb|Ag Bi
+715018|Coal|
+715019|Coal|
+715024|Coal|
+715025|Coal|
+715026|Coal|
+715078|Coal|
+715079|Coal|
+715080|Coal|
+715081|Coal|
+715088|Gas|
+715186|Ag Au Cu|Mo Re
+715874|Ag Au|
+715879|Cu|Ag Au Mo Re
+716027|Al|Ga Sc
+716401|Co Cu Ni PGE|Ag Au Ir Mo Os Pd Pt Re Rh Ru
+716748|Coal|
+716752|Coal|
+716753|Coal|
+716754|Coal|
+716809|Coal|
+716810|Coal|
+716811|Coal|
+717768|K Na|Rb
+717786|Cu|Ag Au Mo Re
+718124|REE|Ce Dy Er Eu Gd Ho La Lu Nd Pr Sm Tb Tm Y Yb
+718472|Coal|
+718483|Coal|
+718535|Coal|
+718537|Coal|
+718538|Coal|
+718540|Coal|
+718542|Coal|
+719326|Gas|
+719866|Au Mo|Re
+719903|Ti Zr|Hf Sc V
+720200|Coal|
+720201|Coal|
+720206|Coal|
+720210|Gas Oil|
+720262|Coal|
+720263|Coal|
+720264|Coal|
+720265|Coal|
+720267|Coal|
+720268|Coal|
+720269|Coal|
+721058|Cu Mo|Ag Au Re
+721252|Gas Oil|
+721570|Sn|In Nb Ta
+721632|Ti Zr|Hf Sc V
+721942|Coal|
+721992|Coal|
+721995|Coal|
+721997|Coal|
+722063|Gas Oil|
+722887|Gas Oil|
+722888|Gas Oil|
+723343|Mg|
+723665|Coal|
+723721|Coal|
+723722|Coal|
+723724|Coal|
+725023|Sn W|In Nb Ta
+725068|Mg|
+725389|Coal|
+725390|Coal|
+725391|Coal|
+725392|Coal|
+725393|Coal Gas Oil|
+725394|Coal|
+725395|Coal|
+725450|Coal|
+725452|Coal|
+725453|Coal|
+725533|Gas Oil|
+727115|Coal|
+727117|Coal|
+727120|Coal|
+727121|Coal Gas Oil|
+727122|Coal|
+727123|Coal|
+727126|Coal|
+727179|Coal|
+727262|Gas Oil|
+727263|Gas Oil|
+727285|Coal|
+727964|Gas Oil|
+728073|K Na|Rb
+728484|Sn|In Nb Ta
+728836|Coal|
+728845|Coal|
+728846|Coal|
+728849|Coal|
+728850|Coal Gas|
+728887|Coal|
+728898|Coal|
+728903|Coal|
+728904|Coal|
+728906|Coal|
+728908|Coal|
+728909|Coal|
+728933|Co Cu Ni|Ag Au Mo Pd Pt Re
+728990|Gas Oil|
+729014|Coal|
+729801|Al|Ga Sc
+730127|Gas Oil|
+730145|U|Ac Pa Ra
+730224|Nb Sn W|In Ta
+730574|Coal|
+730632|Coal|
+730633|Coal|
+730634|Coal|
+730635|Coal|
+730636|Coal|
+730637|Coal|
+730638|Coal|
+730646|Gas|
+731948|Au Li Nb Sn Ta W|Be Cs In Rb
+731981|K Na|Rb
+732299|Coal|
+732301|Coal|
+732302|Coal|
+732304|Coal|
+732305|Coal|
+732358|Coal|
+732360|Coal|
+732361|Coal|
+732364|Coal|
+732365|Coal|
+732366|Coal|
+732393|Oil|
+733159|Gas Oil|
+733164|Gas Oil|
+733600|Mn|
+733666|Sn|In Nb Ta
+733685|Cu Ni|Ag Au Co Mo Pd Pt Re
+734025|Coal|
+734029|Coal|
+734033|Coal Oil|
+734089|Coal|
+734094|Coal|
+734097|Gas Oil|
+734098|Gas Oil|
+734101|Gas|
+734122|Gas|
+734993|Al|Ga Sc
+735411|Sn W|In Nb Ta
+735446|Fe|
+735746|Coal|
+735752|Coal|
+735756|Coal|
+735806|Coal|
+735808|Coal|
+735816|Coal|
+735817|Coal|
+735821|Coal|
+735823|Coal|
+735826|Gas|
+735828|Gas Oil|
+735851|Gas|
+736626|Gas Oil|
+736629|Gas Oil|
+737135|W|
+737482|Coal|
+737483|Coal|
+737490|Oil|
+737538|Coal|
+737540|Coal|
+737541|Coal|
+737542|Coal|
+737543|Coal|
+737544|Coal|
+737545|Coal|
+737553|Coal|
+738348|Gas Oil|
+738349|Gas Oil|
+738350|Gas Oil|
+738353|Gas Oil|
+738354|Gas Oil|
+738355|Gas Oil|
+738356|Gas Oil|
+738470|Mn|
+738770|Nb REE Zr|Ce Dy Er Eu Gd Hf Ho La Lu Nd Pr Sm Tb Tm Y Yb
+738859|Nb|
+739202|Coal|
+739206|Coal|
+739212|Coal|
+739257|Al|Ga Sc
+739260|Coal|
+739266|Coal|
+739268|Coal|
+739269|Coal|
+739270|Coal|
+739271|Coal|
+739272|Coal|
+739280|Coal|
+739281|Coal|
+739282|Coal|
+739284|Gas Oil|
+739285|Gas|
+740077|Gas Oil|
+740079|Gas Oil|
+740081|Gas Oil|
+740085|Gas Oil|
+740129|Be|
+740160|Sn|In Nb Ta
+740932|Gas|
+740999|Coal|
+741000|Coal|
+741001|Coal|
+741009|Coal|
+741010|Coal|
+741011|Coal|
+741014|Gas|
+741015|Gas Oil|
+741805|Gas Oil|
+741806|Gas Oil|
+741807|Gas Oil|
+741808|Gas Oil|
+741810|Gas Oil|
+741924|Al|Ga Sc
+742340|REE|Ce Dy Er Eu Gd Ho La Lu Nd Pr Sm Tb Tm Y Yb
+742659|Coal|
+742664|Coal|
+742726|Coal|
+742727|Coal|
+742730|Coal|
+742731|Coal|
+742732|Coal|
+742733|Coal|
+742735|Coal|
+742736|Coal|
+742737|Coal|
+742738|Coal|
+742739|Gas Oil|
+742740|Gas Oil|
+742803|Co Cu Ni|Ag Au Mo Pd Pt Re
+743534|Gas Oil|
+743535|Gas Oil|
+743536|Gas Oil|
+743537|Gas Oil|
+743538|Gas Oil|
+744078|Mn|
+744451|Coal|
+744453|Coal|
+744454|Coal|
+744455|Coal|
+744457|Coal|
+744459|Coal|
+744460|Coal|
+744463|Coal|
+744464|Coal|
+744465|Coal|
+744466|Coal|
+744467|Coal Gas Oil|
+745262|Gas Oil|
+745263|Gas Oil|
+745264|Gas Oil|
+745265|Gas Oil|
+746178|Coal|
+746179|Coal|
+746186|Coal|
+746188|Coal|
+746190|Coal|
+746192|Coal|
+746193|Coal|
+746194|Coal Gas Oil|
+746255|Co Cu Ni|Ag Au Mo Pd Pt Re
+746991|Gas Oil|
+746992|Gas Oil|
+746993|Oil|
+746994|Gas Oil|
+746995|Gas Oil|
+747847|Coal|
+747907|Gas Oil|
+747909|Coal|
+747916|Coal|
+747918|Coal|
+747922|Coal|
+747923|Coal|
+747926|Gas Oil|
+748710|Cu Mo|Ag Au Re
+748718|Gas Oil|
+748719|Gas Oil|
+748720|Gas Oil|
+748721|Gas Oil|
+748722|Gas Oil|
+749231|Co Cu|Ag Au Mo Ni Re
+749258|Fe|
+749575|Gas|
+749632|Coal|
+749643|Coal|
+749644|Coal|
+749645|Coal|
+749646|Coal|
+749649|Coal|
+749650|Coal|
+749680|Au Cu|Ag Mo Re
+750445|Gas Oil|
+750446|Gas Oil|
+750448|Gas Oil|
+750450|Gas Oil|
+750956|Nb|
+750974|Li Nb Ta|Be Cs Rb
+750975|Cu|Ag Au Mo Re
+751370|Coal|
+751372|Coal|
+751373|Coal|
+751375|Coal|
+751379|Coal|
+751380|Coal|
+752174|Gas Oil|
+752176|Gas Oil|
+752698|Ca Fe Nb Zr|Hf
+753093|Coal|
+753105|Coal|
+753107|Coal|
+753108|Coal|
+753904|Gas Oil|
+753905|Oil|
+754436|Ba Cu Sr|Ag Au Mo Re
+754757|Oil|
+754759|Coal|
+754833|Coal|
+754837|Coal|
+755631|Cu Mo|Ag Au Re
+755632|Gas Oil|
+756147|Oil|
+756557|Coal|
+756562|Coal|
+756564|Coal|
+756565|Coal|
+758214|Oil|
+758286|Coal|
+759625|Cr Ni|Co Pd Pt
+760015|Coal|
+761354|Au|
+763062|Oil|
+763474|Coal|
+763475|Coal|
+764282|Oil|
+765202|Coal|
+765203|Coal|
+765204|Coal|
+766004|Gas Oil|
+766538|Gas Oil|
+766847|Gas Oil|
+766931|Coal|
+767733|Gas Oil|
+768144|Fe|
+768244|Cr|
+770363|Coal|
+770385|Coal|
+770387|Coal|
+771190|Gas Oil|
+771191|Gas Oil|
+771584|Gas Oil|
+771724|Oil|
+772111|Coal|
+772114|Coal|
+772115|Coal|
+772917|Gas Oil|
+772918|Gas Oil|
+772919|Oil|
+773311|Gas Oil|
+773838|Coal|
+773841|Coal|
+773844|Coal|
+775146|Au|
+775547|Gas Oil|
+775570|Coal|
+775571|Coal|
+775573|Coal|
+776373|Gas Oil|
+776388|Oil|
+776390|Oil|
+776722|Gas Oil|
+776771|Oil|
+777277|Gas Oil|
+777285|Gas Oil|
+777301|Coal|
+777303|Gas Oil|
+778104|Gas Oil|
+778110|Gas Oil|
+778115|Oil|
+778119|Oil|
+778121|Oil|
+778494|Gas Oil|
+778497|Gas Oil|
+778499|Gas Oil|
+778500|Gas Oil|
+778501|Oil|
+778952|Sn|In Nb Ta
+778958|Sn|In Nb Ta
+779001|Gas Oil|
+779812|Coal|
+779830|Gas Oil|
+779839|Gas Oil|
+779842|Oil|
+779846|Gas Oil|
+779849|Oil|
+780170|Gas Oil|
+780219|Gas Oil|
+780221|Gas Oil|
+780228|Gas Oil|
+780229|Gas Oil|
+780230|Gas Oil|
+780231|Gas Oil|
+780238|Gas Oil|
+780653|Coal|
+780731|Gas|
+780754|Coal|
+781562|Gas Oil|
+781569|Gas Oil|
+781570|Gas Oil|
+781571|Oil|
+781574|Oil|
+781576|Gas Oil|
+781577|Gas Oil|
+781910|Oil|
+781948|Gas Oil|
+781950|Oil|
+781955|Gas Oil|
+781956|Gas Oil|
+781957|Oil|
+781958|Gas Oil|
+781959|Gas Oil|
+781960|Gas Oil|
+781961|Oil|
+782381|Coal|
+782382|Coal|
+782405|Sn|In Nb Ta
+782459|Gas Oil|
+782460|Gas|
+782461|Gas|
+783297|Gas Oil|
+783298|Gas Oil|
+783299|Gas Oil|
+783300|Oil|
+783635|Gas|
+783669|Gas|
+783679|Gas Oil|
+783680|Gas Oil|
+783682|Oil|
+783685|Gas Oil|
+783687|Gas Oil|
+784154|Gas|
+784184|Gas|
+784185|Gas Oil|
+784186|Gas|
+784190|Gas|
+784193|Oil|
+784194|Gas|
+784198|Gas Oil|
+784210|Coal|
+785016|Gas Oil|
+785027|Gas Oil|
+785032|Oil|
+785034|Oil|
+785398|Gas Oil|
+785402|Gas Oil|
+785404|Gas Oil|
+785405|Gas Oil|
+785406|Gas Oil|
+785408|Gas Oil|
+785409|Gas Oil|
+785412|Gas Oil|
+785413|Gas Oil|
+785578|Gas|
+785845|Oil|
+785881|Gas Oil|
+785883|Gas Oil|
+785914|Gas Oil|
+785915|Gas Oil|
+785916|Gas|
+785919|Gas Oil|
+785920|Gas|
+785921|Gas Oil|
+785922|Oil|
+785924|Gas|
+785925|Oil|
+786754|Gas Oil|
+786756|Gas Oil|
+786757|Gas Oil|
+786758|Gas Oil|
+786759|Oil|
+786760|Oil|
+787084|Gas Oil|
+787129|Gas Oil|
+787130|Gas Oil|
+787131|Gas Oil|
+787132|Gas Oil|
+787134|Oil|
+787135|Gas Oil|
+787137|Gas Oil|
+787138|Gas Oil|
+787572|Gas Oil|
+787627|Gas Oil|
+787642|Gas Oil|
+787643|Gas|
+787646|Gas Oil|
+787651|Gas Oil|
+788464|Au Pt|
+788473|Gas Oil|
+788483|Gas Oil|
+788485|Gas Oil|
+788486|Gas Oil|
+788487|Oil|
+788488|Oil|
+788489|Oil|
+788490|Gas Oil|
+788549|Au|
+788808|Mn|
+788809|Gas|
+788810|Gas Oil|
+788859|Gas Oil|
+788860|Gas Oil|
+788862|Gas Oil|
+788863|Gas Oil|
+789019|Cu Ni|Ag Au Co Mo Pd Pt Re
+789020|Ag Au|
+789292|Cu Mo|Ag Au Re
+789334|Gas Oil|
+789369|Gas Oil|
+789374|Gas Oil|
+789379|Gas|
+790202|Coal|
+790205|Coal|
+790208|Coal|
+790211|Gas Oil|
+790214|Oil|
+790216|Gas Oil|
+790217|Gas Oil|
+790282|Al|Ga Sc
+790549|Au|
+790550|Au Mn|
+790579|Gas Oil|
+790580|Gas Oil|
+790581|Gas Oil|
+790585|Gas Oil|
+790588|Oil|
+790589|Gas Oil|
+790590|Gas Oil|
+790591|Gas Oil|
+791060|Gas|
+791096|Gas Oil|
+791100|Gas Oil|
+791101|Gas Oil|
+791110|Gas Oil|
+791112|Gas Oil|
+791940|Gas Oil|
+791943|Gas Oil|
+791944|Oil|
+791945|Gas Oil|
+791946|Gas Oil|
+791947|Gas Oil|
+792027|Al|Ga Sc
+792278|Au|
+792311|Gas Oil|
+792312|Gas Oil|
+792314|Gas Oil|
+792315|Fe|
+792316|Gas Oil|
+792317|Gas Oil|
+792319|Gas Oil|
+792320|Gas Oil|
+792321|Gas Oil|
+792474|Ag Au|
+792475|Cr Ni|Co Pd Pt
+792480|Nb Ta|
+792792|Oil|
+792794|Gas Oil|
+792796|Gas Oil|
+792836|Gas Oil|
+792839|Gas Oil|
+793647|Au Pt|
+793665|Gas Oil|
+793669|Gas Oil|
+793671|Oil|
+793672|Oil|
+793674|Gas Oil|
+793676|Gas Oil|
+793677|Oil|
+794015|Al|Ga Sc
+794037|Gas Oil|
+794038|Gas Oil|
+794040|Gas Oil|
+794041|Gas Oil|
+794042|Gas Oil|
+794044|Oil|
+794046|Gas Oil|
+794047|Gas Oil|
+794048|Gas Oil|
+794202|Au|
+794518|Gas|
+794519|Gas Oil|
+794562|Gas Oil|
+794564|Gas Oil|
+795380|Coal|
+795395|Coal|
+795464|Al|Ga Sc
+795477|Gas Oil|
+795736|Au|
+795740|Au|
+795766|Gas Oil|
+795767|Gas Oil|
+795768|Gas Oil|
+795769|Gas Oil|
+795772|Oil|
+796281|Gas Oil|
+796290|Gas Oil|
+796292|Oil|
+796293|Gas Oil|
+796303|Ag Au Cu|Mo Re
+797113|Gas Oil|
+797114|Gas Oil|
+797117|Coal|
+797122|Coal|
+797460|Al Fe Ti|Ga Sc V
+797463|Ag Au|
+797469|Al|Ga Sc
+797495|Gas Oil|
+797497|Gas Oil|
+797498|Gas Oil|
+797682|Gas|
+797683|Gas|
+797937|Gas|
+797971|Gas Oil|
+797975|Gas|
+798020|Gas Oil|
+798842|Gas Oil|
+798845|Oil|
+799148|Fe|
+799182|Au|
+799192|Au|
+799216|Gas Oil|
+799235|Coal|
+799236|Coal|
+799414|Gas|
+799664|Gas Oil|
+799752|Gas Oil|
+799754|Gas Oil|
+799797|Coal|
+800583|Gas Oil|
+800607|Al|Ga Sc
+800662|Gas Oil|
+800887|Au|
+800917|Al|Ga Sc
+800921|Fe Mn|
+800922|Au|
+800951|Gas Oil|
+800953|Coal|
+800965|Ca|
+801423|Gas|
+801425|Gas Oil|
+801431|Gas Oil|
+801528|Au Cu|Ag Mo Re
+802288|Cu|Ag Au Mo Re
+802302|Gas Oil|
+802303|Coal|
+802313|Gas Oil|
+802314|Gas Oil|
+802682|Gas Oil|
+802690|Coal|
+802691|Coal|
+803118|Gas|
+803153|Gas Oil|
+804028|Gas Oil|
+804029|Gas Oil|
+804030|Gas Oil|
+804037|Gas Oil|
+804041|Gas Oil|
+804042|Gas Oil|
+804331|Fe|
+804338|Au PGE|Ir Os Pd Pt Rh Ru
+804445|Al|Ga Sc
+804446|Al|Ga Sc
+804879|Gas Oil|
+804882|Oil|
+805757|Gas Oil|
+805759|Gas Oil|
+805770|Oil|
+805793|Gas Oil|
+805842|Gas Oil|
+806058|Fe|
+806076|Fe|
+806107|Cr|
+806290|Coal|
+806607|Gas|
+806611|Gas Oil|
+806632|Gas Oil|
+806717|Ag Au Cu|Mo Re
+807487|Gas Oil|
+807491|Coal|
+807535|Fe|
+807570|Gas Oil|
+807571|Gas Oil|
+807786|Fe|
+807798|Fe|
+807874|Coal|
+807877|Coal|
+808395|Gas|
+809214|Gas Oil|
+809215|Oil|
+809296|Gas Oil|
+809297|Gas Oil|
+809509|Ti|Sc V
+809517|Fe|
+809527|Fe U|Ac Pa Ra
+809598|Fe|
+809599|Coal|
+809744|Coal|
+810060|Gas Oil|
+810061|Gas Oil|
+810065|Gas|
+810066|Gas|
+810090|Gas|
+810091|Gas|
+810158|Coal|
+810932|Coal|
+810942|Gas Oil|
+810943|Oil|
+810947|Coal|
+811022|Gas Oil|
+811023|Gas Oil|
+811024|Gas Oil|
+811236|Ti Zr|Hf Sc V
+811257|Co Ni|Pd Pt
+811782|Oil|
+811785|Gas Oil|
+811788|Gas Oil|
+812661|Coal Ni|Co Pd Pt
+812662|Coal|
+812670|Gas Oil|
+812671|Oil|
+812676|Gas|
+812750|Gas Oil|
+812752|Gas Oil|
+812965|Al|Ga Sc
+813046|Gas Oil|
+813495|Sn|In Nb Ta
+813519|Gas Oil|
+813547|Gas|
+814381|Cu Mo|Ag Au Re
+814398|Gas Oil|
+814402|Gas Oil|
+814403|Gas Oil|
+814415|Oil|
+814438|Oil|
+814442|Gas Oil|
+814476|Oil|
+814477|Gas Oil|
+814478|Gas Oil|
+814688|PGE|Ir Os Pd Pt Rh Ru
+814690|Ti|Sc V
+814691|Ti Zr|Hf Sc V
+814772|Gas Oil|
+814789|Nb|
+815122|REE Ti Zr|Ce Dy Er Eu Gd Hf Ho La Lu Nd Pr Sc Sm Tb Tm V Y Yb
+815243|Gas Oil|
+816087|Cu Mo|Ag Au Re
+816126|Gas|
+816143|Gas Oil|
+816167|Gas Oil|
+816168|Gas Oil|
+816169|Oil|
+816172|Gas Oil|
+816416|PGE|Ir Os Pd Pt Rh Ru
+816437|Fe|
+816557|Gas Oil|
+816559|Oil|
+816625|Oil|
+816652|Coal|
+817001|Gas Oil|
+817845|Gas|
+817846|Gas Oil|
+817858|Gas Oil|
+817871|Oil|
+817901|Oil|
+817904|Gas Oil|
+817905|Gas Oil|
+818143|Fe|
+818146|Al|Ga Sc
+818154|Au|
+818241|Coal|
+818288|Gas Oil|
+818575|REE Ti Zr|Ce Dy Er Eu Gd Hf Ho La Lu Nd Pr Sc Sm Tb Tm V Y Yb
+818582|REE Sn|Ce Dy Er Eu Gd Ho In La Lu Nb Nd Pr Sm Ta Tb Tm Y Yb
+818695|Gas Oil|
+818770|Co Cu Ni|Ag Au Mo Pd Pt Re
+819549|Cu|Ag Au Mo Re
+819575|Gas|
+819624|Gas Oil|
+819626|Gas Oil|
+819627|Gas Oil|
+819629|Gas Oil|
+819632|Gas Oil|
+819633|Oil|
+819634|Oil|
+819924|Mn|
+820324|REE Ti Zr|Ce Dy Er Eu Gd Hf Ho La Lu Nd Pr Sc Sm Tb Tm V Y Yb
+820408|Sn|In Nb Ta
+820424|Gas Oil|
+821353|Gas Oil|
+821354|Gas Oil|
+821355|Oil|
+821356|Gas Oil|
+821357|Gas Oil|
+821359|Oil|
+821361|Oil|
+821362|Oil|
+821363|Gas Oil|
+821364|Oil|
+821365|Oil|
+821388|Gas Oil|
+821615|Al|Ga Sc
+821699|Coal|
+821833|Ag Au Cr Fe Ni PGE|Co Ir Os Pd Pt Rh Ru
+821834|Au|
+822030|REE Ti Zr|Ce Dy Er Eu Gd Hf Ho La Lu Nd Pr Sc Sm Tb Tm V Y Yb
+822142|Sn|In Nb Ta
+822150|Gas Oil|
+823034|Gas Oil|
+823039|Coal|
+823044|Oil|
+823073|Oil|
+823076|Gas Oil|
+823081|Oil|
+823082|Oil|
+823083|Gas Oil|
+823084|Gas Oil|
+823085|Oil|
+823086|Gas Oil|
+823087|Oil|
+823088|Gas Oil|
+823336|Au Cu Mo Pb Zn|Ag Bi Cd Ga In Re Tl
+823489|Gas Oil|
+823879|Gas Oil|
+823880|Gas Oil|
+824751|Gas|
+824759|Gas Oil|
+824764|Gas|
+824766|Coal|
+824767|Coal|
+824778|Gas Oil|
+824799|Coal|
+824809|Oil|
+824810|Gas Oil|
+824812|Oil|
+824817|Gas Oil|
+825053|Fe|
+825262|Oil|
+825290|Au|
+825291|Au Coal|
+825607|Gas Oil|
+825708|Ag Au Cu|Mo Re
+826492|Gas Oil|
+826494|Coal|
+826495|Coal|
+826506|Oil|
+826507|Oil|
+826508|Gas Oil|
+826530|Gas|
+826542|Gas Oil|
+826543|Oil|
+826887|Gas Oil|
+826890|Nb Sn Ta W|In
+826946|Oil|
+826964|Cu|Ag Au Mo Re
+827333|Gas Oil|
+827366|Oil|
+827368|Oil|
+827436|Ag Au Cu|Mo Re
+828217|Gas Oil|
+828220|Gas Oil|
+828228|Gas Oil|
+828232|Oil|
+828233|Oil|
+828234|Oil|
+828235|Oil|
+828266|Gas Oil|
+828271|Oil|
+828276|Gas Oil|
+828284|Gas Oil|
+828285|Gas Oil|
+828286|Gas|
+828287|Gas|
+828618|Nb Sn|In Ta
+828629|Coal|
+828717|Oil|
+828791|Nb|
+829049|Sn|In Nb Ta
+829061|Gas Oil|
+829063|Gas Oil|
+829093|Gas Oil|
+829095|Oil|
+829163|Ag Au Cu|Mo Re
+829959|Gas Oil|
+829960|Gas Oil|
+829961|Oil|
+829990|Coal|
+830000|Gas Oil|
+830004|Oil|
+830013|Gas Oil|
+830014|Gas|
+830015|Gas|
+830242|Al|Ga Sc
+830244|Al|Ga Sc
+830355|Oil|
+830519|Nb|
+830781|Gas Oil|
+830788|Gas Oil|
+830824|Gas Oil|
+830907|Co Cu Ni|Ag Au Mo Pd Pt Re
+831687|Oil|
+831688|Oil|
+831708|Ni|Co Pd Pt
+831734|Gas Oil|
+831738|Gas Oil|
+831740|Gas|
+831742|Gas Oil|
+831743|Gas|
+832551|Oil|
+832552|Gas Oil|
+832626|Ag Au Cu|Mo Re
+833400|Gas Oil|
+833414|Gas Oil|
+833470|Gas|
+833694|Al|Ga Sc
+833916|Oil|
+834241|Oil|
+834264|Coal|
+835137|Coal|
+835138|Coal|
+835142|Oil|
+835196|Gas Oil|
+835197|Gas Oil|
+835973|Gas Oil|
+836866|Coal|
+836867|Coal|
+836869|Coal|
+836918|Gas|
+836919|Gas|
+838597|Coal|
+838598|Oil|
+838648|Gas|
+838876|Al|Ga Sc
+838877|Al|Ga Sc
+838878|Al|Ga Sc
+838923|Au|
+839178|Sn|In Nb Ta
+839325|Gas Oil|
+840616|Al|Ga Sc
+840620|Au|
+840636|Li|Be Cs Rb Ta
+840835|Cr Mg|
+841155|Gas Oil|
+842067|Gas Oil|
+842108|Gas|
+842114|Gas|
+842354|Au|
+842355|Au|
+842386|Ag Au Cu|Mo Re
+842781|Coal|
+842970|Gas Oil|
+843778|Gas Oil|
+843779|Gas|
+844145|Fe|
+844610|Oil|
+844729|Cu|Ag Au Mo Re
+845517|Gas Oil|
+845824|Au|
+846330|Coal|
+847288|Gas Oil|
+847598|Fe|
+848157|Gas Oil|
+848166|Coal|
+849298|Ag Zn|Cd Ga In Tl
+849826|Al|Ga Sc
+850985|Al|Ga Sc
+851554|Zr|Hf
+852423|Gas|
+854210|Gas Oil|
+856143|Ti Zr|Hf Sc V
+856276|Fe|
+856598|Au|
+856727|Fe|
+858316|Fe|
+858457|REE Ti Zr|Ce Dy Er Eu Gd Hf Ho La Lu Nd Pr Sc Sm Tb Tm V Y Yb
+858538|Ag Au Cu|Mo Re
+859595|Gas Oil|
+859682|Au|
+860048|Fe|
+860164|Gas Oil|
+860204|REE Ti Zr|Ce Dy Er Eu Gd Hf Ho La Lu Nd Pr Sc Sm Tb Tm V Y Yb
+861881|Coal|
+861989|Ag Au Cu|Mo Re
+863074|Au Fe|
+863608|Sn|In Nb Ta
+865057|K Na|Rb
+865344|Gas Oil|
+865364|Coal|
+865365|Coal|
+866957|Fe|
+866969|Ba|Sr
+867047|Gas|
+868236|Au|
+868320|Mn|
+869625|Ag Pb|Bi
+870073|Coal|
+870233|Cu|Ag Au Mo Re
+870416|Fe|
+872230|Gas|
+872285|Al|Ga Sc
+873592|Gas Oil|
+873683|Ag Au Cu Zn|Cd Ga In Mo Re Tl
+873690|Cu Pb Zn|Ag Au Bi Cd Ga In Mo Re Tl
+875446|Ag Pb Zn|Bi Cd Ga In Tl
+875720|K Na|Rb
+876962|Fe Mn|
+877115|Ag Au Cu Pb Zn|Bi Cd Ga In Mo Re Tl
+877471|Coal|
+877479|Coal|
+877485|Gas|
+877535|Cr|
+878225|Ag Au|
+878253|Oil|
+878254|Oil|
+878907|Oil|
+879263|Cr|
+880331|Gas Oil|
+880812|Gas|
+882062|Gas|
+882538|Gas Oil|
+882539|Gas|
+882638|K Na|Rb
+882661|REE Ti Zr|Ce Dy Er Eu Gd Hf Ho La Lu Nd Pr Sc Sm Tb Tm V Y Yb
+882723|Ag Au Cu|Mo Re
+882724|Au Cu|Ag Mo Re
+883442|Ni|Co Pd Pt
+883789|Gas Oil|
+884227|Al|Ga Sc
+884274|Gas|
+884376|K Na|Rb
+884380|Gas Oil|
+884388|REE Ti Zr|Ce Dy Er Eu Gd Hf Ho La Lu Nd Pr Sc Sm Tb Tm V Y Yb
+884450|Ag Au Cu|Mo Re
+885801|K Na|Rb
+886074|Zn|Cd Ga In Tl
+886080|Gas Oil|
+886095|Gas|
+886179|Au Cu|Ag Mo Re
+886180|Ag Au Cu|Mo Re
+887289|Au|
+887531|Na|
+887682|Al|Ga Sc
+887723|Gas Oil|
+887778|Gas|
+887807|Gas Oil|
+887858|Oil|
+889093|Coal|
+889442|Coal|
+889444|Coal|
+889549|Gas Oil|
+891170|Coal|
+891276|K Na|Rb
+891314|Gas|
+892063|Gas Oil|
+892064|Gas Oil|
+892076|Oil|
+892897|Coal|
+892898|Coal|
+892899|Coal|
+893007|K Na|Rb
+893033|Gas|
+893035|Gas|
+893761|Au|
+893781|Gas Oil|
+893782|Gas Oil|
+893786|Gas|
+893788|Gas|
+893789|Gas Oil|
+893790|Gas Oil|
+893791|Gas Oil|
+893792|Gas Oil|
+893793|Gas Oil|
+893794|Gas Oil|
+894160|Gas|
+894626|Coal|
+894640|REE Ti Zr|Ce Dy Er Eu Gd Hf Ho La Lu Nd Pr Sc Sm Tb Tm V Y Yb
+894711|Coal|
+894768|Gas|
+895515|Gas Oil|
+895516|Gas Oil|
+895517|Gas Oil|
+895518|Gas Oil|
+895519|Gas Oil|
+895520|Gas Oil|
+895521|Gas Oil|
+895596|Al|Ga Sc
+896349|Coal|
+896355|Coal|
+896356|Coal|
+896457|K|Rb
+896461|K Na|Rb
+896470|Sn|In Nb Ta
+897214|Ag Au Cu Pb Zn|Bi Cd Ga In Mo Re Tl
+897236|Gas Oil|
+897243|Gas Oil|
+897244|Gas Oil|
+897245|Gas Oil|
+897247|Gas Oil|
+897248|Gas Oil|
+897249|Gas Oil|
+897250|Gas Oil|
+897324|Al|Ga Sc
+897375|Cu Mo|Ag Au Re
+897906|Au Cu Zn|Ag Cd Ga In Mo Re Tl
+897960|Oil|
+898043|Gas Oil|
+898174|Coal|
+898204|Fe|
+898212|Gas|
+898962|Gas Oil|
+898971|Gas|
+898972|Gas Oil|
+898973|Gas Oil|
+898974|Gas Oil|
+898975|Gas Oil|
+898976|Gas Oil|
+898978|Gas Oil|
+899691|Oil|
+899807|Coal|
+899940|Gas Oil|
+900673|Ag|
+900689|Gas Oil|
+900703|Gas Oil|
+900704|Gas Oil|
+900705|Gas Oil|
+900706|Gas Oil|
+900707|Gas Oil|
+900708|Gas Oil|
+901492|Gas Oil|
+901533|Coal|
+901534|Coal|
+901542|Fe|
+901668|Gas|
+901687|Gas|
+902428|Gas Oil|
+902429|Gas Oil|
+902431|Gas Oil|
+902435|Gas Oil|
+902436|Gas Oil|
+902437|Gas Oil|
+902915|Mo U V|Ac Pa Ra Re
+903150|Oil|
+903260|Coal|
+903261|Coal|
+904150|Gas Oil|
+904161|Gas Oil|
+904162|Gas Oil|
+904163|Gas Oil|
+904164|Gas Oil|
+904165|Gas Oil|
+904270|Ag Au|
+904952|Gas Oil|
+904989|Coal|
+904991|Coal|
+905102|Fe|
+905836|Fe|
+905892|Gas Oil|
+905893|Gas Oil|
+905894|Gas Oil|
+905998|Ni|Co Pd Pt
+906607|Oil|
+906716|Coal|
+906717|Coal|
+906744|REE Ti Zr|Ce Dy Er Eu Gd Hf Ho La Lu Nd Pr Sc Sm Tb Tm V Y Yb
+907618|Gas Oil|
+907620|Gas Oil|
+907621|Gas Oil|
+907622|Gas Oil|
+907993|Au Cu|Ag Mo Re
+908133|Au|
+908444|Coal|
+908508|Gas|
+908558|Fe|
+908601|Oil|
+909348|Gas Oil|
+909349|Gas Oil|
+909350|Gas Oil|
+910168|Coal|
+910172|Coal|
+910278|Coal|
+910331|Gas Oil|
+910339|Oil|
+911039|Ag Au|
+911076|Gas Oil|
+911721|Au Cu|Ag Mo Re
+911789|Gas Oil|
+911800|Oil|
+911897|Coal|
+911898|Coal|
+911899|Coal|
+911900|Coal|
+912047|Gas Oil|
+912072|Gas|
+912774|Ag Au Cu Pb Zn|Bi Cd Ga In Mo Re Tl
+913515|Gas Oil|
+913626|Coal|
+913627|Coal|
+913628|Coal|
+913801|Gas|
+913803|Gas|
+914507|Gas Oil|
+914508|Gas Oil|
+914509|Gas Oil|
+915244|Gas Oil|
+915251|Oil|
+915324|Gas|
+915353|Coal|
+915354|Coal|
+915391|Coal|
+915523|Oil|
+915529|Oil|
+915531|Gas|
+916235|Gas Oil|
+916236|Gas Oil|
+916237|Gas Oil|
+916341|Co Ni|Pd Pt
+916344|Co Ni|Pd Pt
+917084|Coal|
+917111|Co Cu Ni|Ag Au Mo Pd Pt Re
+917168|Coal|
+917180|Coal|
+917189|Coal|
+917203|Coal|
+917230|Oil|
+917250|Oil|
+917251|Oil|
+917957|Mn|
+917962|Gas Oil|
+917963|Gas Oil|
+917964|Gas Oil|
+917999|Ca|
+918365|REE|Ce Dy Er Eu Gd Ho La Lu Nd Pr Sm Tb Tm Y Yb
+918699|Oil|
+918812|Coal|
+918826|Coal|
+918846|Coal|
+918953|Oil|
+918954|Gas Oil|
+918982|Oil|
+918984|Gas Oil|
+918987|Oil|
+919657|Ag Au Pb Zn|Bi Cd Ga In Tl
+919674|Ag Au|
+919689|Gas|
+919690|Gas Oil|
+919691|Gas Oil|
+919694|Gas Oil|
+920540|Coal|
+920565|Coal|
+920567|Coal|
+920568|Coal|
+920569|Coal|
+920571|Cr|
+920668|Coal|
+920674|Coal|
+920675|Coal|
+920682|Gas Oil|
+920715|Oil|
+921416|Gas Oil|
+921417|Gas Oil|
+921418|Gas Oil|
+921419|Gas|
+922062|Au Cu|Ag Mo Re
+922155|Gas Oil|
+922266|Coal|
+922268|Coal|
+922294|Coal|
+922295|Coal|
+922296|Coal|
+922399|Coal|
+922400|Coal|
+922402|Coal|
+922439|Oil|
+922440|Oil|
+922441|Oil|
+922444|Oil|
+923146|Gas Oil|
+923147|Gas|
+923798|Ag Au Cu Zn|Cd Ga In Mo Re Tl
+923890|Oil|
+923966|Coal|
+923967|Coal|
+923995|Coal|
+923996|Coal|
+924057|REE Ti Zr|Ce Dy Er Eu Gd Hf Ho La Lu Nd Pr Sc Sm Tb Tm V Y Yb
+924131|Coal|
+924161|Gas Oil|
+924167|Oil|
+924168|Oil|
+924169|Oil|
+925618|Gas Oil|
+925622|Oil|
+925690|Coal|
+925693|Gas Oil|
+925726|Mn|
+925811|Coal|
+925846|Coal|
+925851|Coal|
+925899|Gas Oil|
+925901|Oil|
+925902|Oil|
+925903|Oil|
+926573|Ag|
+926574|Ag Cu Pb Zn|Au Bi Cd Ga In Mo Re Tl
+927329|Gas Oil|
+927343|Gas Oil|
+927418|Coal|
+927423|Coal|
+927474|Coal|
+927475|Coal|
+927629|Oil|
+927630|Oil|
+927632|Oil|
+928328|Gas|
+928329|Gas Oil|
+929069|Gas Oil|
+929075|Gas Oil|
+929178|Coal|
+929180|Coal|
+929187|Ag Au Cu|Mo Re
+929196|Coal|
+929197|Coal|
+929200|Coal Pb|Ag Bi
+929201|Coal|
+929202|Coal|
+929209|Fe|
+930033|Ag Cu Pb Zn|Au Bi Cd Ga In Mo Re Tl
+930057|Gas|
+930060|Gas Oil|
+930687|Ca|
+930688|Au|
+930735|Au|
+930796|Gas Oil|
+930890|Coal|
+930903|Coal|
+930904|Coal|
+930905|Coal|
+930906|Coal|
+930907|Coal|
+930927|Coal|
+930928|Coal|
+930929|Coal|
+930931|Coal|
+930933|Coal|
+930937|Fe|
+930984|Ag Au Cu|Mo Re
+931240|Coal|
+931771|Ag Au Pb Zn|Bi Cd Ga In Tl
+931783|Gas Oil|
+931785|Gas Oil|
+932415|Au Cu|Ag Mo Re
+932526|Gas Oil|
+932530|Gas Oil|
+932634|Coal|
+932650|Coal|
+932651|Coal|
+932652|Coal|
+932653|Coal|
+932654|Coal|
+932655|Coal|
+932752|REE|Ce Dy Er Eu Gd Ho La Lu Nd Pr Sm Tb Tm Y Yb
+933494|Cu Zn|Ag Au Cd Ga In Mo Re Tl
+933514|Gas Oil|
+933923|Fe|
+934144|Ag Au Cu|Mo Re
+934399|Cu|Ag Au Mo Re
+934451|Coal|
+934453|Coal|
+934486|Au Cu|Ag Mo Re
+935218|Au Cu Pb Zn|Ag Bi Cd Ga In Mo Re Tl
+935219|Ag Au Cu Pb Zn|Bi Cd Ga In Mo Re Tl
+935652|Fe|
+935939|Gas Oil|
+935974|Oil|
+935977|Gas Oil|
+935980|Oil|
+935983|Gas Oil|
+936090|Coal|
+936104|Al|Ga Sc
+936106|Coal|
+936107|Coal|
+936109|Coal|
+936146|Gas|
+937050|Oil|
+937052|Oil|
+937698|Gas Oil|
+937773|Al|Ga Sc
+937832|Coal|
+937838|Coal|
+937907|Co Ni Pb Zn|Ag Bi Cd Ga In Pd Pt Tl
+937939|Cu|Ag Au Mo Re
+938674|Ag Au Cu Pb Zn|Bi Cd Ga In Mo Re Tl
+938773|Oil|
+938774|Oil|
+938775|Gas Oil|
+938777|Oil|
+939400|Gas|
+939423|Gas Oil|
+939425|Oil|
+939427|Oil|
+939430|Oil|
+939433|Gas Oil|
+939557|Coal|
+939558|Coal|
+939559|Coal|
+939561|Coal|
+939562|Coal|
+939563|Coal|
+939565|Coal|
+939566|Coal|
+939572|Al|Ga Sc
+939583|Coal|
+939620|Coal|
+940398|Ag Pb Zn|Bi Cd Ga In Tl
+940401|Ag Pb Zn|Bi Cd Ga In Tl
+941065|Au|
+941092|Ag Au Cu Zn|Cd Ga In Mo Re Tl
+941151|Gas Oil|
+941227|Coal|
+941284|Coal|
+941286|Coal|
+941292|Coal|
+941293|Coal|
+941294|Coal|
+941295|Coal|
+941314|Coal|
+941315|Coal|
+941347|Co Cu Ni|Ag Au Mo Pd Pt Re
+941390|Cu|Ag Au Mo Re
+941401|Coal|
+941411|Coal|
+942125|Ag Cu Pb Zn|Au Bi Cd Ga In Mo Re Tl
+942126|Ag Au Pb Zn|Bi Cd Ga In Tl
+942139|Ag Pb Zn|Bi Cd Ga In Tl
+942140|Ag Au Cu Pb Zn|Bi Cd Ga In Mo Re Tl
+942797|Cu Fe Ni|Ag Au Co Mo Pd Pt Re
+942884|Gas Oil|
+942953|Coal|
+942954|Coal|
+943011|Coal|
+943013|Gas Oil|
+943023|Coal|
+943029|Coal|
+943030|Coal|
+943031|Coal|
+943032|Coal|
+943033|Coal|
+943034|Coal|
+943035|Coal|
+943037|Coal|
+943038|Coal|
+943040|Coal|
+943041|Coal|
+943042|Coal|
+943043|Coal|
+943057|Gas Oil|
+943137|Coal|
+943143|W|
+943184|W|
+943854|Sr|
+943864|Gas Oil|
+944548|Cu|Ag Au Mo Re
+944568|Ag Au Cu Zn|Cd Ga In Mo Re Tl
+944604|Gas|
+944607|Oil|
+944608|Gas Oil|
+944609|Gas Oil|
+944747|Coal|
+944758|Coal|
+944760|Coal|
+944761|Coal|
+944762|Coal|
+944763|Coal|
+944764|Coal|
+944765|Coal|
+944766|Coal|
+944767|Coal|
+944768|Coal|
+944769|Coal|
+944770|Coal|
+944847|Coal|
+944863|Coal|
+944864|Coal|
+944874|Gas|
+944875|Coal|
+945571|Ag Au|
+946089|Gas|
+946237|Fe|
+946315|Gas|
+946340|Gas Oil|
+946475|Coal|
+946476|Coal|
+946483|Coal|
+946489|Coal|
+946493|Coal|
+946494|Coal|
+946496|Coal|
+946500|Coal|
+946517|Gas|
+946570|Cu|Ag Au Mo Re
+946606|Ba|Sr
+947966|Fe|
+947975|Cu Zn|Ag Au Cd Ga In Mo Re Tl
+947977|Mn|
+948024|Cu Zn|Ag Au Cd Ga In Mo Re Tl
+948064|Oil|
+948068|Gas Oil|
+948079|Cu|Ag Au Mo Re
+948162|Pb Zn|Ag Bi Cd Ga In Tl
+948203|Coal|
+948204|Coal|
+948205|Coal|
+948222|Coal|
+948228|Coal|
+948260|Coal|
+948275|Coal|
+948304|Coal|
+949023|Ag Au Cu Pb Zn|Bi Cd Ga In Mo Re Tl
+949027|Ag Au Cu Pb Zn|Bi Cd Ga In Mo Re Tl
+949035|Ag Au Cu Pb|Bi Mo Re
+949703|Cu|Ag Au Mo Re
+949704|Ti|Sc V
+949737|Au|
+949789|Gas Oil|
+949791|Gas Oil|
+949795|Gas Oil|
+949806|Cu|Ag Au Mo Re
+949955|Coal|
+950032|Coal|
+950071|Sn|In Nb Ta
+950754|Ag Au|
+950775|Ag Au Pb Zn|Bi Cd Ga In Tl
+950777|Ag Au Cu Fe Pb Zn|Bi Cd Ga In Mo Re Tl
+950793|Gas Oil|
+951428|Al|Ga Sc
+951462|Au|
+951501|Gas Oil|
+951515|Gas|
+951523|Gas Oil|
+951526|Gas|
+951528|Gas|
+951601|Coal|
+951602|Coal|
+951683|Coal|
+951702|Gas Oil|
+951761|Coal|
+951771|Au Hg|
+951813|W|
+952481|Ag Au Zn|Cd Ga In Tl
+953040|Na|
+953157|Au Cu|Ag Mo Re
+953158|Au|
+953228|Gas|
+953247|Oil|
+953249|Gas Oil|
+953258|Oil|
+953328|Coal|
+953329|Coal|
+953347|Pb Zn|Ag Bi Cd Ga In Tl
+953432|Gas Oil|
+953486|Coal|
+953490|Coal|
+953494|Coal|
+953509|Sn|In Nb Ta
+953523|Sn|In Nb Ta
+953553|Coal|
+954222|Ag Cu Pb Zn|Au Bi Cd Ga In Mo Re Tl
+954882|Ag Au|
+954885|Ag Au Cu Nb Ta|Mo Re
+954886|Cr Pb Zn|Ag Bi Cd Ga In Tl
+954964|Gas Oil|
+954972|Gas Oil|
+954973|Oil|
+954977|Gas Oil|
+954986|Gas Oil|
+954988|Gas Oil|
+955046|Coal|
+955139|Coal|
+955141|Coal|
+955206|Coal|
+955218|Coal|
+955219|Coal|
+955221|Coal|
+955222|Coal|
+955225|Au|
+955226|Au Hg|
+955279|Ag Au Cu|Mo Re
+955282|Coal|
+956613|Nb Ta|
+956699|Gas Oil|
+956700|Oil|
+956703|Gas Oil|
+956704|Oil|
+956710|Gas Oil|
+956715|Gas Oil|
+956775|Coal|
+956792|Gas Oil|
+956947|Coal|
+956949|Coal|
+956950|Coal|
+956951|Coal|
+956952|Coal|
+956954|Coal|
+956955|Au Hg|
+956966|Coal|
+956996|W|
+957667|Ag Au|
+957686|Sr|
+957701|Gas Oil|
+957704|Gas|
+957705|Gas Oil|
+958340|Cu Pb Zn|Ag Au Bi Cd Ga In Mo Re Tl
+958342|Ag Au Cu|Mo Re
+958354|Pb Zn|Ag Bi Cd Ga In Tl
+958415|Gas Oil|
+958427|Gas Oil|
+958429|Gas Oil|
+958431|Gas Oil|
+958437|Gas Oil|
+958442|Gas|
+958518|Coal|
+958603|Coal|
+958670|Coal|
+958676|Coal|
+958677|Coal|
+958678|Coal|
+958679|Coal|
+958680|Coal|
+958681|Coal|
+958682|Coal|
+958695|Coal|
+959405|Ag Au Cu Pb Zn|Bi Cd Ga In Mo Re Tl
+959429|Gas|
+959430|Gas Oil|
+959431|Gas Oil|
+959445|Gas Oil|
+959447|Gas Oil|
+959954|K|Rb
+960067|Cu|Ag Au Mo Re
+960068|Pb Zn|Ag Bi Cd Ga In Tl
+960069|Pb Zn|Ag Bi Cd Ga In Tl
+960155|Gas Oil|
+960163|Gas Oil|
+960165|Gas Oil|
+960262|Pb Zn|Ag Bi Cd Ga In Tl
+960404|Coal|
+960405|Coal|
+960407|Coal|
+960408|Coal|
+960409|Coal|
+960447|Sn W|In Nb Ta
+961117|Ag Au|
+961156|Gas Oil|
+961157|Gas Oil|
+961159|Gas Oil|
+961793|Ag Au|
+961869|Oil|
+961874|Gas|
+961885|Gas Oil|
+961886|Oil|
+961887|Oil|
+961897|Gas Oil|
+961961|Gas Oil|
+961973|Coal|
+961974|Coal|
+962062|Coal|
+962133|Coal|
+962134|Coal|
+962135|Coal|
+962137|Coal|
+962138|Coal|
+962175|Coal|
+962867|Sr|
+962884|Gas Oil|
+962885|Gas Oil|
+962886|Gas Oil|
+962904|Gas Oil|
+962916|Gas Oil|
+962917|Gas Oil|
+962920|Gas Oil|
+963418|Gas Oil|
+963514|Al|Ga Sc
+963598|Oil|
+963601|Gas Oil|
+963609|Gas Oil|
+963680|Ag Pb Zn|Bi Cd Ga In Tl
+963811|Gas Oil|
+963848|Ag Au Cu|Mo Re
+963852|Cu|Ag Au Mo Re
+963861|Coal|
+963864|Coal|
+963865|Coal|
+963866|Coal|
+963873|Coal|
+963902|Cu|Ag Au Mo Re
+963920|W|
+964631|Gas Oil|
+964636|Gas Oil|
+964642|Gas Oil|
+964649|Gas Oil|
+964651|Gas Oil|
+965145|Oil|
+965176|Gas Oil|
+965250|Mg|
+965328|Oil|
+965337|Gas|
+965340|Gas Oil|
+965352|Oil|
+965407|Cr|
+965543|Co Cu Ni|Ag Au Mo Pd Pt Re
+965565|Ag Pb Sr Zn|Bi Cd Ga In Tl
+965579|Cu|Ag Au Mo Re
+965589|Coal|
+965590|Coal|
+965591|Coal|
+965592|Coal|
+965593|Coal|
+965594|Coal|
+965595|Coal|
+965596|Coal|
+965597|Coal|
+966339|Gas Oil|
+966343|Gas Oil|
+966362|Gas Oil|
+966363|Gas Oil|
+966376|Gas Oil|
+966380|Gas Oil|
+966381|Gas Oil|
+966856|Gas Oil|
+966861|Gas Oil|
+966960|Gas Oil|
+966977|Au Cu|Ag Mo Re
+967063|Gas Oil|
+967064|Gas Oil|
+967074|Gas Oil|
+967138|Gas Oil|
+967169|Gas Oil|
+967303|Coal|
+967318|Coal|
+967319|Coal|
+967320|Coal|
+967321|Coal|
+967322|Coal|
+967323|Coal|
+967324|Coal|
+967325|Coal|
+968022|Ag|
+968036|Ag Au Cu Pb Zn|Bi Cd Ga In Mo Re Tl
+968097|Gas Oil|
+968109|Gas Oil|
+968509|Fe|
+968603|Gas Oil|
+968703|Au Cu|Ag Mo Re
+968783|Oil|
+968786|Oil|
+968794|Gas Oil|
+968863|Ba Pb Zn|Ag Bi Cd Ga In Sr Tl
+968875|Gas|
+968983|Coal|
+968998|Gas Oil|
+969045|Coal|
+969046|Coal|
+969047|Coal|
+969048|Coal|
+969049|Coal|
+969050|Coal|
+969051|Coal|
+969052|Coal|
+969053|Coal|
+969055|Coal|
+969754|Ag Pb|Bi
+969764|Ag Au Cu Pb Zn|Bi Cd Ga In Mo Re Tl
+969775|Na|
+969802|Gas Oil|
+969817|Gas Oil|
+969823|Gas Oil|
+969829|Gas Oil|
+969832|Gas Oil|
+969837|Gas Oil|
+969838|Gas Oil|
+970504|Oil|
+970507|Oil|
+970527|Gas|
+970604|Gas Oil|
+970627|Coal|
+970711|Coal|
+970762|Coal Fe Ti V|Sc
+970773|Coal|
+970774|Coal|
+970776|Coal|
+970777|Coal|
+970778|Coal|
+970780|Coal|
+970781|Coal|
+970782|Coal|
+970783|Coal|
+970787|Coal|
+971461|Co Cu Zn|Ag Au Cd Ga In Mo Ni Re Tl
+971502|Ag Cu Pb Zn|Au Bi Cd Ga In Mo Re Tl
+971522|Gas|
+971552|Oil|
+971557|Gas Oil|
+971562|Gas Oil|
+971564|Gas Oil|
+971566|Gas Oil|
+971568|Gas Oil|
+972001|Gas Oil|
+972086|Gas Oil|
+972238|Oil|
+972245|Gas Oil|
+972275|Cr|
+972459|Coal|
+972485|Coal|
+972499|Coal|
+972501|Coal|
+972502|Coal|
+972503|Coal|
+972504|Coal|
+972505|Coal|
+972506|Coal|
+972507|Coal|
+972508|Coal|
+972509|Coal|
+972510|Coal|
+972511|Coal|
+972524|Ba|Sr
+973188|Cu|Ag Au Mo Re
+973289|Gas Oil|
+973292|Gas Oil|
+973293|Gas Oil|
+973294|Gas Oil|
+973295|Gas Oil|
+973296|Gas Oil|
+973305|Gas Oil|
+973766|Gas Oil|
+973795|Fe|
+973962|Oil|
+973974|Gas|
+973980|Gas|
+973982|Gas Oil|
+973983|Gas|
+973998|Gas Oil|
+974187|Coal|
+974188|Coal|
+974213|Coal|
+974226|Coal|
+974233|Coal|
+974234|Coal|
+974235|Coal|
+974236|Coal|
+974237|Coal|
+974238|Coal|
+974239|Coal|
+974289|Ba|Sr
+974969|Coal|
+974970|Coal|
+974980|Gas Oil|
+974983|K Na|Rb
+975012|Gas Oil|
+975013|Gas Oil|
+975018|Gas Oil|
+975022|Gas Oil|
+975023|Gas Oil|
+975473|Gas Oil|
+975494|Gas Oil|
+975564|Gas Oil|
+975618|Oil|
+975710|Gas|
+975711|Gas Oil|
+975729|Cr|
+975780|Gas Oil|
+975804|Coal|
+975868|Mg|
+975958|Coal|
+975959|Coal|
+975966|Coal|
+975967|Coal|
+975968|Coal|
+976002|Coal|
+976677|Ag Pb Zn|Bi Cd Ga In Tl
+976696|Ba|Sr
+976697|Coal|
+976704|Gas Oil|
+976705|Gas Oil|
+976706|Gas Oil|
+976742|Gas Oil|
+976747|Gas Oil|
+976748|Gas Oil|
+976749|Gas Oil|
+977220|Oil|
+977343|Gas Oil|
+977345|Gas Oil|
+977346|Oil|
+977418|Oil|
+977422|Gas|
+977429|Gas|
+977437|Gas|
+977503|Ba Pb Zn|Ag Bi Cd Ga In Sr Tl
+977532|Coal|
+977535|Coal|
+977687|Coal|
+977692|Coal|
+977694|Coal|
+978363|Na|
+978367|Au Cu|Ag Mo Re
+978426|Coal|
+978432|Gas|
+978433|Gas Oil|
+978434|Gas Oil|
+978435|Gas Oil|
+978461|Gas Oil|
+978473|Gas Oil|
+978475|Gas Oil|
+978477|Gas Oil|
+978479|Gas Oil|
+978480|Gas Oil|
+978482|Gas Oil|
+978484|Gas Oil|
+978485|Gas Oil|
+978486|Gas Oil|
+978957|Gas|
+978958|Oil|
+979007|Oil|
+979019|Oil|
+979060|Ca|
+979073|Gas Oil|
+979084|Fe Nb REE Ta|Ce Dy Er Eu Gd Ho La Lu Nd Pr Sm Tb Tm Y Yb
+979122|Al|Ga Sc
+979161|Gas Oil|
+979163|Gas|
+979164|Gas|
+979245|Gas Oil|
+979276|Cu|Ag Au Mo Re
+979321|Coal|
+979414|Coal|
+979419|Coal|
+979421|Coal|
+979423|Coal|
+979424|Coal|
+979425|Coal|
+979475|Ag Pb Zn|Bi Cd Ga In Tl
+980160|Gas Oil|
+980161|Gas Oil|
+980162|Gas Oil|
+980164|Gas Oil|
+980165|Gas Oil|
+980194|Gas Oil|
+980199|Gas Oil|
+980200|Gas Oil|
+980207|Gas Oil|
+980208|Gas Oil|
+980209|Gas Oil|
+980211|Gas Oil|
+980212|Gas Oil|
+980213|Gas Oil|
+980214|Gas Oil|
+980215|Gas Oil|
+980216|Gas Oil|
+980647|Gas|
+980739|Gas Oil|
+980741|Gas Oil|
+980742|Gas Oil|
+980799|Gas Oil|
+980800|Gas Oil|
+980807|Gas Oil|
+980869|Gas Oil|
+980873|Gas Oil|
+980874|Oil|
+980877|Oil|
+980879|Gas Oil|
+980889|Gas|
+980891|Gas|
+980892|Gas|
+980972|Gas Oil|
+981141|Coal|
+981143|Coal Gas|
+981144|Coal|
+981145|Coal|
+981149|Coal|
+981150|Coal|
+981151|Coal|
+981195|Coal|
+981205|Ag Au Cu|Mo Re
+981239|Gas Oil|
+981884|Coal|
+981887|Gas Oil|
+981888|Gas Oil|
+981889|Gas Oil|
+981890|Gas Oil|
+981892|Gas Oil|
+981893|Gas Oil|
+981894|Gas Oil|
+981895|Gas Oil|
+981902|Gas Oil|
+981926|Gas Oil|
+981929|Gas Oil|
+981931|Gas Oil|
+981935|Gas Oil|
+981938|Gas Oil|
+981939|Gas Oil|
+981940|Gas Oil|
+981941|Gas Oil|
+981944|Gas Oil|
+981945|Gas Oil|
+981946|Gas Oil|
+982380|Gas Oil|
+982415|Gas|
+982459|Oil|
+982472|Oil|
+982507|Fe|
+982508|Fe|
+982526|Gas Oil|
+982527|Gas Oil|
+982528|Gas Oil|
+982597|Gas Oil|
+982606|Gas Oil|
+982870|Coal|
+982878|Coal|
+982879|Coal|
+982880|Coal|
+982881|Coal|
+983573|Au Cu|Ag Mo Re
+983587|Ag Pb Zn|Bi Cd Ga In Tl
+983617|Gas Oil|
+983619|Gas Oil|
+983620|Gas Oil|
+983621|Gas Oil|
+983622|Gas Oil|
+983623|Coal Gas Oil|
+983624|Gas Oil|
+983625|Gas Oil|
+983653|Gas Oil|
+983656|Gas Oil|
+983659|Gas Oil|
+983662|Gas Oil|
+983663|Gas Oil|
+983669|Gas Oil|
+983671|Gas Oil|
+983672|Gas Oil|
+983673|Gas Oil|
+984108|Gas|
+984130|Gas Oil|
+984137|Gas Oil|
+984138|Gas Oil|
+984189|Gas Oil|
+984191|Gas Oil|
+984198|Gas Oil|
+984254|Gas Oil|
+984255|Gas Oil|
+984325|Oil|
+984331|Gas Oil|
+984345|Gas Oil|
+984349|Gas|
+984427|Gas Oil|
+984608|Coal|
+984651|Au Cu Mo|Ag Re
+985295|Ba|Sr
+985342|Coal|
+985346|Gas Oil|
+985351|Oil|
+985353|Gas Oil|
+985354|Gas Oil|
+985355|Gas Oil|
+985381|Gas Oil|
+985384|Gas Oil|
+985388|Gas Oil|
+985389|Gas Oil|
+985390|Gas Oil|
+985393|Gas Oil|
+985394|Gas Oil|
+985395|Gas Oil|
+985396|Gas Oil|
+985397|Gas Oil|
+985399|Gas Oil|
+985400|Gas Oil|
+985401|Gas Oil|
+985402|Gas Oil|
+985403|Gas Oil|
+985872|Gas Oil|
+985914|Gas Oil|
+985919|Oil|
+985924|Oil|
+985925|Gas Oil|
+985927|Oil|
+985982|Gas Oil|
+985983|Gas Oil|
+986053|Oil|
+986057|Gas Oil|
+986061|Gas Oil|
+986062|Oil|
+986136|Cr|
+986338|Coal|
+986388|Ag Cu Pb Zn|Au Bi Cd Ga In Mo Re Tl
+987081|Gas Oil|
+987082|Gas Oil|
+987083|Gas Oil|
+987097|Gas Oil|
+987114|Gas Oil|
+987115|Gas Oil|
+987117|Gas Oil|
+987118|Gas Oil|
+987119|Gas Oil|
+987120|Gas Oil|
+987121|Gas Oil|
+987122|Gas Oil|
+987123|Gas Oil|
+987126|Gas Oil|
+987128|Gas Oil|
+987129|Gas Oil|
+987598|Oil|
+987635|Oil|
+987643|Oil|
+987651|Gas Oil|
+987688|Fe|
+987711|Fe Mn|
+987780|Gas Oil|
+987781|Gas Oil|
+987787|Gas Oil|
+987789|Oil|
+987807|Gas Oil|
+987849|Au Cu|Ag Mo Re
+988056|Gas|
+988116|Au Cu Mo|Ag Re
+988151|Gas Oil|
+988746|Ag Au Cu Pb Zn|Bi Cd Ga In Mo Re Tl
+988812|Gas Oil|
+988813|Gas Oil|
+988837|Gas Oil|
+988838|Gas Oil|
+988842|Gas Oil|
+988843|Gas Oil|
+988845|Gas Oil|
+988846|Gas Oil|
+988847|Gas Oil|
+988849|Gas Oil|
+988851|Gas Oil|
+988852|Gas Oil|
+988853|Gas Oil|
+988854|Gas Oil|
+988857|Gas Oil|
+988858|Gas Oil|
+989309|Gas Oil|
+989383|Oil|
+989384|Oil|
+989416|Gas Oil|
+989508|Gas Oil|
+989509|Oil|
+989510|Gas Oil|
+989517|Oil|
+989518|Oil|
+989521|Gas Oil|
+989535|Oil|
+989547|Fe|
+989575|Au Cu Mo|Ag Re
+989582|Fe|
+989778|Coal|
+989784|Gas|
+989790|Cu|Ag Au Mo Re
+989794|Gas|
+989843|Coal|
+990540|Gas Oil|
+990541|Gas Oil|
+990549|Gas Oil|
+990566|Gas Oil|
+990567|Gas Oil|
+990568|Gas Oil|
+990569|Gas Oil|
+990570|Gas Oil|
+990571|Gas Oil|
+990574|Gas Oil|
+990575|Gas Oil|
+990577|Gas Oil|
+990578|Gas Oil|
+990579|Gas Oil|
+990580|Gas Oil|
+990581|Gas Oil|
+991008|Gas|
+991055|Gas Oil|
+991093|Gas Oil|
+991101|Gas Oil|
+991103|Gas Oil|
+991109|Oil|
+991149|Oil|
+991155|Gas Oil|
+991241|Gas Oil|
+991253|Oil|
+991254|Oil|
+991317|Au Cu Mo|Ag Re
+991510|Gas|
+991518|Gas|
+992270|Gas Oil|
+992282|Oil|
+992288|Gas Oil|
+992291|Gas Oil|
+992292|Gas Oil|
+992295|Gas Na Oil|
+992296|Gas Oil|
+992297|Gas Na Oil|
+992300|Gas Oil|
+992302|Gas Oil|
+992306|Gas Oil|
+992694|Mn|
+992767|Gas|
+992820|Oil|
+992836|Gas Oil|
+992870|Gas Oil|
+992871|Gas Oil|
+992873|Gas Oil|
+992904|Cu|Ag Au Mo Re
+992966|Oil|
+992978|Gas Oil|
+992979|Oil|
+992982|Gas Oil|
+993060|Oil|
+993252|Gas|
+993291|Au Cu Mo|Ag Re
+993962|Ag Pb|Bi
+994013|Gas Oil|
+994016|Gas Oil|
+994019|Gas Oil|
+994021|Gas Oil|
+994022|Gas Na Oil|
+994023|Gas Oil|
+994025|Gas Oil|
+994026|Gas Oil|
+994029|Gas Oil|
+994030|Gas Oil|
+994071|REE Ti Zr|Ce Dy Er Eu Gd Hf Ho La Lu Nd Pr Sc Sm Tb Tm V Y Yb
+994689|Oil|
+994690|Gas Oil|
+994691|Oil|
+994692|Gas Oil|
+994693|Oil|
+994706|Oil|
+994708|Oil|
+994731|Ag Au Cu Mo|Re
+994972|Sn|In Nb Ta
+994974|Coal|
+994976|Gas|
+995717|Gas Oil|
+995727|Gas Oil|
+995728|Gas Oil|
+995742|Gas Oil|
+995744|Gas Oil|
+995745|Gas Oil|
+995746|Gas Oil|
+995747|Gas Oil|
+995767|Gas|
+995768|Gas Oil|
+995769|Gas|
+995798|REE Ti Zr|Ce Dy Er Eu Gd Hf Ho La Lu Nd Pr Sc Sm Tb Tm V Y Yb
+996229|Gas Oil|
+996234|Gas Oil|
+996294|Oil|
+996421|Oil|
+996422|Gas Oil|
+996434|Gas Oil|
+996435|Oil|
+996436|Oil|
+996513|Coal|
+996523|Gas Oil|
+996698|Gas|
+996703|Coal Gas|
+996704|Na|
+996707|Gas|
+997394|Cu Mo|Ag Au Re
+997453|Coal|
+997455|Gas Oil|
+997456|Gas Oil|
+997473|Gas Oil|
+997480|Gas Oil|
+997888|Cu|Ag Au Mo Re
+997950|Gas Oil|
+997957|Oil|
+997998|Gas Oil|
+998047|Gas Oil|
+998067|Fe Ti Zr|Hf Sc V
+998144|Oil|
+998147|Gas Oil|
+998159|Gas Oil|
+998163|Gas Oil|
+998426|Gas|
+998430|Gas|
+998432|Coal|
+998460|Gas Oil|
+999154|Gas Oil|
+999164|Gas Oil|
+999184|Gas Oil|
+999187|Coal|
+999199|Gas Oil|
+999208|Gas Oil|
+999209|Gas Oil|
+999211|Gas Oil|
+999609|Mn Pb|Ag Bi
+999615|Co Ni|Pd Pt
+999678|Gas|
+999680|Gas Oil|
+999687|Oil|
+999688|Gas Oil|
+999773|Oil|
+999775|Gas Oil|
+999778|Oil|
+999794|Na|
+999818|Cu|Ag Au Mo Re
+999860|Gas Oil|
+999875|Oil|
+999876|Gas Oil|
+999888|Gas Oil|
+999920|Coal|
+1000146|K|Rb
+1000153|Gas|
+1000161|Coal|
+1000911|Gas Oil|
+1000912|Gas Oil|
+1000913|Gas Oil|
+1000922|Gas Oil|
+1000923|Gas Oil|
+1000931|Gas Oil|
+1000937|Gas Oil|
+1000982|REE Ti Zr|Ce Dy Er Eu Gd Hf Ho La Lu Nd Pr Sc Sm Tb Tm V Y Yb
+1001338|Ag Cu Zn|Au Cd Ga In Mo Re Tl
+1001342|Ba Co Mn|Ni Sr
+1001414|Gas Oil|
+1001504|Gas Oil|
+1001505|Gas Oil|
+1001506|Gas Oil|
+1001535|Coal|
+1001573|Gas|
+1001596|Oil|
+1001601|Gas Oil|
+1001602|Gas Oil|
+1001605|Gas Oil|
+1001607|Oil|
+1001613|Gas Oil|
+1001614|Gas Oil|
+1001617|Gas Oil|
+1001647|Coal|
+1001649|Coal|
+1001880|Cu|Ag Au Mo Re
+1001891|Gas|
+1001897|Gas|
+1002574|Cu Mo|Ag Au Re
+1002611|Gas Oil|
+1002614|Gas Oil|
+1002617|Gas Oil|
+1002618|Gas Oil|
+1002631|Gas Oil|
+1002641|Gas Oil|
+1002642|Gas Oil|
+1002653|Gas Oil|
+1002655|Gas Oil|
+1002660|Gas Oil|
+1002713|REE Ti Zr|Ce Dy Er Eu Gd Hf Ho La Lu Nd Pr Sc Sm Tb Tm V Y Yb
+1003060|Ba|Sr
+1003069|Ba Mn|Sr
+1003085|Pb V Zn|Ag Bi Cd Ga In Tl
+1003104|Gas Oil|
+1003113|Gas Oil|
+1003142|Gas Oil|
+1003149|Gas Oil|
+1003238|Gas Oil|
+1003253|Gas REE Ti|Ce Dy Er Eu Gd Ho La Lu Nd Pr Sc Sm Tb Tm V Y Yb
+1003257|Na|
+1003273|U|Ac Pa Ra
+1003276|U|Ac Pa Ra
+1003338|Oil|
+1003340|Oil|
+1003343|Oil|
+1003375|Coal|
+1003376|Coal|
+1003399|Mg|
+1003618|Coal|
+1003619|Coal|
+1003621|Gas|
+1003669|Au Cu Pb|Ag Bi Mo Re
+1003670|Au Cu Pb|Ag Bi Mo Re
+1004289|Au|
+1004333|Gas Oil|
+1004334|Gas Oil|
+1004335|Gas Oil|
+1004336|Gas Oil|
+1004337|Gas Oil|
+1004340|Oil|
+1004344|Gas Oil|
+1004345|Gas Oil|
+1004346|Gas Oil|
+1004367|Coal|
+1004368|Coal Gas Oil|
+1004369|Gas Oil|
+1004438|REE Ti Zr|Ce Dy Er Eu Gd Hf Ho La Lu Nd Pr Sc Sm Tb Tm V Y Yb
+1004793|Pb Zn|Ag Bi Cd Ga In Tl
+1004803|Ag Au Cu|Mo Re
+1004805|Ag|
+1004870|Gas Oil|
+1004872|Oil|
+1004873|Oil|
+1004875|Gas Oil|
+1004959|Gas Oil|
+1004999|U|Ac Pa Ra
+1005000|U|Ac Pa Ra
+1005001|K Mg Na|Rb
+1005002|K|Rb
+1005060|Gas Oil|
+1005061|Oil|
+1005062|Oil|
+1005064|Oil|
+1005068|Oil|
+1005071|Oil|
+1005102|Coal|
+1005301|Cu Mo|Ag Au Re
+1005302|Cu Mo|Ag Au Re
+1005330|Gas|
+1005333|Gas|
+1005334|Gas|
+1005336|Gas|
+1005338|Gas Oil|
+1005347|Coal|
+1006032|Ag Au Cu Pb Zn|Bi Cd Ga In Mo Re Tl
+1006056|Mo|Re
+1006062|Gas Oil|
+1006063|Gas Oil|
+1006064|Gas Oil|
+1006065|Gas Oil|
+1006069|Gas Oil|
+1006070|Gas Oil|
+1006072|Gas Oil|
+1006073|Gas Oil|
+1006075|Gas Oil|
+1006086|Gas Oil|
+1006097|Coal|
+1006098|Coal Gas Oil|
+1006532|Ag|
+1006589|Gas Oil|
+1006706|Ti Zr|Hf Sc V
+1006709|Gas|
+1006752|Gas|
+1006778|Gas Oil|
+1006789|Oil|
+1006790|Oil|
+1006794|Oil|
+1006796|Oil|
+1006830|Coal|
+1007061|Gas|
+1007072|Gas|
+1007078|Gas|
+1007081|Gas|
+1007741|Na|
+1007756|Ag Au Cu|Mo Re
+1007788|Gas Oil|
+1007789|Gas Oil|
+1007790|Gas Oil|
+1007791|Gas Oil|
+1007792|Gas Oil|
+1007793|Gas Oil|
+1007794|Gas Oil|
+1007795|Gas Oil|
+1007797|Gas Oil|
+1007798|Gas Oil|
+1007799|Gas Oil|
+1007809|Gas Oil|
+1007825|Gas Oil|
+1007834|Gas Oil|
+1007835|Gas Oil|
+1007836|Gas Oil|
+1007837|Gas|
+1007843|Oil|
+1007845|Gas Oil|
+1007859|Na|
+1008252|Ba|Sr
+1008316|Gas Oil|
+1008319|Oil|
+1008431|Gas Oil|
+1008432|Gas Oil|
+1008437|Gas Oil|
+1008440|Gas|
+1008441|Gas Oil|
+1008443|Gas Oil|
+1008444|Gas|
+1008451|Gas|
+1008455|Gas|
+1008515|Gas Oil|
+1008522|Gas Oil|
+1008757|Cu Mo|Ag Au Re
+1008804|Gas|
+1009482|Ag Au Cu Mo|Re
+1009484|Ag Au Cu|Mo Re
+1009515|Gas Oil|
+1009516|Gas Oil|
+1009517|Gas Oil|
+1009518|Gas Oil|
+1009519|Gas Oil|
+1009520|Gas Oil|
+1009522|Gas Oil|
+1009523|Gas Oil|
+1009524|Gas Oil|
+1009525|Gas Oil|
+1009526|Gas Oil|
+1009527|Gas Oil|
+1009528|Gas Oil|
+1009529|Gas Oil|
+1009555|Coal|
+1009561|Gas Oil|
+1009564|Gas Oil|
+1009566|Gas|
+1009567|Gas|
+1009568|Gas|
+1009573|Gas Oil|
+1009606|Al|Ga Sc
+1009971|Ba|Sr
+1009980|Ba|Sr
+1010057|Oil|
+1010159|Gas|
+1010160|Gas Oil|
+1010164|Gas Oil|
+1010165|Gas|
+1010171|Gas Oil|
+1010175|Gas|
+1010180|Gas Oil|
+1010234|Gas Oil|
+1010242|Gas Oil|
+1010243|Gas Oil|
+1010252|Oil|
+1010281|Fe|
+1010284|Ag Ba Cu Pb Zn|Au Bi Cd Ga In Mo Re Sr Tl
+1010525|Gas|
+1010528|Gas|
+1010533|Gas|
+1010590|Na|
+1010641|Ag Au|
+1011210|Ag Au Cu Mo|Re
+1011243|Gas Oil|
+1011244|Gas Oil|
+1011245|Gas Oil|
+1011246|Gas Oil|
+1011247|Gas Oil|
+1011249|Gas Oil|
+1011252|Gas Oil|
+1011253|Gas Oil|
+1011254|Gas Oil|
+1011255|Gas Oil|
+1011258|Gas Oil|
+1011289|Gas Oil|
+1011290|Gas Oil|
+1011292|Gas Oil|
+1011293|Gas Oil|
+1011294|Coal Gas Oil|
+1011295|Gas|
+1011296|Gas|
+1011767|Gas Oil|
+1011841|Ca|
+1011885|Gas Oil|
+1011888|Gas|
+1011889|Gas Oil|
+1011893|Oil|
+1011916|U|Ac Pa Ra
+1011971|Oil|
+1011973|Oil|
+1011980|Oil|
+1012061|Al|Ga Sc
+1012370|Au|
+1012371|Ag Au|
+1012972|Gas Oil|
+1012973|Gas Oil|
+1012974|Gas Oil|
+1012979|Gas Oil|
+1012980|Gas Oil|
+1012981|Gas Oil|
+1012982|Gas Oil|
+1012983|Gas Oil|
+1012984|Gas Oil|
+1012985|Gas Oil|
+1013008|Coal|
+1013015|Gas Oil|
+1013016|Gas Oil|
+1013017|Coal Gas Oil|
+1013018|Coal|
+1013019|Gas Oil|
+1013020|Gas Oil|
+1013021|Gas Oil|
+1013022|Gas Oil|
+1013023|Gas Oil|
+1013024|Gas Oil|
+1013025|Coal Gas Oil|
+1013084|REE Ti Zr|Ce Dy Er Eu Gd Hf Ho La Lu Nd Pr Sc Sm Tb Tm V Y Yb
+1013434|U|Ac Pa Ra
+1013460|Ba|Sr
+1013618|Gas Oil|
+1013619|Gas Oil|
+1013621|Gas Oil|
+1013625|Gas Oil|
+1013634|Gas|
+1013682|Oil|
+1013684|Oil|
+1013700|Gas Oil|
+1013707|Gas Oil|
+1013739|Fe|
+1014658|Au Cu|Ag Mo Re
+1014699|Gas Oil|
+1014700|Gas K Oil|Rb
+1014701|Gas K Oil|Rb
+1014703|Gas Oil|
+1014706|Gas Oil|
+1014707|Gas Oil|
+1014711|Gas Oil|
+1014712|Gas Oil|
+1014713|Gas Oil|
+1014732|Gas Oil|
+1014740|Gas Oil|
+1014742|Gas Oil|
+1014745|Gas Oil|
+1014746|Coal Gas|
+1014747|Coal Gas Oil|
+1014748|Gas Oil|
+1014749|Gas Oil|
+1014750|Gas Oil|
+1014751|Gas Oil|
+1014752|Gas Oil|
+1014753|Gas Oil|
+1014755|Gas Oil|
+1014760|Gas Oil|
+1015178|Ag Pb Zn|Bi Cd Ga In Tl
+1015357|Gas|
+1015409|Oil|
+1015419|Gas Oil|
+1015426|Gas Oil|
+1015429|Gas Oil|
+1015466|Fe|
+1015519|Au Cu Mo|Ag Re
+1015712|Coal|
+1015744|K|Rb
+1016391|Cu|Ag Au Mo Re
+1016397|Ag Au Cu Mo|Re
+1016408|Ag Au Cu Mo|Re
+1016427|Gas Oil|
+1016428|Gas Oil|
+1016429|Gas K Oil|Rb
+1016430|Gas K Oil|Rb
+1016431|K|Rb
+1016437|Gas Oil|
+1016438|Gas Oil|
+1016444|Gas Oil|
+1016460|Gas Oil|
+1016461|Gas Oil|
+1016471|Gas Oil|
+1016472|Gas Oil|
+1016476|Gas Oil|
+1016477|Gas Oil|
+1016478|Gas|
+1016480|Gas Oil|
+1016481|Gas Oil|
+1016482|Gas Oil|
+1016483|Gas Oil|
+1016502|Coal|
+1016876|Gas Oil|
+1016907|Mn|
+1016946|Gas Oil|
+1016959|Oil|
+1017037|Ca|
+1017088|Gas Oil|
+1017092|Gas|
+1017115|Gas|
+1017154|Oil|
+1017155|Oil|
+1017156|Oil|
+1017158|Oil|
+1017160|Gas Oil|
+1017162|Oil|
+1017277|K Na|Rb
+1017278|Na|
+1017471|K|Rb
+1017487|Coal|
+1017503|Oil|
+1017559|Cu|Ag Au Mo Re
+1018118|Ag Au Cu Mo|Re
+1018136|Ag Cu|Au Mo Re
+1018137|Ag Au Cu|Mo Re
+1018154|Gas Oil|
+1018155|Gas Oil|
+1018156|Gas Oil|
+1018157|Gas Oil|
+1018158|Gas Oil|
+1018162|Gas Oil|
+1018164|Gas Oil|
+1018171|Gas Oil|
+1018172|Gas Oil|
+1018187|Gas Oil|
+1018188|Gas Oil|
+1018189|Gas|
+1018204|Oil|
+1018206|Gas Oil|
+1018207|Gas Oil|
+1018213|Gas|
+1018256|Al|Ga Sc
+1018623|U|Ac Pa Ra
+1018631|Pb Zn|Ag Bi Cd Ga In Tl
+1018632|Ag Ba Pb|Bi Sr
+1018719|Ca Na|
+1018888|Gas Oil|
+1018916|Gas Oil|
+1019152|Ag Au|
+1019203|Coal|
+1019213|Coal|
+1019214|Coal|
+1019215|Coal|
+1019216|Coal|
+1019217|Coal|
+1019230|Oil|
+1019832|Ag Au|
+1019849|Cu|Ag Au Mo Re
+1019857|Au Cu|Ag Mo Re
+1019858|Au Cu|Ag Mo Re
+1019859|Ag Au Cu Mo|Re
+1019883|Gas Oil|
+1019884|Gas Oil|
+1019885|Gas Oil|
+1019888|Gas Oil|
+1019889|Gas Oil|
+1019890|Gas Oil|
+1019892|Gas Oil|
+1019900|Gas Oil|
+1019916|Gas Oil|
+1019925|Coal|
+1019933|Gas Oil|
+1019936|Gas Oil|
+1019937|Gas Oil|
+1019966|Coal|
+1020360|Ag Cu Pb Zn|Au Bi Cd Ga In Mo Re Tl
+1020361|Pb|Ag Bi
+1020399|Gas Oil|
+1020545|Gas|
+1020547|Gas Oil|
+1020605|Gas Oil|
+1020607|Gas Oil|
+1020727|K Na|Rb
+1020883|Au W|
+1020886|Ba|Sr
+1021012|Ag Au|
+1021578|Ag Au Cu|Mo Re
+1021579|Ag Au Cu Mo|Re
+1021611|Gas Oil|
+1021617|Gas Oil|
+1021644|Gas Oil|
+1021655|Coal|
+1021691|Coal|
+1021692|Coal|
+1021693|Coal|
+1021694|Coal|
+1021695|Coal|
+1021697|Coal|
+1022152|Gas Oil|
+1022271|Gas Oil|
+1022274|Gas Oil|
+1022275|Gas|
+1022276|Gas Oil|
+1022340|Gas Oil|
+1022341|Gas Oil|
+1022381|Coal|
+1022451|Gas Oil|
+1022453|Gas Oil|
+1022454|Gas Na Oil|
+1022455|Gas Oil|
+1022462|Gas Oil|
+1023301|K Na|Rb
+1023307|Ag Au Cu Mo|Re
+1023308|Ag Au Cu Mo|Re
+1023339|Gas Oil|
+1023340|Gas Oil|
+1023348|Gas Oil|
+1023371|Gas Oil|
+1023411|Coal|
+1023420|Coal|
+1023421|Coal|
+1023810|Pb Zn|Ag Bi Cd Ga In Tl
+1023897|Oil|
+1023904|Gas Oil|
+1023991|Gas|
+1023992|Gas|
+1024053|Gas Oil|
+1024102|Cu|Ag Au Mo Re
+1024180|Gas Oil|
+1024181|Gas Oil|
+1024183|Gas Oil|
+1024184|Gas Oil|
+1024363|Au Hg|
+1024397|Coal|
+1024399|Coal|
+1024400|Coal|
+1024401|Coal|
+1024402|Coal|
+1024476|Cu|Ag Au Mo Re
+1025000|Gas Oil|
+1025001|Gas Oil|
+1025066|Gas Oil|
+1025067|Gas Oil|
+1025076|Gas Oil|
+1025098|Gas Oil|
+1025099|Gas Oil|
+1025148|Coal|
+1025149|Coal|
+1025150|Coal|
+1025151|Coal|
+1025153|Coal|
+1025532|Na|
+1025788|Gas|
+1026111|Coal|
+1026125|Coal|
+1026126|Coal|
+1026127|Coal|
+1026128|Coal|
+1026129|Coal|
+1026728|Gas Oil|
+1026729|Gas Oil|
+1026741|Fe|
+1026829|Gas Oil|
+1026875|Coal|
+1026876|Coal|
+1026877|Coal|
+1026878|Coal|
+1026879|Coal|
+1026880|Coal|
+1027269|Ag Pb Zn|Bi Cd Ga In Tl
+1027357|Gas Oil|
+1027512|Gas Oil|
+1027513|Gas|
+1027542|Ba|Sr
+1027621|Coal|
+1027808|Au|
+1027809|Au|
+1027839|Coal|
+1027840|Coal|
+1027854|Coal|
+1027855|Coal|
+1027856|Coal|
+1027936|Ag Au Cu|Mo Re
+1028455|Gas Oil|
+1028483|Cu|Ag Au Mo Re
+1028559|Gas Oil|
+1028602|Coal|
+1028603|Coal|
+1028604|Coal|
+1028608|Coal|
+1028609|Coal|
+1028616|Ba|Sr
+1028990|Cu|Ag Au Mo Re
+1029011|Ag Pb Zn|Bi Cd Ga In Tl
+1029015|Ag Cu Pb|Au Bi Mo Re
+1029066|Pb Zn|Ag Bi Cd Ga In Tl
+1029070|Gas Oil|
+1029079|Gas Oil|
+1029083|Gas Oil|
+1029221|Gas|
+1029239|Gas Oil|
+1029242|Oil|
+1029363|Mg|
+1029516|Au U|Ac Pa Ra
+1029565|Coal|
+1029568|Coal|
+1029569|Coal|
+1029582|Coal|
+1029584|Coal|
+1030179|Gas Oil|
+1030285|Gas Oil|
+1030287|Gas Oil|
+1030936|Oil|
+1030970|Oil|
+1031078|Cr|
+1031084|Cu|Ag Au Mo Re
+1031292|Coal|
+1031293|Coal|
+1031294|Coal|
+1031295|Coal|
+1031297|Coal|
+1031298|Coal|
+1031313|Coal|
+1031314|Coal|
+1031911|REE Ti Zr|Ce Dy Er Eu Gd Hf Ho La Lu Nd Pr Sc Sm Tb Tm V Y Yb
+1031936|Ag Au Cu Mo|Re
+1031942|Na|
+1032010|Gas Oil|
+1032011|Gas Oil|
+1032067|Coal|
+1032068|Coal|
+1032470|Ag Pb Zn|Bi Cd Ga In Tl
+1032471|Pb Zn|Ag Bi Cd Ga In Tl
+1032536|Gas|
+1032663|Gas|
+1032675|Oil|
+1032732|Sr|
+1032824|Cr Pt|
+1032983|Au|
+1033018|Coal|
+1033019|Coal|
+1033021|Coal|
+1033022|Coal|
+1033023|Coal|
+1033024|Coal|
+1033025|Coal|
+1033042|Coal|
+1033132|Hg|
+1033649|Li|Be Cs Rb Ta
+1033739|Gas Oil|
+1033740|Gas Oil|
+1033746|Gas Oil|
+1033796|Coal|
+1034199|Cu Pb Zn|Ag Au Bi Cd Ga In Mo Re Tl
+1034223|Ca|
+1034367|Cu Zn|Ag Au Cd Ga In Mo Re Tl
+1034418|Oil|
+1034534|Ba Fe|Sr
+1034546|Be Nb Sn|In Ta
+1034724|Coal|
+1034725|Coal|
+1034740|Oil|
+1034743|Coal|
+1034744|Coal|
+1034745|Coal|
+1034746|Coal|
+1034750|Coal|
+1034751|Coal|
+1034769|Coal|
+1035466|Gas Oil|
+1035467|Gas Oil|
+1035474|Gas Oil|
+1035475|Gas Oil|
+1035479|Gas Oil|
+1035523|Coal|
+1035524|Coal|
+1035927|Pb Zn|Ag Bi Cd Ga In Tl
+1035929|Fe|
+1036095|Cu Zn|Ag Au Cd Ga In Mo Re Tl
+1036131|Oil|
+1036448|Coal|
+1036451|Coal|
+1036452|Coal|
+1036453|Coal|
+1036454|Coal|
+1036471|Coal|
+1036472|Coal|
+1036473|Coal|
+1036474|Coal|
+1036493|Coal|
+1036494|Coal|
+1036496|Coal|
+1036497|Coal|
+1036602|Ag Au|
+1037090|Gas Oil|
+1037091|Gas Oil|
+1037114|Ag Au|
+1037194|Gas Oil|
+1037195|Gas Oil|
+1037202|Gas Oil|
+1037203|Gas Oil|
+1037211|Coal|
+1037632|Gas|
+1037649|Fe|
+1037654|Zn|Cd Ga In Tl
+1037656|Pb Zn|Ag Bi Cd Ga In Tl
+1037669|Ag Au Co Cu Pb Zn|Bi Cd Ga In Mo Ni Re Tl
+1037691|Na|
+1037821|Cu Zn|Ag Au Cd Ga In Mo Re Tl
+1037822|Cu Zn|Ag Au Cd Ga In Mo Re Tl
+1037857|Oil|
+1037859|Oil|
+1037860|Oil|
+1037874|Gas Oil|
+1037881|Gas Oil|
+1038176|Coal|
+1038177|Coal|
+1038178|Coal|
+1038180|Coal|
+1038181|Coal|
+1038182|Coal|
+1038183|Coal|
+1038184|Coal|
+1038185|Coal|
+1038186|Coal|
+1038188|Coal|
+1038189|Coal|
+1038190|Coal|
+1038191|Coal|
+1038192|Coal|
+1038204|Coal|
+1038220|Coal|
+1038222|Coal|
+1038223|Coal|
+1038225|Coal|
+1038274|Coal|
+1038311|Ag Au Cu|Mo Re
+1038817|Gas Oil|
+1038818|Gas Oil|
+1038843|Ag Au Cu Mo|Re
+1038882|Ag Au|
+1038912|Gas Oil|
+1038916|Gas Oil|
+1038919|Gas Oil|
+1038922|Gas Oil|
+1039001|Li|Be Cs Rb Ta
+1039002|Li|Be Cs Rb Ta
+1039385|Fe|
+1039392|Ca|
+1039422|Pb|Ag Bi
+1039423|Zn|Cd Ga In Tl
+1039576|Oil|
+1039585|Oil|
+1039587|Oil|
+1039605|Oil|
+1039718|Coal|
+1039732|Li Ta|Be Cs Rb
+1039903|Coal|
+1039909|Coal|
+1039910|Coal|
+1039912|Coal|
+1039913|Coal|
+1039914|Coal|
+1039919|Coal|
+1039920|Coal|
+1039930|Gas|
+1039935|Coal|
+1039936|Coal|
+1039937|Coal|
+1039947|Coal|
+1039948|Coal|
+1039950|Coal|
+1039951|Coal|
+1039952|Coal|
+1040545|Gas Oil|
+1040548|Gas Oil|
+1040549|Gas Oil|
+1040565|Ba REE|Ce Dy Er Eu Gd Ho La Lu Nd Pr Sm Sr Tb Tm Y Yb
+1040639|Gas Oil|
+1040640|Gas Oil|
+1040649|Gas Oil|
+1040650|Gas Oil|
+1040659|Coal|
+1041116|Na|
+1041128|Ba|Sr
+1041149|Pb Zn|Ag Bi Cd Ga In Tl
+1041159|Fe|
+1041161|Pb|Ag Bi
+1041332|Oil|
+1041333|Gas Oil|
+1041446|Coal|
+1041637|Coal|
+1041638|Coal|
+1041639|Gas Oil|
+1041643|Coal|
+1041650|Coal|
+1041656|Cu Mo|Ag Au Re
+1041657|Coal|
+1041658|Coal|
+1041659|Coal|
+1041660|Coal|
+1041661|Coal|
+1041662|Coal|
+1041665|Coal|
+1041667|Coal|
+1041676|Coal|
+1041677|Coal|
+1041678|Coal|
+1041679|Coal|
+1041680|Coal|
+1041681|Coal|
+1042272|Gas Oil|
+1042279|K Li Na|Be Cs Rb Ta
+1042330|Coal|
+1042359|Gas Oil|
+1042366|Gas Oil|
+1042367|Gas Oil|
+1042369|Gas Oil|
+1042373|Gas Oil|
+1042374|Gas Oil|
+1042375|Gas Oil|
+1042376|Gas Oil|
+1042377|Gas Oil|
+1042424|REE Ti Zr|Ce Dy Er Eu Gd Hf Ho La Lu Nd Pr Sc Sm Tb Tm V Y Yb
+1042844|Ca|
+1042845|Fe Pb|Ag Bi
+1042846|Na|
+1042874|Zn|Cd Ga In Tl
+1042880|Na|
+1042886|Fe|
+1043055|Gas Oil|
+1043057|Oil|
+1043059|Oil|
+1043063|Gas Oil|
+1043170|Coal|
+1043370|Coal|
+1043371|Coal|
+1043378|Coal|
+1043379|Coal|
+1043384|Coal|
+1043385|Coal Gas Oil|
+1043386|Coal|
+1043387|Coal Gas|
+1043388|Coal|
+1043389|Coal|
+1043390|Coal|
+1043395|Coal|
+1043401|Oil|
+1043404|Coal|
+1043406|Coal|
+1043407|Coal|
+1043996|Gas Oil|
+1044021|Ag Au Pb Zn|Bi Cd Ga In Tl
+1044102|Gas Oil|
+1044103|Gas Oil|
+1044105|Gas Oil|
+1044106|Gas Oil|
+1044107|Gas Oil|
+1044169|Coal|
+1044182|Nb Ta|
+1044584|Zn|Cd Ga In Tl
+1044602|Pb Zn|Ag Bi Cd Ga In Tl
+1044610|Ba|Sr
+1044615|Cu Fe|Ag Au Mo Re
+1044616|Pb Zn|Ag Bi Cd Ga In Tl
+1044617|Fe|
+1044783|Oil|
+1044790|Oil|
+1044868|Coal|
+1044900|Coal|
+1045091|Oil|
+1045092|Oil|
+1045098|Coal|
+1045099|Coal|
+1045107|Coal Gas|
+1045108|Coal|
+1045109|Coal|
+1045117|Coal|
+1045118|Coal|
+1045119|Coal|
+1045124|Coal|
+1045138|Coal|
+1045140|Coal|
+1045141|Coal|
+1045231|Ag Pb Zn|Bi Cd Ga In Tl
+1045242|Ag Au Pb|Bi
+1045725|Gas Oil|
+1045814|Gas Oil|
+1045819|Gas Oil|
+1045820|Gas Oil|
+1045822|Gas Oil|
+1045824|Gas Oil|
+1045833|Gas Oil|
+1045880|REE Ti Zr|Ce Dy Er Eu Gd Hf Ho La Lu Nd Pr Sc Sm Tb Tm V Y Yb
+1045898|Coal|
+1045899|Coal|
+1046312|Fe|
+1046337|Zn|Cd Ga In Tl
+1046343|Zn|Cd Ga In Tl
+1046490|Oil|
+1046499|Oil|
+1046500|Oil|
+1046513|Oil|
+1046517|Gas|
+1046815|Coal|
+1046820|Oil|
+1046825|Oil|
+1046832|Gas|
+1046836|Coal|
+1046837|Coal|
+1046838|Coal|
+1046845|Coal|
+1046846|Coal|
+1046851|Coal|
+1046860|Coal|
+1046863|Coal|
+1046868|Coal|
+1046869|Coal|
+1046915|U|Ac Pa Ra
+1047551|Gas Oil|
+1047609|REE Ti Zr|Ce Dy Er Eu Gd Hf Ho La Lu Nd Pr Sc Sm Tb Tm V Y Yb
+1047627|Coal|
+1047632|Pb Zn|Ag Bi Cd Ga In Tl
+1048042|Fe|
+1048043|Fe|
+1048051|Ca|
+1048055|Sr|
+1048068|Zn|Cd Ga In Tl
+1048069|Ca|
+1048076|Pb|Ag Bi
+1048228|Oil|
+1048243|Gas Oil|
+1048293|Coal|
+1048416|Coal|
+1048490|Pb Sn Zn|Ag Bi Cd Ga In Nb Ta Tl
+1048526|Coal|
+1048544|Coal|
+1048552|Oil|
+1048563|Gas|
+1048566|Coal|
+1048567|Coal|
+1048569|Coal|
+1048570|Coal|
+1048573|Coal|
+1048574|Coal|
+1048575|Coal|
+1048576|Coal|
+1048579|Coal|
+1048580|Coal|
+1048691|Ag Pb Zn|Bi Cd Ga In Tl
+1049229|Coal|
+1049238|Coal|
+1049355|Coal|
+1049356|Coal|
+1049357|Coal|
+1049768|Ba|Sr
+1049769|Ca|
+1049770|Cu Fe|Ag Au Mo Re
+1049773|Ca|
+1049775|Cu Fe Zn|Ag Au Cd Ga In Mo Re Tl
+1049776|Ba|Sr
+1049779|Fe|
+1049780|Ba|Sr
+1049782|Fe Mn|
+1049790|Fe Pb Zn|Ag Bi Cd Ga In Tl
+1049793|Hg|
+1049799|Pb|Ag Bi
+1049800|Pb Zn|Ag Bi Cd Ga In Tl
+1049829|Gas Oil|
+1049955|Oil|
+1049970|Gas Oil|
+1049985|Au|
+1049987|Pb Zn|Ag Bi Cd Ga In Tl
+1050048|Gas|
+1050051|Gas|
+1050054|Gas|
+1050162|Coal|
+1050271|Coal|
+1050272|Coal Oil|
+1050293|Coal|
+1050294|Coal|
+1050295|Coal|
+1050296|Coal|
+1050297|Coal|
+1050298|Coal|
+1050301|Coal|
+1050302|Coal|
+1050307|Coal|
+1050308|Coal|
+1050318|Coal|
+1050319|Coal|
+1050428|Ag Cu Pb Zn|Au Bi Cd Ga In Mo Re Tl
+1050434|Cu|Ag Au Mo Re
+1050967|Coal|
+1050981|Mo|Re
+1051000|Gas Oil|
+1051001|Gas Oil|
+1051014|Gas Oil|
+1051030|Coal|
+1051075|Pb Zn|Ag Bi Cd Ga In Tl
+1051078|Pb Zn|Ag Bi Cd Ga In Tl
+1051080|Coal|
+1051081|Coal|
+1051083|Coal|
+1051084|Coal|
+1051085|Coal|
+1051086|Coal|
+1051087|Coal|
+1051088|Coal|
+1051089|Coal|
+1051090|Coal|
+1051091|Coal|
+1051094|Coal|
+1051476|Pb|Ag Bi
+1051502|Zn|Cd Ga In Tl
+1051507|Zn|Cd Ga In Tl
+1051508|Ba|Sr
+1051515|Cu|Ag Au Mo Re
+1051518|Zn|Cd Ga In Tl
+1051519|Ba|Sr
+1051520|Ca|
+1051522|Hg|
+1051524|Na Sn W|In Nb Ta
+1051529|Fe|
+1051531|Pb Zn|Ag Bi Cd Ga In Tl
+1051536|Pb|Ag Bi
+1051695|Oil|
+1051696|Gas Oil|
+1051714|Au|
+1051991|Coal|
+1051992|Coal|
+1052001|Oil|
+1052004|Oil|
+1052005|Oil|
+1052007|Oil|
+1052014|Coal|
+1052023|Coal|
+1052024|Coal|
+1052025|Coal|
+1052026|Coal|
+1052027|Coal|
+1052030|Coal|
+1052031|Coal|
+1052036|Coal Fe|
+1052037|Coal|
+1052055|Fe|
+1052698|Gas Oil|
+1052761|Pb Zn|Ag Bi Cd Ga In Tl
+1052811|Coal|
+1052812|Coal|
+1052813|Coal|
+1052814|Coal|
+1052815|Coal|
+1052816|Coal|
+1052817|Coal|
+1052818|Coal|
+1052819|Coal|
+1052820|Coal|
+1052821|Coal|
+1052822|Coal|
+1052843|REE Ti Zr|Ce Dy Er Eu Gd Hf Ho La Lu Nd Pr Sc Sm Tb Tm V Y Yb
+1053248|Ca|
+1053249|Ca Fe|
+1053252|Cu Zn|Ag Au Cd Ga In Mo Re Tl
+1053259|Pb|Ag Bi
+1053281|Gas Oil|
+1053286|Gas Oil|
+1053353|Cr|
+1053416|Oil|
+1053417|Gas Oil|
+1053423|Gas Oil|
+1053481|Coal|
+1053586|Gas|
+1053708|Coal|
+1053718|Coal|
+1053719|Coal|
+1053737|Gas|
+1053739|Gas Oil|
+1053741|Coal|
+1053742|Coal|
+1053748|Coal|
+1053749|Coal|
+1053750|Coal|
+1053751|Coal|
+1053752|Coal|
+1053753|Coal|
+1053754|Coal|
+1053759|Coal|
+1053764|Coal|
+1053765|Coal|
+1054425|Coal|
+1054426|Gas Oil|
+1054427|Gas Oil|
+1054440|Coal Gas|
+1054441|Gas|
+1054523|Coal|
+1054524|Coal|
+1054525|Coal|
+1054526|Coal|
+1054540|Coal|
+1054541|Coal|
+1054542|Coal|
+1054543|Coal|
+1054544|Coal|
+1054545|Coal|
+1054546|Coal|
+1054547|Coal|
+1054548|Coal|
+1054549|Coal|
+1054550|Coal|
+1054551|Coal|
+1054552|Coal|
+1054553|Coal|
+1054572|Coal|
+1054910|Na|
+1055048|Coal|
+1055078|Coal|
+1055148|Oil|
+1055396|Gas|
+1055442|Coal|
+1055443|Coal|
+1055452|Coal|
+1055453|Coal|
+1055455|Coal|
+1055456|Coal|
+1055459|Oil|
+1055462|Oil|
+1055465|Oil|
+1055466|Gas|
+1055469|Coal|
+1055470|Coal|
+1055477|Coal|
+1055479|Coal|
+1055480|Coal|
+1055488|Coal|
+1055489|Coal|
+1055493|Coal|
+1055494|Coal|
+1055519|Mg|
+1055562|Fe Mo|Re
+1055563|Coal|
+1056131|Coal|
+1056149|Gas Oil|
+1056250|Coal|
+1056251|Coal|
+1056252|Coal|
+1056253|Coal|
+1056254|Coal|
+1056258|Coal|
+1056269|Coal|
+1056270|Coal|
+1056271|Coal|
+1056272|Coal|
+1056273|Coal|
+1056274|Coal Gas|
+1056275|Coal|
+1056276|Coal|
+1056277|Coal|
+1056278|Coal|
+1056279|Coal|
+1056280|Coal|
+1056281|Coal|
+1056282|Coal|
+1056643|Cu|Ag Au Mo Re
+1056718|Pb|Ag Bi
+1056777|Coal|
+1056783|Cu|Ag Au Mo Re
+1056806|Coal|
+1056873|Oil|
+1056893|Coal|
+1057123|Gas|
+1057127|K Li|Be Cs Rb Ta
+1057158|Coal|
+1057182|Coal|
+1057183|Coal|
+1057184|Coal|
+1057191|Oil|
+1057198|Coal|
+1057199|Gas|
+1057203|Coal|
+1057204|Coal|
+1057205|Coal|
+1057206|Al|Ga Sc
+1057209|Coal|
+1057216|Coal|
+1057217|Coal|
+1057222|Coal|
+1057856|Fe|
+1057895|Gas|
+1057962|Ag Cu Pb Zn|Au Bi Cd Ga In Mo Re Tl
+1057975|Coal REE|Ce Dy Er Eu Gd Ho La Lu Nd Pr Sm Tb Tm Y Yb
+1057976|Coal|
+1057977|Coal|
+1057978|Coal|
+1057979|Coal|
+1057980|Coal|
+1057982|Coal|
+1057998|Coal|
+1058000|Coal|
+1058001|Coal|
+1058002|Coal|
+1058003|Coal|
+1058004|Coal|
+1058005|Coal|
+1058006|Coal|
+1058007|Coal|
+1058008|Coal Gas|
+1058009|Coal|
+1058010|Coal|
+1058362|Zn|Cd Ga In Tl
+1058367|Cu|Ag Au Mo Re
+1058368|Cu|Ag Au Mo Re
+1058370|Pb|Ag Bi
+1058396|Pb|Ag Bi
+1058535|Coal|
+1058594|Al Fe U|Ac Ga Pa Ra Sc
+1058602|Oil|
+1058735|Au|
+1058768|Coal|
+1058792|Coal|
+1058859|Coal|
+1058861|Coal|
+1058882|Coal|
+1058906|Coal|
+1058912|Coal|
+1058913|Coal Gas|
+1058925|Coal|
+1058926|Coal|
+1058931|Coal|
+1058932|Coal|
+1058933|Coal|
+1058937|Coal|
+1058938|Coal|
+1058939|Coal|
+1058945|Coal|
+1058968|Oil|
+1058969|Oil|
+1058973|Oil|
+1058977|Coal|
+1059073|Ag Au|
+1059563|K Li|Be Cs Rb Ta
+1059565|Ag Au|
+1059605|Gas|
+1059614|Ag Pb Zn|Bi Cd Ga In Tl
+1059673|Coal|
+1059693|Ag Pb Zn|Bi Cd Ga In Tl
+1059699|Coal|
+1059701|Coal|
+1059703|Coal|
+1059705|Coal|
+1059707|Coal|
+1059708|Coal|
+1059709|Coal|
+1059710|Coal|
+1059711|Coal|
+1059716|Coal|
+1059727|Coal|
+1059728|Coal|
+1059729|Coal|
+1059730|Coal|
+1059731|Coal|
+1059732|Coal|
+1059733|Coal Gas Oil|
+1059734|Coal Gas Oil|
+1059735|Coal|
+1059736|Coal|
+1059737|Coal|
+1059738|Coal|
+1059739|Coal|
+1060088|Zn|Cd Ga In Tl
+1060094|Zn|Cd Ga In Tl
+1060197|Gas|
+1060325|Oil|
+1060326|Oil|
+1060445|K|Rb
+1060450|Sr|
+1060461|Na|
+1060585|Coal|
+1060639|Coal|
+1060640|Coal|
+1060650|Coal|
+1060653|Coal|
+1060654|Coal|
+1060657|Gas|
+1060660|Coal|
+1060661|Coal|
+1060665|Coal|
+1060666|Coal|
+1060667|Coal|
+1060668|Coal|
+1060669|Coal|
+1060670|Coal|
+1060671|Coal|
+1060672|Al Coal|Ga Sc
+1060673|Coal|
+1060697|Oil|
+1060698|Oil|
+1060701|Oil|
+1060742|Fe Sr|
+1060795|Gas|
+1061278|Au|
+1061293|Ag Au|
+1061329|K|Rb
+1061339|Ag Au Cu Pb Zn|Bi Cd Ga In Mo Re Tl
+1061425|Coal|
+1061426|Coal|
+1061427|Coal|
+1061430|Coal|
+1061436|Coal|
+1061437|Coal|
+1061456|Coal|
+1061457|Coal|
+1061458|Coal|
+1061459|Coal|
+1061460|Coal|
+1061461|Coal|
+1061463|Coal|
+1061464|Coal|
+1061465|Coal|
+1061466|Coal|
+1061467|Coal|
+1061468|Coal|
+1061469|Coal|
+1061472|Gas|
+1061473|Coal|
+1061993|Coal|
+1062172|Sr|
+1062210|Sn|In Nb Ta
+1062282|Coal|
+1062292|Oil|
+1062293|Oil|
+1062308|Gas|
+1062311|Coal|
+1062332|Coal|
+1062358|Gas HC|
+1062363|Coal|
+1062367|Coal|
+1062368|Coal|
+1062377|Coal|
+1062378|Coal|
+1062379|Coal|
+1062380|Coal|
+1062381|Coal|
+1062386|Gas|
+1062389|Coal|
+1062393|Coal|
+1062394|Coal|
+1062396|Coal|
+1062397|Coal|
+1062398|Coal|
+1062399|Coal|
+1062400|Coal|
+1062401|Coal|
+1062519|Ag Au|
+1063016|Ag Au|
+1063062|Coal|
+1063069|Ba Nb REE Ti|Ce Dy Er Eu Gd Ho La Lu Nd Pr Sc Sm Sr Tb Tm V Y Yb
+1063077|Ba Cu Nb REE Th|Ag Au Ce Dy Er Eu Gd Ho La Lu Mo Nd Pr Ra Re Sm Sr Tb Tm Y Yb
+1063103|Coal|
+1063129|Coal|
+1063146|Fe|
+1063147|Ba|Sr
+1063152|Coal|
+1063153|Coal|
+1063158|Coal|
+1063162|Coal|
+1063164|Coal|
+1063165|Coal|
+1063166|Coal|
+1063188|Coal|
+1063190|Coal|
+1063191|Coal|
+1063192|Coal|
+1063193|Coal|
+1063194|Coal|
+1063195|Coal|
+1063196|Coal|
+1063197|Coal|
+1063713|Au|
+1063729|Coal|
+1063757|Coal|
+1063906|Coal Gas|
+1063915|Na|
+1064020|Gas Oil|
+1064059|Coal|
+1064094|Coal|
+1064095|Coal|
+1064096|Coal|
+1064099|Coal|
+1064106|Coal|
+1064107|Coal|
+1064108|Coal|
+1064109|Coal Gas|
+1064110|Coal|
+1064117|Coal|
+1064118|Fe|
+1064119|Coal|
+1064120|Coal|
+1064121|Coal|
+1064157|Oil|
+1064158|Oil|
+1064159|Oil|
+1064161|Gas Oil|
+1064749|Au|
+1064766|Mo|Re
+1064769|Ag Au Cu|Mo Re
+1064785|K|Rb
+1064806|Nb|
+1064807|Coal|
+1064890|Coal|
+1064891|Coal|
+1064892|Coal|
+1064893|Coal|
+1064894|Coal|
+1064915|Coal|
+1064921|Coal|
+1064923|Coal|
+1064924|Coal|
+1064925|Coal|
+1065307|Na|
+1065420|Al|Ga Sc
+1065424|Ni|Co Pd Pt
+1065452|Au|
+1065465|Coal|
+1065490|Coal|
+1065503|Cr|
+1065628|Gas Oil|
+1065630|Gas Oil|
+1065638|Coal|
+1065644|Na|
+1065650|Cu|Ag Au Mo Re
+1065764|Coal|
+1065802|Cu Ni|Ag Au Co Mo Pd Pt Re
+1065823|Coal|
+1065824|Coal|
+1065834|Coal|
+1065835|Coal|
+1065836|Coal|
+1065837|Coal|
+1065838|Coal|
+1065839|Coal|
+1065840|Coal|
+1065845|Coal|
+1065849|Coal|
+1065880|Oil|
+1065883|Oil|
+1065888|Oil|
+1065915|Fe|
+1066458|Au|
+1066477|Ag Au|
+1066520|Coal|
+1066535|Ag Au|
+1066620|Coal|
+1066621|Coal|
+1066622|Coal|
+1066652|Coal|
+1066653|Coal|
+1066655|Coal|
+1067364|Gas Oil Pb|Ag Bi
+1067370|Coal|
+1067377|Au|
+1067422|Gas|
+1067526|Coal|
+1067562|Coal|
+1067563|Coal|
+1067564|Coal|
+1067565|Gas|
+1067566|Coal|
+1067567|Coal Gas|
+1067568|Coal|
+1067573|Coal|
+1067577|Coal|
+1067578|Coal|
+1067583|Coal|
+1067596|Oil|
+1067604|Gas Oil|
+1067609|Oil|
+1067610|Oil|
+1067611|Gas Oil|
+1068180|Ag Au|
+1068224|K Na|Rb
+1068233|Coal|
+1068241|K|Rb
+1068251|Coal|
+1068252|Coal|
+1068254|Mo|Re
+1068305|Gas Oil|
+1068348|Coal|
+1068349|Coal|
+1068383|Coal|
+1068384|Coal|
+1068744|Hg|
+1068912|Coal|
+1068962|Fe|
+1068990|Cu|Ag Au Mo Re
+1069078|Gas Oil|
+1069080|Gas Oil|
+1069083|Gas Oil|
+1069085|Gas|
+1069086|Gas|
+1069170|Gas Oil|
+1069216|Gas|
+1069260|Coal|
+1069292|Coal|
+1069293|Coal|
+1069294|Coal|
+1069295|Coal|
+1069296|Coal|
+1069297|Coal|
+1069298|Coal|
+1069299|Coal|
+1069301|Al Coal|Ga Sc
+1069306|Coal|
+1069307|Coal|
+1069308|Coal|
+1069380|Coal|
+1069444|Cu Pb Zn|Ag Au Bi Cd Ga In Mo Re Tl
+1069923|Cu|Ag Au Mo Re
+1070066|Coal|
+1070076|Coal|
+1070077|Coal|
+1070100|Coal|
+1070102|Coal|
+1070106|Coal|
+1070109|Coal|
+1070110|Coal|
+1070111|Gas Oil|
+1070578|Gas|
+1070626|Coal|
+1070627|Coal|
+1070674|Coal|
+1070776|Gas Oil|
+1070803|Gas Oil|
+1070826|Coal|
+1070897|Gas Oil|
+1070958|Au|
+1070988|Coal|
+1071004|Coal|
+1071005|Coal|
+1071020|Coal|
+1071021|Coal|
+1071022|Coal|
+1071024|Coal|
+1071025|Coal Gas|
+1071026|Coal|
+1071027|Coal|
+1071028|Coal|
+1071029|Coal|
+1071034|Coal|
+1071035|Coal|
+1071036|Coal|
+1071039|Fe|
+1071041|Fe|
+1071054|Oil|
+1071066|Oil|
+1071067|Oil|
+1071071|Gas Oil|
+1071101|Coal|
+1071641|Au|
+1071643|Au|
+1071650|Ag Au|
+1071672|Ag Au Cu|Mo Re
+1071690|Coal|
+1071691|Coal|
+1071706|Gas Oil|
+1071707|Gas Oil|
+1071711|Ag Pb Zn|Bi Cd Ga In Tl
+1071714|Ag Au Cu Mo Pb Zn|Bi Cd Ga In Re Tl
+1071792|Coal|
+1071805|Coal|
+1071806|Coal|
+1071835|Gas Oil|
+1071836|Gas Oil|
+1071837|Coal|
+1071838|Coal Gas Oil|
+1071839|Coal Gas|
+1071840|Coal|
+1071842|Coal|
+1071843|Coal|
+1071844|Coal|
+1072206|Sr|
+1072262|Zn|Cd Ga In Tl
+1072264|Coal|
+1072265|Ba|Sr
+1072354|Au|
+1072445|Cu|Ag Au Mo Re
+1072464|Gas Oil|
+1072534|Gas Oil|
+1072549|Au|
+1072550|Au|
+1072553|Coal Hg|
+1072554|Coal|
+1072622|Gas Oil|
+1072707|Coal|
+1072708|Coal|
+1072712|Coal|
+1072734|Coal|
+1072736|Coal|
+1072737|Coal|
+1072738|Coal|
+1072749|Coal|
+1072750|Coal Gas|
+1072751|Coal|
+1072752|Coal|
+1072753|Coal|
+1072754|Coal|
+1072755|Coal|
+1072756|Coal|
+1072757|Coal|
+1072758|Coal|
+1072763|Coal|
+1072772|Fe|
+1072776|Mo|Re
+1072798|Oil|
+1072803|Oil|
+1072904|Cu Fe|Ag Au Mo Re
+1073371|Au|
+1073418|Coal|
+1073429|Coal|
+1073432|Gas Oil|
+1073433|Gas Oil|
+1073434|Gas Oil|
+1073435|Gas Oil|
+1073441|Ag Cu Pb Zn|Au Bi Cd Ga In Mo Re Tl
+1073533|Coal|
+1073554|Coal|
+1073557|Coal|
+1073558|Coal|
+1073562|Gas Oil|
+1073563|Gas Oil|
+1073564|Gas Oil|
+1073565|Coal|
+1073566|Coal Gas|
+1073567|Coal|
+1073571|Coal|
+1073572|Coal|
+1073994|Au|
+1074081|Au|
+1074094|Coal|
+1074109|Coal|
+1074208|Na|
+1074280|Au Coal|
+1074463|Coal|
+1074464|Coal|
+1074465|Coal|
+1074466|Coal|
+1074471|Coal|
+1074476|Coal|
+1074477|Coal|
+1074478|Coal|
+1074479|Coal|
+1074480|Coal|
+1074481|Coal|
+1074482|Coal|
+1074483|Coal|
+1074484|Coal|
+1074485|Coal|
+1074486|Coal|
+1074490|Coal|
+1074491|Coal|
+1074530|Oil|
+1074553|Coal|
+1074554|Coal|
+1074560|Coal|
+1075122|Mo|Re
+1075136|Be|
+1075146|Coal|
+1075147|Coal|
+1075149|Coal|
+1075150|Coal|
+1075160|Gas Oil|
+1075172|Mo|Re
+1075178|Gas Oil|
+1075261|Coal|
+1075285|Coal|
+1075289|Coal|
+1075290|Gas Oil|
+1075291|Gas Oil|
+1075292|Gas Oil|
+1075293|Gas Oil|
+1075294|Coal Gas|
+1075295|Coal Gas|
+1075296|Coal|
+1075297|Coal|
+1075300|Coal|
+1075301|Coal|
+1075821|Coal|
+1075848|Coal|
+1075919|Gas Oil|
+1075931|Gas Oil|
+1075996|W|
+1076014|Coal|
+1076193|Coal|
+1076194|Coal|
+1076203|Coal|
+1076204|Coal|
+1076205|Coal|
+1076208|Coal|
+1076209|Coal|
+1076210|Coal|
+1076211|Coal|
+1076213|Coal|
+1076214|Coal|
+1076219|Coal|
+1076220|Coal|
+1076221|Coal|
+1076222|Coal|
+1076246|Coal|
+1076247|Coal|
+1076248|Coal|
+1076250|Fe|
+1076284|Coal Fe|
+1076286|Coal|
+1076869|Ag Au Cu Pb Zn|Bi Cd Ga In Mo Re Tl
+1076887|Gas Na Oil|
+1076888|Gas Oil|
+1076978|Coal|
+1076985|Coal|
+1076986|Coal|
+1077017|Coal Gas Oil|
+1077018|Coal Gas Oil|
+1077019|Coal Gas Oil|
+1077020|Coal Gas Oil|
+1077021|Coal Gas Oil|
+1077022|Coal Gas Oil|
+1077023|Coal Gas|
+1077024|Coal Gas Oil|
+1077025|Coal|
+1077027|Coal|
+1077028|Coal|
+1077029|Coal|
+1077388|Na|
+1077538|Coal|
+1077544|Coal|
+1077546|Coal|
+1077547|Coal|
+1077646|Gas Oil|
+1077710|Gas Oil|
+1077750|Hg|
+1077920|Coal|
+1077929|Coal Gas|
+1077931|Coal|
+1077932|Coal|
+1077933|Coal|
+1077935|Coal|
+1077936|Coal|
+1077937|Coal|
+1077940|Coal|
+1077941|Coal|
+1077942|Coal|
+1077948|Coal|
+1077949|Coal|
+1077950|Coal|
+1077956|Coal|
+1077957|Coal|
+1077972|Coal|
+1077987|Oil|
+1077988|Oil|
+1078013|Coal|
+1078613|Gas Oil|
+1078614|Coal|
+1078632|Gas Oil|
+1078633|Gas Oil|
+1078634|Gas Oil|
+1078743|Coal|
+1078745|Coal Gas Oil|
+1078746|Coal|
+1078747|Coal Gas Oil|
+1078748|Gas Oil|
+1078749|Coal Gas Oil|
+1078750|Coal|
+1078751|Coal Gas Oil|
+1078752|Coal Gas Oil|
+1078753|Coal Gas Oil|
+1078755|Coal|
+1078756|Coal|
+1078757|Coal|
+1078760|Coal|
+1078761|Coal|
+1078770|Coal|
+1079100|Cu|Ag Au Mo Re
+1079133|Coal|
+1079179|Pb|Ag Bi
+1079180|Na|
+1079241|Coal|
+1079288|Coal|
+1079330|Cr|
+1079371|Oil|
+1079376|Gas Oil|
+1079380|Gas Oil|
+1079383|Gas Oil|
+1079419|Sr|
+1079453|Oil|
+1079474|Coal|
+1079483|Coal|
+1079662|Coal|
+1079663|Coal|
+1079664|Coal|
+1079669|Coal|
+1079670|Coal|
+1079677|Coal|
+1079678|Coal|
+1079679|Coal|
+1079705|Fe|
+1079710|Coal|
+1079717|Oil|
+1079811|Cu Pb Zn|Ag Au Bi Cd Ga In Mo Re Tl
+1079812|Ag Cu Pb Zn|Au Bi Cd Ga In Mo Re Tl
+1080296|Ag Au|
+1080301|Ag Au Ba|Sr
+1080302|Ba|Sr
+1080303|Ag Au|
+1080337|Na|
+1080346|Coal|
+1080349|Coal|
+1080360|Gas Oil|
+1080361|Gas Oil|
+1080362|Gas Oil|
+1080428|Coal|
+1080472|Coal|
+1080473|Coal|
+1080474|Coal Gas Oil|
+1080475|Coal Gas Oil|
+1080476|Coal|
+1080477|Coal Gas Oil|
+1080478|Coal|
+1080479|Coal|
+1080480|Coal Gas Oil|
+1080481|Gas Oil|
+1080482|Coal|
+1080483|Coal|
+1080485|Coal|
+1080486|Coal|
+1080495|Coal|
+1080939|Oil|
+1080976|Mg|
+1081011|Coal|
+1081084|Au|
+1081097|Gas Oil|
+1081101|Gas Oil|
+1081102|Oil|
+1081103|Oil|
+1081106|Gas Oil|
+1081107|Oil|
+1081108|Gas Oil|
+1081109|Gas Oil|
+1081180|W|
+1081184|Au|
+1081187|W|
+1081198|W|
+1081210|Coal|
+1081211|Hg|
+1081393|Coal|
+1081429|Fe|
+1081436|Fe|
+1081444|Gas Oil|
+1081445|Gas Oil|
+1081464|Coal|
+1081538|Ag Cu Pb Zn|Au Bi Cd Ga In Mo Re Tl
+1081539|Cu Pb Zn|Ag Au Bi Cd Ga In Mo Re Tl
+1082027|Ag Au|
+1082030|Ag Au Cu Mo|Re
+1082031|Ba|Sr
+1082053|Ag Au Cu Mo Pb Zn|Bi Cd Ga In Re Tl
+1082057|Ag Au Cu Pb Zn|Bi Cd Ga In Mo Re Tl
+1082075|Coal|
+1082076|Coal|
+1082081|Gas Oil|
+1082089|Gas Oil|
+1082091|Gas Oil|
+1082201|Coal|
+1082202|Coal|
+1082203|Coal Gas Oil|
+1082204|Coal Gas Oil|
+1082207|Coal|
+1082208|Coal|
+1082209|Coal Gas Oil|
+1082210|Coal|
+1082211|Coal Gas Oil|
+1082212|Coal|
+1082213|Coal|
+1082214|Coal|
+1082215|Coal|
+1082222|Coal|
+1082224|Coal|
+1082225|Coal|
+1082227|Coal|
+1082557|Li|Be Cs Rb Ta
+1082564|W|
+1082669|Gas Oil|
+1082696|Coal|
+1082706|Au Cu|Ag Mo Re
+1082781|Au Cu|Ag Mo Re
+1082813|Fe|
+1082831|Oil|
+1082865|Na|
+1082896|Gas|
+1082915|Pb|Ag Bi
+1083144|Coal|
+1083153|Fe|
+1083176|Oil|
+1083181|Mg|
+1083183|Mg|
+1083211|Coal|
+1083757|Ag Au|
+1083759|Ba|Sr
+1083761|Ag Au Cu|Mo Re
+1083820|Gas Oil|
+1083821|Gas Oil|
+1083928|Coal|
+1083929|Coal|
+1083930|Gas Oil|
+1083931|Coal Gas Oil|
+1083932|Coal|
+1083933|Coal|
+1083934|Gas Oil|
+1083935|Coal Gas Oil|
+1083936|Gas Oil|
+1083937|Coal Gas|
+1083938|Coal Gas Oil|
+1083939|Coal Gas Oil|
+1083940|Coal|
+1083941|Coal|
+1083942|Coal|
+1083943|Coal|
+1083944|Coal|
+1083951|Coal|
+1083952|Coal|
+1083953|Coal|
+1083954|Coal|
+1083955|Coal|
+1083958|Coal|
+1084361|Au|
+1084414|Oil|
+1084423|Coal|
+1084509|Cu|Ag Au Mo Re
+1084654|Cu Mo|Ag Au Re
+1084721|Gas Oil|
+1084849|Coal|
+1084850|Coal|
+1084881|Fe|
+1084905|Au|
+1084909|Mg|
+1084913|Pb Zn|Ag Bi Cd Ga In Tl
+1085489|Ag Au|
+1085507|K Li Na|Be Cs Rb Ta
+1085534|Ag Pb Zn|Bi Cd Ga In Tl
+1085547|Gas Oil|
+1085663|Coal|
+1085664|Gas Oil|
+1085665|Coal|
+1085666|Coal Gas|
+1085667|Coal|
+1085668|Coal|
+1085669|Coal|
+1085670|Coal|
+1085671|Coal|
+1085672|Coal|
+1085673|Coal|
+1085674|Coal|
+1085675|Coal|
+1085679|Coal|
+1085682|Coal|
+1085683|Coal|
+1085688|Coal|
+1086136|Gas Oil|
+1086151|Coal|
+1086176|Coal|
+1086177|Coal|
+1086193|Au|
+1086215|Coal|
+1086219|Coal|
+1086382|Ag|
+1086385|Coal Pb|Ag Bi
+1086446|Gas Oil|
+1086561|Cu Zn|Ag Au Cd Ga In Mo Re Tl
+1086574|Coal|
+1086603|Au|
+1086632|Gas Oil|
+1086634|Oil|
+1086637|Mg|
+1086640|Fe|
+1087212|Ag Au|
+1087253|Gas Oil|
+1087254|Gas Oil|
+1087256|Gas Oil|
+1087258|Gas Oil|
+1087273|Gas Oil|
+1087389|Gas Oil|
+1087391|Coal|
+1087392|Gas Oil|
+1087393|Coal Gas Na Oil|
+1087394|Coal|
+1087395|Coal Gas Oil|
+1087397|Coal|
+1087398|Coal|
+1087399|Coal|
+1087400|Coal|
+1087401|Coal|
+1087403|Gas|
+1087410|Coal|
+1087411|Coal|
+1087417|Zn|Cd Ga In Tl
+1087850|Gas|
+1087873|Ni|Co Pd Pt
+1087879|Coal|
+1087904|Coal|
+1087971|Cu Zn|Ag Au Cd Ga In Mo Re Tl
+1087976|Ag Cu Zn|Au Cd Ga In Mo Re Tl
+1087988|Pb|Ag Bi
+1088047|Sr|
+1088071|Na|
+1088082|Au|
+1088089|Fe|
+1088112|Coal|
+1088130|Au|
+1088166|Gas Oil|
+1088175|Oil|
+1088289|Cu Pb Zn|Ag Au Bi Cd Ga In Mo Re Tl
+1088300|Pb Zn|Ag Bi Cd Ga In Tl
+1088341|Fe Ta V|
+1088355|Coal|
+1088360|Oil|
+1088367|Fe|
+1088370|Fe|
+1088937|Ag Au|
+1088941|Ag Au|
+1088943|Ag Au|
+1088947|Ag Au|
+1088972|Coal|
+1088976|Gas Oil|
+1088985|Gas Oil|
+1088986|Gas Oil|
+1088987|Gas Oil|
+1089002|Gas Oil|
+1089119|Coal|
+1089122|Coal|
+1089126|Coal|
+1089127|Coal|
+1089130|Gas|
+1089132|Gas Oil|
+1089133|Coal Gas|
+1089134|Gas Oil|
+1089140|Coal|
+1089624|Pb|Ag Bi
+1089655|Coal|
+1089656|Coal|
+1089657|Coal|
+1089703|Au Cu|Ag Mo Re
+1089717|Pb|Ag Bi
+1089812|Au|
+1089889|Gas Oil|
+1089894|Cu|Ag Au Mo Re
+1089905|Gas Oil|
+1089908|Gas Oil|
+1090036|Fe|
+1090095|Coal|
+1090102|Coal|
+1090106|Pb Zn|Ag Bi Cd Ga In Tl
+1090678|Ba|Sr
+1090679|Ba|Sr
+1090699|Gas Oil|
+1090703|Gas Oil|
+1090704|Na|
+1090706|Na|
+1090710|Coal Gas Oil|
+1090711|Gas Oil|
+1090713|Gas Oil|
+1090714|Gas Oil|
+1090851|Gas Oil|
+1090856|Gas Oil|
+1090858|Gas Oil|
+1090860|Coal|
+1090862|Gas|
+1090865|Gas Oil|
+1090866|Gas|
+1091224|Fe|
+1091304|Gas|
+1091329|Cr|
+1091332|Coal Ni|Co Pd Pt
+1091339|Cu|Ag Au Mo Re
+1091384|Coal|
+1091446|Cu|Ag Au Mo Re
+1091458|Al|Ga Sc
+1091541|Au|
+1091599|Fe|
+1091630|Oil|
+1091633|Gas|
+1091695|Coal|
+1091814|Coal|
+1091823|Coal|
+1092393|Li|Be Cs Rb Ta
+1092429|Coal|
+1092431|Gas Oil|
+1092432|Gas Na Oil|
+1092433|Na|
+1092438|Coal|
+1092439|Gas Oil|
+1092440|Coal|
+1092441|Gas Oil|
+1092442|Gas Oil|
+1092449|Coal|
+1092586|Gas|
+1092589|Gas|
+1092591|Gas|
+1092592|Gas Oil|
+1092593|Gas|
+1092594|Coal Gas Oil|
+1092595|Gas|
+1092596|Gas|
+1092968|K|Rb
+1093090|Coal|
+1093115|Coal|
+1093317|Coal|
+1093319|Coal|
+1093337|Sn|In Nb Ta
+1093350|Gas Oil|
+1093351|Gas Oil|
+1093352|Coal|
+1093353|Gas|
+1093359|Gas Oil|
+1093362|Gas Oil|
+1093363|Gas|
+1093364|Coal|
+1093374|Coal|
+1093424|Coal|
+1093425|Coal|
+1093488|Fe REE|Ce Dy Er Eu Gd Ho La Lu Nd Pr Sm Tb Tm Y Yb
+1093516|Coal|
+1093545|Coal|
+1093554|Coal|
+1093555|Coal|
+1093566|Coal|
+1094111|Nb REE Sr|Ce Dy Er Eu Gd Ho La Lu Nd Pr Sm Tb Tm Y Yb
+1094159|Gas Oil|
+1094160|Gas Oil|
+1094167|Gas Oil|
+1094168|Gas Oil|
+1094701|Pb|Ag Bi
+1094818|Cu|Ag Au Mo Re
+1095029|Au|
+1095030|Au|
+1095061|Au|
+1095078|Coal|
+1095079|Coal|
+1095086|Coal|
+1095089|Gas Oil|
+1095093|Coal|
+1095101|Coal|
+1095259|Coal|
+1095260|Coal|
+1095265|Au|
+1095271|Coal|
+1095280|Coal|
+1095294|Coal|
+1095295|Coal|
+1095883|V|
+1095886|Gas Oil|
+1095887|Gas Oil|
+1095888|Gas Oil|
+1095899|Gas Oil|
+1095900|Gas Oil|
+1096017|Na|
+1096511|Cu|Ag Au Mo Re
+1096541|Coal|
+1096622|Mn|
+1096623|Mn|
+1096672|Na|
+1096722|Au|
+1096806|Coal|
+1096808|Coal|
+1096812|Coal|
+1096814|Coal|
+1096815|Coal|
+1096821|Coal|
+1096965|Coal|
+1096975|Coal|
+1096988|Coal|
+1096993|Au|
+1096996|Fe|
+1097012|Pb Zn|Ag Bi Cd Ga In Tl
+1097036|Fe|
+1097088|Mn Pb Zn|Ag Bi Cd Ga In Tl
+1097613|Gas Oil|
+1097614|Gas Oil|
+1097615|Gas Oil|
+1097617|Gas Oil|
+1097621|Au|
+1098128|Na|
+1098212|Gas Oil|
+1098254|Coal|
+1098258|Au|
+1098297|Gas|
+1098348|Ba|Sr
+1098350|Coal|
+1098492|Au Fe|
+1098589|Coal|
+1098590|Coal|
+1098591|Coal|
+1098685|Cu|Ag Au Mo Re
+1098716|Coal|
+1098736|Coal|
+1098737|Coal|
+1098746|Coal|
+1099345|Gas Oil|
+1099367|Gas Oil|
+1099838|Zn|Cd Ga In Tl
+1099841|Coal|
+1099874|Gas|
+1099973|Coal|
+1099982|Coal|
+1099988|Cu|Ag Au Mo Re
+1100004|Coal|
+1100073|Fe|
+1100222|Au|
+1100223|Au|
+1100235|Au|
+1100251|Coal|
+1100309|Coal|
+1100314|Coal|
+1100464|Coal|
+1101079|Gas Oil|
+1101080|Gas Oil|
+1101093|Gas Oil|
+1101094|Gas Oil|
+1101226|Na|
+1101568|Coal|
+1101569|Coal|
+1101668|Gas|
+1101714|Cu|Ag Au Mo Re
+1101715|Cu|Ag Au Mo Re
+1101749|Gas|
+1101808|Au|
+1101838|Gas Oil|
+1101965|REE|Ce Dy Er Eu Gd Ho La Lu Nd Pr Sm Tb Tm Y Yb
+1102021|Coal|
+1102042|Coal|
+1102170|Pb Zn|Ag Bi Cd Ga In Tl
+1102190|Coal|
+1102211|Ag Au Fe|
+1102224|Coal|
+1102225|Coal|
+1102813|Gas Oil|
+1102819|Gas Oil|
+1102821|Gas Oil|
+1102822|Gas Oil|
+1102823|Gas Oil|
+1102824|Gas Oil|
+1103296|Coal|
+1103297|Coal|
+1103321|Mg|
+1103389|Gas|
+1103428|Pb|Ag Bi
+1103438|Coal|
+1103477|Gas|
+1103480|Gas|
+1103560|Gas Oil|
+1103747|Coal|
+1103748|Coal|
+1103750|Coal|
+1103751|Coal|
+1103752|Coal|
+1103762|Gas Oil|
+1103763|Coal|
+1103813|Coal|
+1103814|Coal|
+1103819|Coal|
+1103841|Cu|Ag Au Mo Re
+1103849|REE|Ce Dy Er Eu Gd Ho La Lu Nd Pr Sm Tb Tm Y Yb
+1103920|Coal|
+1103928|Coal|
+1103952|Coal Cu Pb Zn|Ag Au Bi Cd Ga In Mo Re Tl
+1103976|Sn|In Nb Ta
+1104005|Ag Pb Zn|Bi Cd Ga In Tl
+1104021|Coal|
+1104533|Gas Oil|
+1104534|Gas Oil|
+1104538|Gas Oil|
+1104539|Gas Oil|
+1104547|Gas Oil|
+1104548|Gas Oil|
+1104550|Gas Oil|
+1104554|Gas Oil|
+1105025|Au|
+1105027|Coal|
+1105028|Coal|
+1105053|Gas|
+1105067|Au|
+1105144|Coal|
+1105149|Coal|
+1105152|Coal|
+1105288|Gas|
+1105309|Gas Oil|
+1105475|Coal|
+1105476|Coal|
+1105478|Coal|
+1105483|Coal|
+1105485|Coal|
+1105491|Coal|
+1105499|Coal|
+1105500|Coal|
+1105540|Coal|
+1105575|Coal|
+1106260|Gas Oil|
+1106261|Gas Oil|
+1106274|Gas Oil|
+1106275|Gas Oil|
+1106276|Gas Oil|
+1106277|Gas Oil|
+1106278|Coal|
+1106282|Gas Oil|
+1106764|Na Zn|Cd Ga In Tl
+1106780|Gas|
+1106835|Na|
+1106873|Coal|
+1106876|Coal|
+1106877|Coal|
+1106883|Coal|
+1106918|Mn|
+1106983|W|
+1107034|Oil|
+1107038|Gas Oil|
+1107113|Pb|Ag Bi
+1107163|W|
+1108004|Gas Oil|
+1108005|Gas Oil|
+1108006|Coal Gas Oil|
+1108009|Gas Oil|
+1108107|K Na|Rb
+1108119|Na|
+1108523|W Zn|Cd Ga In Tl
+1108580|Gas|
+1108594|Coal|
+1108615|Coal|
+1108617|Coal|
+1108708|Cu|Ag Au Mo Re
+1108760|Sr|
+1108763|Gas Oil|
+1108793|Gas Oil|
+1108797|Gas|
+1108840|Pb|Ag Bi
+1108842|Pb|Ag Bi
+1108900|Coal|
+1108903|Coal|
+1108928|Coal|
+1108930|Coal|
+1109016|Coal|
+1109017|Coal|
+1109018|Coal|
+1109064|Coal|
+1109091|Coal|
+1109112|Zn|Cd Ga In Tl
+1109140|Coal|
+1109718|Gas Oil|
+1109719|Coal Gas Oil|
+1109731|Gas Oil|
+1109732|Gas Oil|
+1109733|Gas Oil|
+1109734|Coal Gas Oil|
+1109825|K Li|Be Cs Rb Ta
+1109830|K|Rb
+1110275|Ca|
+1110308|Gas Oil|
+1110321|Coal|
+1110345|Coal|
+1110346|Coal|
+1110347|Coal|
+1110387|Gas|
+1110521|Gas|
+1110651|Coal|
+1110652|Coal|
+1110653|Coal|
+1110654|Coal|
+1110655|Coal|
+1110656|Coal|
+1110660|Coal|
+1110661|Coal|
+1110667|Coal|
+1110668|Coal|
+1110694|Coal|
+1110696|Coal|
+1110760|Cu Mo|Ag Au Re
+1110796|Coal|
+1110857|Fe|
+1111411|Cu Mo|Ag Au Re
+1111438|Au|
+1111444|Gas Oil|
+1111445|Gas Oil|
+1111449|Gas Oil|
+1111457|Gas Oil|
+1111458|Gas Oil|
+1111459|Gas Oil|
+1111460|Gas Oil|
+1111461|Coal|
+1112031|Gas|
+1112033|Gas|
+1112051|Coal|
+1112054|Coal|
+1112055|Coal|
+1112071|Coal|
+1112073|Cu|Ag Au Mo Re
+1112111|Gas|
+1112113|Gas Oil|
+1112114|Gas|
+1112213|Oil|
+1112228|Gas|
+1112291|Pb|Ag Bi
+1112355|Coal|
+1112357|Coal|
+1112358|Coal|
+1112359|Coal|
+1112372|Coal|
+1112375|Coal|
+1112376|Coal|
+1112381|Coal|
+1112385|Gas|
+1112386|Coal|
+1112391|Coal|
+1112393|Coal|
+1112411|Coal|
+1112419|Coal|
+1112511|Coal|
+1112524|Coal|
+1112525|Coal|
+1112557|Coal|
+1112570|Coal|
+1112601|Coal|
+1112655|Ag Au|
+1113142|Nb REE Ti Zr|Ce Dy Er Eu Gd Hf Ho La Lu Nd Pr Sc Sm Tb Tm V Y Yb
+1113146|Mo|Re
+1113172|Gas Oil|
+1113189|Coal|
+1113190|Coal Gas Oil|
+1113197|Ag Au|
+1113198|Ag Au|
+1113260|Fe|
+1113282|Na|
+1113334|Pb Zn|Ag Bi Cd Ga In Tl
+1113336|Fe|
+1113756|Gas|
+1113760|Gas|
+1113781|Coal|
+1113782|Coal|
+1113799|Coal|
+1113831|Gas Oil|
+1113833|Fe|
+1113841|Gas Oil|
+1113842|Gas Oil|
+1113892|Na|
+1113932|Gas Oil|
+1113934|Gas Oil|
+1114020|V|
+1114037|Gas Oil|
+1114101|Coal|
+1114103|Gas Oil|
+1114137|Coal|
+1114138|Coal|
+1114143|Coal|
+1114144|Coal|
+1114195|REE|Ce Dy Er Eu Gd Ho La Lu Nd Pr Sm Tb Tm Y Yb
+1114216|Coal|
+1114259|Coal|
+1114300|Coal|
+1114328|Coal|
+1114384|Hg|
+1114866|REE Ti Zr|Ce Dy Er Eu Gd Hf Ho La Lu Nd Pr Sc Sm Tb Tm V Y Yb
+1114901|Gas Oil|
+1114904|Na|
+1114917|Coal|
+1114922|REE Th|Ce Dy Er Eu Gd Ho La Lu Nd Pr Ra Sm Tb Tm Y Yb
+1115466|Ti|Sc V
+1115476|Gas|
+1115482|Gas|
+1115483|Gas|
+1115484|Gas|
+1115501|Ba|Sr
+1115512|Coal|
+1115513|Coal Na|
+1115520|Coal|
+1115521|Coal|
+1115525|Coal|
+1115565|Gas Oil|
+1115569|Gas|
+1115658|Gas Oil|
+1115680|Na|
+1115746|V|
+1115767|Gas|
+1115800|Cu|Ag Au Mo Re
+1115857|Coal|
+1115859|Coal|
+1115862|Coal|
+1115864|Coal|
+1115869|Coal|
+1115923|REE|Ce Dy Er Eu Gd Ho La Lu Nd Pr Sm Tb Tm Y Yb
+1115943|Coal|
+1115978|Oil|
+1116033|Al|Ga Sc
+1116070|Sn|In Nb Ta
+1116595|Au REE Ti Zr|Ce Dy Er Eu Gd Hf Ho La Lu Nd Pr Sc Sm Tb Tm V Y Yb
+1116644|Coal|
+1117208|Gas|
+1117210|Gas|
+1117237|Coal|
+1117243|Coal|
+1117253|Coal|
+1117254|Coal|
+1117261|Coal|
+1117268|Gas Oil|
+1117295|Gas|
+1117297|Oil|
+1117299|Gas Oil|
+1117347|Mn|
+1117408|Na|
+1117413|Oil|
+1117467|Gas Oil|
+1117531|Pb|Ag Bi
+1117578|Coal|
+1117579|Coal|
+1117580|Oil|
+1117582|Coal|
+1117584|Coal|
+1117585|Coal|
+1117592|Coal|
+1117712|Coal|
+1117720|Coal|
+1117747|Gas|
+1117801|Mo|Re
+1118331|Co Cu|Ag Au Mo Ni Re
+1118357|Gas Oil|
+1118358|Gas Oil|
+1118365|Coal|
+1118366|Coal|
+1118376|Gas Oil|
+1118989|Ti|Sc V
+1118990|Coal|
+1118991|Coal|
+1118993|Gas|
+1118994|Coal|
+1119002|Gas Oil|
+1119023|Oil|
+1119114|Gas Oil|
+1119118|Gas Oil|
+1119138|Na|
+1119139|Gas Oil|
+1119307|Coal|
+1119308|Coal|
+1119316|Coal|
+1119424|U|Ac Pa Ra
+1119433|Coal|
+1119448|Coal|
+1119449|Coal|
+1120059|Co Cu|Ag Au Mo Ni Re
+1120095|Coal|
+1120304|Na|
+1120732|Oil|
+1120738|Gas|
+1120750|Ti|Sc V
+1120841|Gas Oil|
+1120856|Gas Oil|
+1120922|Gas Oil|
+1120957|Au|
+1120962|Ba|Sr
+1121014|Gas Oil|
+1121022|Gas Oil|
+1121163|Coal|
+1121235|Coal|
+1121236|Coal|
+1121237|Coal|
+1121779|Au REE Ti|Ce Dy Er Eu Gd Ho La Lu Nd Pr Sc Sm Tb Tm V Y Yb
+1121807|Pd Pt|
+1121808|Pd Pt|
+1122037|Cu|Ag Au Mo Re
+1122359|Na|
+1122381|Gas|
+1122446|Coal|
+1122447|Coal|
+1122582|Gas Oil|
+1122742|Oil|
+1122743|Gas Oil|
+1122752|Gas|
+1122757|Gas|
+1122908|Coal|
+1122909|Coal|
+1122963|Coal|
+1122964|Coal|
+1122965|Coal|
+1122966|Coal|
+1122981|Ti|Sc V
+1123637|Ag Au Cu Pb Zn|Bi Cd Ga In Mo Re Tl
+1123763|Coal|
+1124106|Gas Oil|
+1124110|Gas Oil|
+1124176|Coal|
+1124230|REE|Ce Dy Er Eu Gd Ho La Lu Nd Pr Sm Tb Tm Y Yb
+1124476|Gas Oil|
+1124481|Gas Oil|
+1124562|Coal|
+1124637|Coal|
+1124638|Coal|
+1124662|Oil|
+1125277|Coal|
+1125894|Gas Oil|
+1125912|Gas Oil|
+1126011|W|
+1126046|Oil|
+1126051|Gas Oil|
+1126201|Gas|
+1126205|Oil|
+1126350|Oil|
+1126363|Coal|
+1126388|Oil|
+1126392|Oil|
+1126394|Oil|
+1126419|Coal|
+1126420|Coal|
+1126421|Coal|
+1126980|Ag Au Cu Mo Pb Zn|Bi Cd Ga In Re Tl
+1126982|Ag Au|
+1127007|Coal|
+1127097|Fe|
+1127210|Cu|Ag Au Mo Re
+1127214|Na|
+1127226|Ca|
+1127230|Pb Zn|Ag Bi Cd Ga In Tl
+1127588|Hg|
+1127605|Gas Oil|
+1127636|Gas Oil|
+1127758|Gas Oil|
+1127776|Gas Oil|
+1127935|Oil|
+1127937|Oil|
+1128029|Coal|
+1128037|Coal|
+1128083|Coal|
+1128091|Coal|
+1128118|Oil|
+1128119|Oil|
+1128120|Oil|
+1128121|Oil|
+1128150|Coal|
+1128151|Coal|
+1128748|Gas Oil|
+1128749|Gas Oil|
+1128822|Fe|
+1128960|Coal|
+1129319|Coal|
+1129335|Coal|
+1129364|Gas|
+1129488|Oil|
+1129496|Gas Oil|
+1129500|Gas Oil|
+1129503|Gas Oil|
+1129504|Gas Oil|
+1129508|Gas Oil|
+1129562|Gas Oil|
+1129660|Gas Oil|
+1129727|Au|
+1129731|Coal|
+1129770|Coal|
+1129807|Oil|
+1129846|Oil|
+1129849|Gas|
+1129850|Oil|
+1129868|Coal|
+1130390|Au Cu|Ag Mo Re
+1130455|Coal|
+1130541|Fe|
+1130555|Fe|
+1130744|Gas Oil|
+1130982|Fe|
+1131048|Coal|
+1131073|Gas Oil|
+1131088|Cu|Ag Au Mo Re
+1131093|Gas|
+1131094|Gas|
+1131096|Gas|
+1131229|Gas Oil|
+1131313|Fe|
+1131573|Oil|
+1131575|Oil|
+1131604|Au|
+1131607|Au|
+1131612|Coal|
+1132271|Fe|
+1132272|Fe|
+1132283|Cu Fe|Ag Au Mo Re
+1132313|Co Cu Ni Pd Pt|Ag Au Mo Re
+1132314|Co Cu Ni Pd Pt|Ag Au Mo Re
+1132315|Co Cu Ni Pd Pt|Ag Au Mo Re
+1132471|Gas Oil|
+1132771|Zn|Cd Ga In Tl
+1132822|Gas Oil|
+1132826|Gas|
+1132938|Gas|
+1132944|Gas Oil|
+1133017|Gas Oil|
+1133018|Gas Oil|
+1133057|Mo|Re
+1133059|Al|Ga Sc
+1133116|Coal|
+1133117|Coal|
+1133119|Coal|
+1133181|Au Cu|Ag Mo Re
+1133303|Oil|
+1133334|Coal|
+1133335|Coal|
+1133336|Coal|
+1133337|Coal|
+1133347|Coal|
+1133355|W|
+1133384|Coal|
+1133895|Au|
+1134002|Cu|Ag Au Mo Re
+1134041|Co Cu Ni Pd Pt|Ag Au Mo Re
+1134199|Gas Oil|
+1134467|K|Rb
+1134497|Mg|
+1134534|Gas|
+1134548|Gas|
+1134549|Gas|
+1134660|Gas|
+1134662|Gas|
+1134663|Gas|
+1134762|Cu|Ag Au Mo Re
+1134843|Coal|
+1134848|Coal|
+1134863|Cu Ni|Ag Au Co Mo Pd Pt Re
+1134880|Coal|
+1135031|Oil|
+1135061|Coal|
+1135062|Coal|
+1135063|Coal|
+1135619|Ag Au|
+1135628|Mo|Re
+1135664|Gas Oil|
+1135673|Coal|
+1135734|Cu|Ag Au Mo Re
+1136243|Al|Ga Sc
+1136288|Gas|
+1136386|Gas|
+1136419|Gas Oil|
+1136518|Cu|Ag Au Mo Re
+1136519|Mo|Re
+1136520|W|
+1136531|Cu|Ag Au Mo Re
+1136543|Cu|Ag Au Mo Re
+1136710|Coal|
+1136716|Gas Oil|
+1136790|Coal|
+1136805|W|
+1137395|Gas Oil|
+1137399|Coal K|Rb
+1137463|Cu|Ag Au Mo Re
+1137464|Cu|Ag Au Mo Re
+1137571|Ag Cu Pb Zn|Au Bi Cd Ga In Mo Re Tl
+1137656|Gas Oil|
+1137659|Gas Oil|
+1137948|W|
+1137973|Mn|
+1138055|Fe|
+1138116|Oil|
+1138132|Oil|
+1138230|W|
+1138231|W|
+1138319|Be Ta|
+1138405|Coal|
+1138435|Mo|Re
+1138513|Coal|
+1138514|Au|
+1138519|Coal|
+1139030|Coal|
+1139059|Ag Pb Zn|Bi Cd Ga In Tl
+1139060|Ag Pb Zn|Bi Cd Ga In Tl
+1139114|Coal|
+1139120|Gas Oil|
+1139121|Gas Oil|
+1139122|Gas Oil|
+1139123|Gas Oil|
+1139127|Coal|
+1139130|Coal|
+1139167|Fe|
+1139169|Fe|
+1139170|Fe|
+1139171|Fe|
+1139233|Ag Co Cu Ni|Au Mo Pd Pt Re
+1139298|Ag Au Cu Pb Zn|Bi Cd Ga In Mo Re Tl
+1139299|Ag Cu Pb Zn|Au Bi Cd Ga In Mo Re Tl
+1139319|Na|
+1139382|Gas Oil|
+1139385|Gas Oil|
+1139676|Mg|
+1139688|Mg|
+1139703|Coal|
+1139786|Mn|
+1139795|Cu|Ag Au Mo Re
+1140234|Pb Zn|Ag Bi Cd Ga In Tl
+1140241|Coal|
+1140248|Coal|
+1140786|Ag Pb Zn|Bi Cd Ga In Tl
+1140787|Ag Cu Pb Zn|Au Bi Cd Ga In Mo Re Tl
+1140846|Gas Oil|
+1140849|Gas Oil|
+1140850|Gas Oil|
+1140851|Gas Oil|
+1140852|Gas Oil|
+1140899|Fe|
+1140900|Fe|
+1140902|Cu Ni PGE|Ag Au Co Ir Mo Os Pd Pt Re Rh Ru
+1140903|Cu Fe Ni PGE|Ag Au Co Ir Mo Os Pd Pt Re Rh Ru
+1141026|Ag Au Pb Zn|Bi Cd Ga In Tl
+1141092|Oil|
+1141415|Fe|
+1141458|Pb|Ag Bi
+1141509|Mn|
+1141523|Al|Ga Sc
+1141524|Pb|Ag Bi
+1141527|Ca|
+1141577|Na|
+1141595|Gas Oil|
+1141662|V|
+1141692|Pb|Ag Bi
+1141701|Mo|Re
+1142573|Gas Oil|
+1142574|Gas Oil|
+1142575|Gas Oil|
+1142576|Gas Oil|
+1142577|Gas Oil|
+1142578|Gas Oil|
+1142579|Gas Oil|
+1142580|Gas Oil|
+1142581|Gas Oil|
+1142631|Cu Ni PGE|Ag Au Co Ir Mo Os Pd Pt Re Rh Ru
+1143168|Coal Cu|Ag Au Mo Re
+1143169|Ca|
+1143171|Coal|
+1143232|Fe|
+1143250|Coal|
+1143264|Coal|
+1143267|Coal|
+1143327|Oil|
+1143331|Oil|
+1143344|Gas Oil|
+1143392|Fe|
+1143427|Pb|Ag Bi
+1143591|Coal|
+1143600|Ag Mo Pb Sn W Zn|Bi Cd Ga In Nb Re Ta Tl
+1143634|Oil|
+1144217|Ag Au Cu Pb Zn|Bi Cd Ga In Mo Re Tl
+1144230|Cu Mo|Ag Au Re
+1144245|Ag Cu|Au Mo Re
+1144279|Ag Au|
+1144301|Gas Oil|
+1144302|Gas Oil|
+1144303|Gas Oil|
+1144304|Gas Oil|
+1144305|Gas Oil|
+1144306|Gas Oil|
+1144307|Gas Oil|
+1144308|Gas Oil|
+1144309|Gas Oil|
+1144426|Au|
+1144576|Gas Oil|
+1144577|Oil|
+1144578|Gas Oil|
+1144867|Gas|
+1144980|Coal|
+1144981|Coal|
+1144982|Coal|
+1144983|Coal|
+1144985|Coal|
+1144989|Coal|
+1144990|Coal|
+1144991|Coal|
+1144993|Coal|
+1144994|Coal|
+1145118|Cu|Ag Au Mo Re
+1145140|Fe|
+1145155|W|
+1145358|Oil|
+1145363|Oil|
+1145947|Cu|Ag Au Mo Re
+1145971|Ag Cu|Au Mo Re
+1146028|Gas Oil|
+1146030|Gas Oil|
+1146031|Gas Oil|
+1146032|Gas Oil|
+1146033|Gas Oil|
+1146034|Gas Oil|
+1146035|Gas Oil|
+1146036|Gas Oil|
+1146037|Gas Oil|
+1146092|Ti|Sc V
+1146143|Au|
+1146145|Au|
+1146148|Ag Au Cu Zn|Cd Ga In Mo Re Tl
+1146151|Ag Au Cu Zn|Cd Ga In Mo Re Tl
+1146305|Gas Oil|
+1146579|Gas Oil|
+1146607|Gas Oil|
+1146616|Au|
+1146620|Coal|
+1146626|Coal|
+1146627|Coal|
+1146705|Coal|
+1146706|Coal|
+1146710|Coal|
+1146712|Coal|
+1146713|Coal|
+1146715|Coal|
+1146716|Coal|
+1146802|Gas Oil|
+1146803|Gas Oil|
+1146851|Cu|Ag Au Mo Re
+1146865|Pb|Ag Bi
+1146869|Pb|Ag Bi
+1146882|W|
+1146918|Zr|Hf
+1146942|Ag Cu Pb Zn|Au Bi Cd Ga In Mo Re Tl
+1147029|Au|
+1147036|Mo W|Re
+1147077|Coal|
+1147095|Oil|
+1147759|Gas Oil|
+1147760|Gas Oil|
+1147761|Gas Oil|
+1147762|Gas Oil|
+1147763|Gas Oil|
+1147764|Gas Oil|
+1147765|Gas Oil|
+1147843|Ag Au Mo|Re
+1147865|Au|
+1147866|Au|
+1147914|Nb Ta|
+1148295|Ba|Sr
+1148335|Gas Oil|
+1148336|Gas Oil|
+1148364|Au|
+1148385|Cu|Ag Au Mo Re
+1148419|Ti|Sc V
+1148421|Sc Ti|V
+1148429|Coal Cu|Ag Au Mo Re
+1148430|Coal|
+1148431|Coal|
+1148434|Coal|
+1148435|Coal|
+1148439|Cu|Ag Au Mo Re
+1148443|Coal|
+1148446|Coal|
+1148531|Gas Oil|
+1148534|Gas Oil|
+1148539|Al|Ga Sc
+1148594|Pb|Ag Bi
+1148697|Nb Zr|Hf
+1148819|Oil|
+1148873|Fe W|
+1148938|Cu|Ag Au Mo Re
+1149413|Ag Au|
+1149485|Gas Oil|
+1149486|Gas Oil|
+1149487|Gas Oil|
+1149593|Ag Cu Pb Zn|Au Bi Cd Ga In Mo Re Tl
+1150065|Coal|
+1150072|Coal|
+1150073|Coal|
+1150080|Mg|
+1150081|Mg|
+1150085|Mg|
+1150156|Coal|
+1150161|Coal|
+1150167|Cu|Ag Au Mo Re
+1150168|Coal|
+1150171|Coal|
+1150229|Na|
+1150233|Na|
+1150257|Gas Oil|
+1150258|Gas Oil|
+1150320|Coal|
+1150330|Mo|Re
+1150333|W|
+1150335|W|
+1150347|Al|Ga Sc
+1150416|Ag|
+1150429|Na|
+1150493|Au|
+1150544|Coal|
+1150558|Coal|
+1151439|Ag Au Cu Pb Zn|Bi Cd Ga In Mo Re Tl
+1151811|Fe|
+1151874|Na|
+1151877|K|Rb
+1151897|Coal|
+1152083|Cu|Ag Au Mo Re
+1152116|W|
+1152267|Ag Au Pb|Bi
+1152270|Ag Au Pb|Bi
+1152287|Coal|
+1152339|W|
+1152345|REE|Ce Dy Er Eu Gd Ho La Lu Nd Pr Sm Tb Tm Y Yb
+1152394|Coal|
+1152893|Gas Oil|
+1152897|Gas Oil|
+1152901|Gas Oil|
+1152906|Gas Oil|
+1152938|Oil|
+1152939|Oil|
+1152940|Oil|
+1152941|Oil|
+1152942|Oil|
+1152945|Coal|
+1152946|Oil|
+1152947|Oil|
+1152948|Oil|
+1152949|Oil|
+1152950|Oil|
+1152951|Oil|
+1152952|Gas Oil|
+1152953|Oil|
+1152955|Gas Oil|
+1152956|Oil|
+1153027|Ag Cu Pb Zn|Au Bi Cd Ga In Mo Re Tl
+1153125|Cu Mo|Ag Au Re
+1153484|Na|
+1153557|REE|Ce Dy Er Eu Gd Ho La Lu Nd Pr Sm Tb Tm Y Yb
+1153721|Al|Ga Sc
+1153768|Coal|
+1153769|Coal|
+1153792|Mo|Re
+1153797|Pb|Ag Bi
+1153831|Au|
+1153939|Cu Mo|Ag Au Re
+1153987|Ag Pb Zn|Bi Cd Ga In Tl
+1154016|Coal|
+1154019|Coal|
+1154020|Coal|
+1154121|Coal|
+1154122|Coal|
+1154589|Au Cu|Ag Mo Re
+1154615|Coal|
+1154620|Gas Oil|
+1154621|Gas Oil|
+1154629|Gas Oil|
+1154633|Gas|
+1154634|Gas Oil|
+1154637|Gas Oil|
+1154642|Gas|
+1154643|Gas Oil|
+1154644|Oil|
+1154646|Gas Oil|
+1154647|Oil|
+1154661|Coal|
+1154665|Oil|
+1154667|Oil|
+1154668|Oil|
+1154671|Gas Oil|
+1154673|Oil|
+1154674|Oil|
+1154675|Oil|
+1154676|Oil|
+1154677|Oil|
+1154678|Oil|
+1154679|Oil|
+1154680|Gas Oil|
+1154682|Gas Oil|
+1154687|Oil|
+1154738|Au Pd Pt|
+1155197|Fe|
+1155208|Gas Oil|
+1155276|Gas Oil|
+1155281|K|Rb
+1155329|Fe|
+1155340|Gas|
+1155391|Na|
+1155425|Na|
+1155531|Pb|Ag Bi
+1155590|W|
+1155602|Ag Au Pb|Bi
+1155619|Cu|Ag Au Mo Re
+1155628|Cu|Ag Au Mo Re
+1155636|Coal|
+1155637|Coal|
+1155679|Coal|
+1155746|Coal|
+1155747|Cd Fe Zn|Ga In Tl
+1155748|Coal|
+1155796|Au|
+1156339|Mg|
+1156345|Coal|
+1156357|Gas Oil|
+1156358|Gas Oil|
+1156370|Gas|
+1156374|Oil|
+1156394|Oil|
+1156396|Oil|
+1156397|Oil|
+1156398|Oil|
+1156399|Oil|
+1156400|Oil|
+1156401|Oil|
+1156402|Oil|
+1156403|Gas Oil|
+1156404|Oil|
+1156405|Gas Oil|
+1156406|Gas Oil|
+1156407|Oil|
+1156408|Oil|
+1156409|Oil|
+1156413|Oil|
+1156924|Fe|
+1156983|Coal|
+1157063|Gas|
+1157066|Gas|
+1157067|Gas|
+1157068|Gas|
+1157071|Gas|
+1157245|Ba|Sr
+1157287|Au|
+1157294|Ta|
+1157342|REE Ta Zr|Ce Dy Er Eu Gd Hf Ho La Lu Nd Pr Sm Tb Tm Y Yb
+1157411|Au|
+1157459|Cu Mo|Ag Au Re
+1157460|Coal|
+1157461|Coal|
+1157470|Coal|
+1157471|Coal|
+1157478|Coal|
+1157509|Coal|
+1157528|Cu|Ag Au Mo Re
+1158027|Ca|
+1158067|Ag Pb Zn|Bi Cd Ga In Tl
+1158072|Coal|
+1158073|Coal|
+1158074|Coal Gas Oil|
+1158075|Coal|
+1158081|Gas Oil|
+1158085|Gas Oil|
+1158086|Gas Oil|
+1158087|Gas Oil|
+1158089|Gas Oil|
+1158094|Gas|
+1158103|Oil|
+1158121|Oil|
+1158126|Oil|
+1158127|Oil|
+1158128|Oil|
+1158129|Oil|
+1158130|Oil|
+1158131|Oil|
+1158132|Oil|
+1158133|Oil|
+1158134|Oil|
+1158135|Oil|
+1158136|Oil|
+1158137|Oil|
+1158138|Gas Oil|
+1158251|Ag Cu Zn|Au Cd Ga In Mo Re Tl
+1158711|Coal|
+1158712|Coal|
+1158717|Gas Oil|
+1158726|Gas Oil|
+1158727|Gas Oil|
+1158728|Gas Oil|
+1158729|Oil|
+1158733|Gas|
+1158791|Gas|
+1158793|Gas|
+1158913|Fe|
+1158972|Coal|
+1158973|Coal|
+1158974|Coal|
+1158977|Coal|
+1159014|Au|
+1159028|Pb|Ag Bi
+1159029|Pb|Ag Bi
+1159104|Coal|
+1159137|Fe|
+1159139|Fe|
+1159175|Cu Mo|Ag Au Re
+1159306|Coal|
+1159749|Coal|
+1159800|Coal|
+1159801|Coal|
+1159806|Gas Oil|
+1159811|Gas Oil|
+1159813|Gas Oil|
+1159815|Gas Oil|
+1159816|Gas Oil|
+1159830|Gas Oil|
+1159831|Oil|
+1159835|Gas|
+1159857|Gas Oil|
+1159858|Oil|
+1159859|Oil|
+1159860|Oil|
+1159861|Oil|
+1159867|Oil|
+1159996|Fe Ti V|Sc
+1160440|Coal|
+1160441|Coal Gas|
+1160442|Gas|
+1160443|Coal|
+1160449|Gas|
+1160452|Gas|
+1160459|Gas|
+1160460|Gas|
+1160461|Gas|
+1160517|Gas|
+1160518|Gas|
+1160519|Gas|
+1160609|Na|
+1160643|Ti|Sc V
+1160700|Coal|
+1160701|Coal|
+1160702|Coal|
+1160756|Cu|Ag Au Mo Re
+1160782|Ag|
+1160788|Coal|
+1160818|Li|Be Cs Rb Ta
+1160830|V|
+1160973|Coal|
+1161528|Coal|
+1161530|Gas|
+1161535|Gas Oil|
+1161538|Gas Oil|
+1161541|Gas Oil|
+1161543|Gas Oil|
+1161544|Gas Oil|
+1161550|Gas Oil|
+1161553|Gas|
+1161555|Gas|
+1161556|Gas|
+1161558|Oil|
+1161559|Gas Oil|
+1161560|Oil|
+1161563|Gas|
+1161582|Oil|
+1161583|Oil|
+1161591|Oil|
+1161594|Gas Oil|
+1162052|Sn|In Nb Ta
+1162141|Sn|In Nb Ta
+1162168|Coal|
+1162169|Coal|
+1162170|Coal|
+1162171|Coal|
+1162172|Coal|
+1162173|Coal|
+1162178|Gas Oil|
+1162179|Gas|
+1162184|Gas|
+1162185|Gas Oil|
+1162186|Gas|
+1162188|Gas|
+1162189|Gas|
+1162191|Gas|
+1162195|Coal|
+1162247|Gas|
+1162363|Cr|
+1162430|Au|
+1162458|Coal|
+1162475|Pb|Ag Bi
+1162498|Hg|
+1162646|Coal|
+1162651|Coal|
+1162683|Ag Au Coal Cu Mo|Re
+1162684|Coal|
+1162688|Au|
+1162691|Coal|
+1163262|Gas Oil|
+1163265|Gas Oil|
+1163267|Gas Oil|
+1163270|Gas Oil|
+1163272|Gas Oil|
+1163281|Gas|
+1163282|Gas|
+1163284|Gas|
+1163286|Oil|
+1163287|Gas Oil|
+1163288|Gas Oil|
+1163289|Oil|
+1163317|Oil|
+1163319|Oil|
+1163322|Oil|
+1163354|Li Rb Ta|Be Cs
+1163782|Sn|In Nb Ta
+1163783|Sn|In Nb Ta
+1163868|Coal|
+1163872|Coal|
+1163897|Coal|
+1163898|Coal Pb|Ag Bi
+1163899|Coal|
+1163900|Coal|
+1163912|Gas Oil|
+1163915|Gas|
+1163916|Gas Oil|
+1163917|Gas|
+1163923|Coal|
+1163924|Coal|
+1163968|Gas|
+1163969|Gas|
+1164088|Cr|
+1164127|Al|Ga Sc
+1164160|Coal|
+1164207|Pb|Ag Bi
+1164208|Pb|Ag Bi
+1164255|Na|
+1164280|Ta|
+1164285|Al|Ga Sc
+1164311|Coal|
+1164424|Coal|
+1164955|Cu Mo|Ag Au Re
+1164989|Gas Oil|
+1164994|Gas Oil|
+1164995|Gas Oil|
+1164996|Gas Oil|
+1164997|Gas Oil|
+1164999|Gas Oil|
+1165004|Gas Oil|
+1165009|Gas|
+1165010|Oil|
+1165012|Gas|
+1165016|Oil|
+1165017|Oil|
+1165031|K Na|Rb
+1165048|K Na|Rb
+1165049|K Na|Rb
+1165078|Cs Li Rb Ta|Be
+1165231|Fe Ti|Sc V
+1165239|Fe Ti Zr|Hf Sc V
+1165517|W|
+1165568|Pb|Ag Bi
+1165601|Coal|
+1165602|Coal|
+1165645|Gas|
+1165700|Gas|
+1165814|Ni|Co Pd Pt
+1165815|Cr|
+1165819|Cu|Ag Au Mo Re
+1165820|Cu|Ag Au Mo Re
+1165828|Ni|Co Pd Pt
+1165929|Zn|Cd Ga In Tl
+1165999|Al|Ga Sc
+1166013|Al|Ga Sc
+1166050|Coal|
+1166063|Coal|
+1166093|Sn W|In Nb Ta
+1166094|Coal|
+1166188|Cu|Ag Au Mo Re
+1166650|Au Cu Mo|Ag Re
+1166674|Au|
+1166708|Mg|
+1166713|Gas Oil|
+1166715|Gas Oil|
+1166717|Gas Oil|
+1166719|Gas Oil|
+1166721|Gas Oil|
+1166722|Gas Oil|
+1166724|Gas Oil|
+1166728|Gas Oil|
+1166730|Gas Oil|
+1166738|Gas|
+1166740|Gas|
+1166742|Gas|
+1166743|Gas|
+1166774|K Na|Rb
+1167206|Gas Oil|
+1167208|Gas Oil|
+1167252|Gas Oil|
+1167253|Gas Oil|
+1167292|Pb|Ag Bi
+1167329|Sn|In Nb Ta
+1167379|Coal|
+1167480|Oil|
+1167560|Ti|Sc V
+1167665|Pb|Ag Bi
+1167744|Mn|
+1167805|Coal|
+1167875|Au|
+1167960|Gas Oil|
+1168441|Gas Oil|
+1168442|Gas Oil|
+1168448|Gas Oil|
+1168449|Gas Oil|
+1168450|Gas Oil|
+1168455|Gas Oil|
+1168460|Gas Oil|
+1168462|Gas|
+1168467|Gas|
+1168470|Gas|
+1168471|Gas|
+1168472|Gas|
+1168634|Ag Au Cu|Mo Re
+1168987|Gas Oil|
+1168988|Gas Oil|
+1169022|Coal|
+1169023|Coal|
+1169063|Coal|
+1169345|Coal|
+1169384|Zn|Cd Ga In Tl
+1169388|Fe|
+1169396|Fe|
+1169424|Cu|Ag Au Mo Re
+1169472|Mn|
+1169553|W|
+1169686|Gas Oil|
+1170131|Au Cu Mo|Ag Re
+1170168|Gas|
+1170169|Gas Oil|
+1170174|Gas Oil|
+1170176|Gas Oil|
+1170178|Gas Oil|
+1170180|Gas Oil|
+1170181|Gas Oil|
+1170183|Gas Oil|
+1170191|Oil|
+1170193|Gas|
+1170198|Oil|
+1170199|Gas Oil|
+1170201|Gas Oil|
+1170269|Au|
+1170680|Gas Oil|
+1170713|Gas Oil|
+1170715|Gas Oil|
+1170717|Gas Oil|
+1170718|Gas Oil|
+1170750|Coal|
+1170753|Na|
+1170759|Zn|Cd Ga In Tl
+1170769|Gas Oil|
+1170778|Coal|
+1170779|Coal|
+1170812|Coal|
+1170828|Gas|
+1171016|Cu|Ag Au Mo Re
+1171113|Au|
+1171114|Zn|Cd Ga In Tl
+1171115|Pb|Ag Bi
+1171240|Coal|
+1171244|W|
+1171270|Cu|Ag Au Mo Re
+1171284|Mo|Re
+1171357|Coal|
+1171358|Coal|
+1171854|Au Cu|Ag Mo Re
+1171896|Gas|
+1171899|Gas Oil|
+1171900|Gas Oil|
+1171907|Gas Oil|
+1171912|Gas Oil|
+1171914|Gas Oil|
+1171917|Gas Oil|
+1171918|Gas Oil|
+1171920|Oil|
+1171921|Gas Oil|
+1171922|Oil|
+1171923|Gas|
+1171924|Oil|
+1172140|Fe Ti V|Sc
+1172448|Gas Oil|
+1172518|Coal|
+1172540|Coal|
+1172556|Gas|
+1172558|Coal|
+1172767|Al|Ga Sc
+1172811|Coal|
+1172815|Ti|Sc V
+1172841|Pb Zn|Ag Bi Cd Ga In Tl
+1172871|Fe|
+1172889|Coal|
+1172899|Coal|
+1172959|Coal|
+1173001|W|
+1173138|Gas Oil|
+1173621|Gas|
+1173623|Gas|
+1173628|Gas Oil|
+1173629|Gas Oil|
+1173630|Gas Oil|
+1173631|Gas Oil|
+1173633|Gas Oil|
+1173635|Gas Oil|
+1173636|Gas Oil|
+1173637|Gas Oil|
+1173638|Coal|
+1173639|Gas Oil|
+1173640|Gas Oil|
+1173644|Gas Oil|
+1173648|Gas Oil|
+1173649|Gas Oil|
+1173650|Gas Oil|
+1173651|Gas Oil|
+1173652|Gas Oil|
+1173653|Oil|
+1174112|Gas Oil|
+1174160|Coal|
+1174200|Gas Oil|
+1174207|Na|
+1174209|Coal|
+1174224|Zn|Cd Ga In Tl
+1174231|Coal|
+1174244|Coal|
+1174252|Cu|Ag Au Mo Re
+1174253|Gas|
+1174254|Gas|
+1174255|Gas|
+1174256|Gas|
+1174258|Cu Gas Oil|Ag Au Mo Re
+1174259|Gas|
+1174260|Gas|
+1174261|Gas|
+1174268|Cu|Ag Au Mo Re
+1174426|Gas Oil|
+1174427|Gas Oil|
+1174428|Gas Oil|
+1174429|Gas Oil|
+1174441|Gas Oil|
+1174456|Cu|Ag Au Mo Re
+1174537|Coal|
+1174539|Au|
+1174543|Ti|Sc V
+1174566|Cu Zn|Ag Au Cd Ga In Mo Re Tl
+1174573|Fe|
+1174626|Coal|
+1174627|Coal|
+1174630|Coal|
+1174718|Coal|
+1174735|Au|
+1175350|Gas|
+1175352|Gas Oil|
+1175354|Gas Oil|
+1175355|Gas Oil|
+1175357|Gas Oil|
+1175358|Gas Oil|
+1175360|Gas Oil|
+1175362|Gas Oil|
+1175363|Gas Oil|
+1175364|Gas Oil|
+1175365|Gas Oil|
+1175367|Gas Oil|
+1175368|Gas Oil|
+1175375|Gas Oil|
+1175376|Gas Oil|
+1175377|Oil|
+1175378|Gas Oil|
+1175379|Gas Oil|
+1175381|Oil|
+1175382|Gas Oil|
+1175399|K|Rb
+1175869|Gas Oil|
+1175884|Coal|
+1175885|Coal|
+1175886|Coal|
+1175887|Coal|
+1175888|Coal|
+1175925|Gas Oil|
+1175938|Coal|
+1175953|Cu|Ag Au Mo Re
+1175973|Coal|
+1175974|Coal|
+1175981|Gas|
+1175982|Gas|
+1175983|Gas|
+1175987|Coal|
+1175989|Gas|
+1176157|Oil|
+1176158|Oil|
+1176172|Cu|Ag Au Mo Re
+1176177|Cu|Ag Au Mo Re
+1176195|Ni|Co Pd Pt
+1176248|Au|
+1176257|Coal|
+1176260|Cu|Ag Au Mo Re
+1176266|Coal|
+1176597|Gas|
+1177076|Gas|
+1177080|Gas Oil|
+1177082|Gas Oil|
+1177084|Gas Oil|
+1177085|Gas Oil|
+1177086|Gas Oil|
+1177087|Gas Oil|
+1177088|Gas Oil|
+1177089|Gas Oil|
+1177090|Gas Oil|
+1177092|Gas Oil|
+1177104|Oil|
+1177105|Gas Oil|
+1177106|Oil|
+1177107|Oil|
+1177116|K|Rb
+1177122|K Na|Rb
+1177651|Gas Oil|
+1177652|Gas Oil|
+1177653|Gas Oil|
+1177679|K|Rb
+1177681|Fe Na|
+1177686|Ca|
+1177703|Gas Oil|
+1177706|Gas Oil|
+1177710|Gas|
+1177711|Gas Oil|
+1177716|Gas|
+1177725|Gas|
+1177771|Na|
+1177879|Oil|
+1177897|Cu|Ag Au Mo Re
+1177923|REE Zr|Ce Dy Er Eu Gd Hf Ho La Lu Nd Pr Sm Tb Tm Y Yb
+1178047|Au|
+1178806|Gas|
+1178808|Gas Oil|
+1178809|Coal|
+1178811|Gas Oil|
+1178812|Gas Oil|
+1178813|Gas Oil|
+1178816|Gas Oil|
+1178818|Gas Oil|
+1178819|Gas Oil|
+1178821|Gas Oil|
+1178827|Gas Oil|
+1178832|Oil|
+1178833|Gas Oil|
+1178835|Oil|
+1179355|Fe|
+1179378|Gas|
+1179379|Gas Oil|
+1179380|Gas Oil|
+1179381|Gas Oil|
+1179392|Na|
+1179397|Coal|
+1179407|Gas|
+1179413|Coal|
+1179434|Gas Oil|
+1179436|Gas|
+1179437|Gas|
+1179438|Gas|
+1179442|Gas|
+1179443|Gas|
+1179445|Gas|
+1179449|Coal|
+1179451|Na|
+1179609|Gas Oil|
+1179615|Gas Oil|
+1179641|Cu|Ag Au Mo Re
+1179660|Al|Ga Sc
+1179902|Au|
+1180534|Gas Oil|
+1180536|Coal|
+1180538|Gas Oil|
+1180540|Gas Oil|
+1180542|Gas Oil|
+1180543|Gas Oil|
+1180544|Gas Oil|
+1180546|Gas Oil|
+1180547|Gas Oil|
+1180548|Gas Oil|
+1180549|Coal|
+1180559|Gas Oil|
+1180560|Oil|
+1180561|Oil|
+1180562|Oil|
+1181103|Gas Oil|
+1181104|Gas Oil|
+1181108|Gas Oil|
+1181120|Gas|
+1181121|Gas Oil|
+1181161|Coal|
+1181164|Gas|
+1181165|Gas|
+1181167|Gas|
+1181174|Coal|
+1181175|Coal|
+1181257|Fe|
+1181335|Gas|
+1181357|Coal|
+1181433|Au|
+1181507|Fe|
+1181519|Fe|
+1181642|Au|
+1181776|Gas Oil|
+1181845|Au|
+1182229|Au Cu Mo|Ag Re
+1182259|Gas Oil|
+1182264|Gas Oil|
+1182267|Gas Oil|
+1182268|Gas Oil|
+1182269|Gas Oil|
+1182271|Gas Oil|
+1182272|Gas Oil|
+1182273|Gas Oil|
+1182275|Gas Oil|
+1182277|Gas Oil|
+1182280|Gas Oil|
+1182281|Gas Oil|
+1182285|Gas Oil|
+1182287|Gas Oil|
+1182289|Gas Oil|
+1182290|Oil|
+1182382|Au|
+1182778|Zn|Cd Ga In Tl
+1182822|Na|
+1182834|Gas|
+1182839|Gas Oil|
+1182840|Gas Oil|
+1182844|Gas|
+1182846|Gas Oil|
+1182847|Gas Oil|
+1182848|Gas Oil|
+1182849|Gas Oil|
+1182850|Gas Oil|
+1182851|Gas Oil|
+1182857|Gas|
+1182858|Gas Oil|
+1182859|Gas|
+1182860|Gas|
+1182865|K|Rb
+1182867|Gas Oil|
+1182886|Gas Oil|
+1182892|Gas Oil|
+1182894|Gas|
+1182956|Na|
+1183065|Oil|
+1183071|Oil|
+1183080|Cu|Ag Au Mo Re
+1183097|Cu|Ag Au Mo Re
+1183110|Mo|Re
+1183116|Fe|
+1183167|Au|
+1183199|Na|
+1183236|Fe|
+1183306|Mg|
+1183400|Au|
+1183420|Coal|
+1183462|W|
+1183504|Gas Oil|
+1183506|Gas Oil|
+1183984|Gas|
+1183985|Gas Oil|
+1183986|Gas Oil|
+1183997|Gas Oil|
+1184000|Gas Oil|
+1184001|Gas Oil|
+1184004|Gas Oil|
+1184007|Gas Oil|
+1184012|Gas Oil|
+1184013|Gas Oil|
+1184015|Gas Oil|
+1184016|Oil|
+1184017|Oil|
+1184018|Oil|
+1184019|Oil|
+1184220|Fe|
+1184504|Zn|Cd Ga In Tl
+1184539|Gas Oil|
+1184560|Gas Oil|
+1184561|Gas Oil|
+1184563|Gas Oil|
+1184564|Gas Oil|
+1184573|Gas Oil|
+1184574|Na|
+1184575|Gas Oil|
+1184579|Gas|
+1184581|Gas|
+1184582|Gas|
+1184583|Gas|
+1184586|Gas|
+1184589|Gas|
+1184591|Gas|
+1184596|Gas|
+1184614|Gas Oil|
+1184615|Gas Oil|
+1184616|Gas Oil|
+1184619|Gas Oil|
+1184620|Gas Oil|
+1184789|Oil|
+1184798|Oil|
+1184845|Al|Ga Sc
+1184854|Al|Ga Sc
+1184874|Zr|Hf
+1184900|Na|
+1184958|Coal|
+1185045|W|
+1185106|Mo|Re
+1185162|Au|
+1185176|Fe|
+1185180|Coal|
+1185303|Au|
+1185709|Coal|
+1185710|Gas|
+1185711|Coal Gas Oil|
+1185713|Gas Oil|
+1185714|Gas Oil|
+1185716|Gas Oil|
+1185720|Gas Oil|
+1185724|Gas Oil|
+1185725|Gas Oil|
+1185733|Gas Oil|
+1185737|Gas Oil|
+1185743|Gas Oil|
+1185744|Oil|
+1185745|Oil|
+1185746|Oil|
+1185747|Gas Oil|
+1185748|Oil|
+1185750|Oil|
+1185751|Oil|
+1185752|Gas Oil|
+1185950|Fe|
+1186264|Ca|
+1186267|Gas Oil|
+1186280|Gas Oil|
+1186281|Gas Oil|
+1186282|Gas Oil|
+1186283|Gas Oil|
+1186285|Gas Oil|
+1186286|Gas Oil|
+1186289|Gas|
+1186291|Gas Oil|
+1186302|Gas|
+1186304|Gas Oil|
+1186305|Gas Oil|
+1186306|Gas Oil|
+1186311|Gas|
+1186312|Gas|
+1186313|Gas|
+1186314|Gas|
+1186316|Gas|
+1186317|Gas|
+1186318|Gas|
+1186321|Gas|
+1186404|Na|
+1186418|Fe|
+1186523|Gas|
+1186548|Cu|Ag Au Mo Re
+1186691|Fe|
+1186723|Cu|Ag Au Mo Re
+1186736|Cu|Ag Au Mo Re
+1186763|Coal|
+1186859|Coal|
+1186903|Au|
+1186909|Au|
+1186962|Gas Oil|
+1186967|Oil|
+1187437|Coal|
+1187438|Gas Oil|
+1187439|Gas Oil|
+1187442|Gas Oil|
+1187451|Coal|
+1187452|Gas Oil|
+1187453|Gas Oil|
+1187457|Gas Oil|
+1187460|Coal|
+1187468|Gas Oil|
+1187470|Gas Oil|
+1187471|Oil|
+1187472|Oil|
+1187473|Oil|
+1187474|Gas Oil|
+1187475|Oil|
+1187476|Oil|
+1187477|Oil|
+1187960|Gas Oil|
+1187993|Coal|
+1187994|Coal Gas Oil|
+1187995|Gas Oil|
+1187997|Gas Oil|
+1188005|Gas Oil|
+1188011|Gas Oil|
+1188013|Gas Oil|
+1188017|Gas Oil|
+1188018|Gas Oil|
+1188019|Gas Oil|
+1188020|Gas Oil|
+1188023|Gas Oil|
+1188024|Gas|
+1188028|Gas Oil|
+1188029|Gas Oil|
+1188030|Gas Oil|
+1188031|Gas Oil|
+1188032|Gas Oil|
+1188033|Na|
+1188044|Gas|
+1188080|Ca|
+1188290|Cu|Ag Au Mo Re
+1188302|Fe|
+1188326|Sn|In Nb Ta
+1188428|Fe|
+1188438|Coal|
+1188493|Coal|
+1188637|Au|
+1188687|Gas Oil|
+1189163|Gas|
+1189165|Coal Gas Oil|
+1189166|Gas Oil|
+1189167|Gas Oil|
+1189169|Gas Oil|
+1189171|Gas Oil|
+1189175|Gas Oil|
+1189177|Coal Gas Oil|
+1189178|Gas Oil|
+1189181|Gas Oil|
+1189182|Gas Oil|
+1189187|Gas Oil|
+1189190|Gas Oil|
+1189193|Gas Oil|
+1189194|Gas Oil|
+1189196|Gas Oil|
+1189197|Gas Oil|
+1189200|Oil|
+1189201|Gas Oil|
+1189202|Gas Oil|
+1189203|Gas Oil|
+1189204|Oil|
+1189205|Oil|
+1189711|Gas Oil|
+1189725|Gas Oil|
+1189726|Gas Oil|
+1189728|Gas Oil|
+1189734|Gas Oil|
+1189736|Gas Oil|
+1189737|Gas Oil|
+1189740|Gas Oil|
+1189741|Gas Oil|
+1189744|Gas Oil|
+1189747|Gas Oil|
+1189748|Gas Oil|
+1189749|Gas Oil|
+1189750|Gas Oil|
+1189751|Gas Oil|
+1189756|Gas Oil|
+1189757|Gas Oil|
+1189758|Gas Oil|
+1189759|Gas Oil|
+1189762|Gas|
+1189982|Oil|
+1189992|Cu|Ag Au Mo Re
+1190012|Fe|
+1190014|W|
+1190030|Fe|
+1190060|Au|
+1190062|Sn|In Nb Ta
+1190146|Coal|
+1190147|Coal|
+1190148|Coal|
+1190165|Coal|
+1190166|Coal|
+1190179|Fe|
+1190192|Cu|Ag Au Mo Re
+1190246|Cu|Ag Au Mo Re
+1190330|Au|
+1190334|Au|
+1190335|Au|
+1190402|Al|Ga Sc
+1190415|Gas Oil|
+1190890|Gas Oil|
+1190897|Gas Oil|
+1190899|Gas Oil|
+1190900|Gas Oil|
+1190901|Gas Oil|
+1190905|Gas Oil|
+1190909|Gas Oil|
+1190910|Gas Oil|
+1190912|Gas Oil|
+1190915|Gas Oil|
+1190919|Gas Oil|
+1190922|Gas Oil|
+1190923|Gas Oil|
+1190924|Oil|
+1190926|Gas Oil|
+1190927|Gas Oil|
+1190928|Gas|
+1190929|Gas|
+1190930|Oil|
+1190932|Oil|
+1191423|Zn|Cd Ga In Tl
+1191438|Gas Oil|
+1191439|Gas Oil|
+1191440|Gas Oil|
+1191449|Coal|
+1191450|Coal|
+1191452|Fe Gas Oil|
+1191459|Gas Oil|
+1191461|Gas Oil|
+1191463|Gas Oil|
+1191466|Gas Oil|
+1191468|Gas Oil|
+1191469|Gas Oil|
+1191470|Gas Oil|
+1191471|Gas Oil|
+1191472|Gas Oil|
+1191474|Gas Oil|
+1191475|Gas Oil|
+1191477|Gas|
+1191478|Gas Oil|
+1191479|Gas Oil|
+1191480|Gas Oil|
+1191486|Gas Oil|
+1191753|Mo|Re
+1191872|Coal|
+1191873|Coal|
+1191875|Coal|
+1191876|Coal|
+1191877|Coal|
+1191878|Coal|
+1191892|Coal|
+1191893|Coal|
+1191894|Coal|
+1191920|Cu|Ag Au Mo Re
+1191947|Na|
+1191964|Gas|
+1191974|Cu|Ag Au Mo Re
+1192055|Au|
+1192098|Fe|
+1192612|Coal|
+1192614|Gas|
+1192615|Gas Oil|
+1192619|Gas Oil|
+1192621|Gas Oil|
+1192623|Gas|
+1192624|Gas Oil|
+1192626|Gas Oil|
+1192627|Gas Oil|
+1192630|Gas Oil|
+1192631|Gas Oil|
+1192633|Gas Oil|
+1192634|Gas Oil|
+1192637|Gas Oil|
+1192638|Gas Oil|
+1192639|Gas Oil|
+1192641|Gas Oil|
+1192644|Gas Oil|
+1192645|Gas Oil|
+1192646|Gas Oil|
+1192648|Gas|
+1192652|Gas Oil|
+1192653|Gas Oil|
+1192655|Oil|
+1192656|Oil|
+1192657|Gas|
+1192660|Gas|
+1193166|Gas Oil|
+1193186|Gas Oil|
+1193187|Gas Oil|
+1193190|Gas Oil|
+1193197|Gas Oil|
+1193198|Gas Oil|
+1193200|Gas Oil|
+1193201|Gas Oil|
+1193203|Gas Oil|
+1193204|Gas Oil|
+1193205|Gas Oil|
+1193253|Gas Oil|
+1193255|Gas Oil|
+1193256|Gas Oil|
+1193259|Gas Oil|
+1193260|Gas|
+1193447|Cu|Ag Au Mo Re
+1193490|Fe|
+1193600|Coal|
+1193603|Coal|
+1193604|Coal|
+1193607|Coal|
+1193621|Coal|
+1193772|Au|
+1193808|Au|
+1194311|Mo|Re
+1194339|Gas|
+1194340|Coal|
+1194344|Gas Oil|
+1194346|Gas Oil|
+1194347|Gas Oil|
+1194348|Gas Oil|
+1194354|Gas Oil|
+1194357|Gas Oil|
+1194358|Gas Oil|
+1194363|Gas Oil|
+1194372|Gas Oil|
+1194376|Gas Oil|
+1194379|Oil|
+1194384|Gas|
+1194386|Gas|
+1194856|Gas|
+1194893|Gas Oil|
+1194894|Gas Oil|
+1194898|Gas Oil|
+1194913|Gas Oil|
+1194914|Gas Oil|
+1194916|Gas Oil|
+1194921|Gas Oil|
+1194925|Gas Oil|
+1194927|Gas Oil|
+1194930|Gas|
+1194933|Gas|
+1194936|Gas Oil|
+1194937|Gas Oil|
+1194953|Gas Oil|
+1194980|Gas Oil|
+1194983|Gas Oil|
+1194986|Gas|
+1194988|Gas|
+1195171|Cu|Ag Au Mo Re
+1195172|Cu|Ag Au Mo Re
+1195196|Cu|Ag Au Mo Re
+1195326|Coal|
+1195327|Coal|
+1195329|Coal|
+1195330|Coal|
+1195331|Coal|
+1195332|Coal|
+1195335|Fe|
+1195341|Cu|Ag Au Mo Re
+1195344|Mo|Re
+1195355|Fe|
+1195382|Cu|Ag Au Mo Re
+1196034|Ag Au Cu|Mo Re
+1196067|Gas|
+1196072|Gas Oil|
+1196076|Gas Oil|
+1196077|Gas Oil|
+1196079|Gas Oil|
+1196080|Gas Oil|
+1196081|Gas Oil|
+1196084|Gas Oil|
+1196085|Gas Oil|
+1196093|Gas Oil|
+1196101|Gas Oil|
+1196108|Gas Oil|
+1196109|Gas Oil|
+1196110|Gas|
+1196113|Gas|
+1196114|Gas|
+1196587|Gas Oil|
+1196588|Gas|
+1196636|Gas Oil|
+1196645|Gas Oil|
+1196646|Gas Oil|
+1196648|Gas Oil|
+1196651|Gas Oil|
+1196652|Gas Oil|
+1196666|Gas Oil|
+1196924|Cu|Ag Au Mo Re
+1197052|Pb|Ag Bi
+1197053|Coal|
+1197054|Coal|
+1197055|Coal|
+1197056|Coal|
+1197057|Coal|
+1197058|Coal|
+1197059|Coal|
+1197087|Fe|
+1197116|Al|Ga Sc
+1197228|Zn|Cd Ga In Tl
+1197237|Au|
+1197326|Cu|Ag Au Mo Re
+1197793|Gas Oil|
+1197796|Gas Oil|
+1197799|Gas Oil|
+1197802|Gas Oil|
+1197804|Gas Oil|
+1197805|Gas Oil|
+1197807|Gas Oil|
+1197809|Gas Oil|
+1197810|Gas Oil|
+1197812|Gas Oil|
+1197813|Gas Oil|
+1197820|Gas Oil|
+1197821|Gas Oil|
+1197824|Gas Oil|
+1197827|Gas Oil|
+1197830|Gas Oil|
+1197833|Gas|
+1197836|Oil|
+1197837|Oil|
+1197841|Gas|
+1198350|Coal|
+1198363|K|Rb
+1198378|Gas Oil|
+1198381|Gas Oil|
+1198621|Cu|Ag Au Mo Re
+1198622|Oil|
+1198624|Oil|
+1198768|Coal|
+1198777|Pb|Ag Bi
+1198781|Coal|
+1198782|Coal|
+1198784|Coal|
+1198848|Coal|
+1198851|Coal|
+1198901|Cu|Ag Au Mo Re
+1199485|Coal|
+1199517|Gas|
+1199518|Gas|
+1199520|Gas|
+1199523|Gas Oil|
+1199528|Gas Oil|
+1199531|Gas Oil|
+1199539|Gas Oil|
+1199549|Gas Oil|
+1199550|Gas Oil|
+1199553|Gas|
+1199554|Gas|
+1199565|Gas Oil|
+1199567|Oil|
+1199569|Gas|
+1199607|Ag Au Cu Zn|Cd Ga In Mo Re Tl
+1200090|Gas Oil|
+1200098|Gas Oil|
+1200196|Gas Oil|
+1200197|Gas Oil|
+1200198|Gas Oil|
+1200342|Gas Oil|
+1200343|Oil|
+1200352|Oil|
+1200383|Cu|Ag Au Mo Re
+1200497|Coal|
+1200509|Coal|
+1200510|Coal|
+1200704|Au|
+1201242|Coal Gas|
+1201243|Coal|
+1201244|Gas|
+1201246|Gas|
+1201251|Gas Oil|
+1201260|Gas Oil|
+1201263|Gas Oil|
+1201265|Gas Oil|
+1201269|Gas Oil|
+1201279|Gas Oil|
+1201283|Gas|
+1201286|Gas|
+1201298|Gas|
+1201316|K Na|Rb
+1201555|Gas Oil|
+1201812|Coal|
+1201815|Coal|
+1201816|Coal|
+1201827|Gas Oil|
+1201845|Gas Oil|
+1201846|Gas Oil|
+1202071|Oil|
+1202077|Oil|
+1202118|Coal|
+1202234|Coal|
+1202380|Cu|Ag Au Mo Re
+1202420|Au|
+1202452|Au|
+1202956|Au Cu|Ag Mo Re
+1202968|Coal Gas|
+1202970|Coal Gas|
+1202971|Coal|
+1202972|Coal|
+1202975|Gas Oil|
+1202984|Gas Oil|
+1202987|Gas Oil|
+1202991|Gas Oil|
+1202992|Gas Oil|
+1203002|Gas Oil|
+1203009|Gas|
+1203011|Gas|
+1203021|Gas Oil|
+1203537|Coal|
+1203543|Coal|
+1203544|Coal|
+1203570|Gas|
+1203637|Gas|
+1203799|Oil|
+1203845|Cu|Ag Au Mo Re
+1204653|Mo|Re
+1204694|Gas|
+1204695|Coal Gas|
+1204696|Gas|
+1204701|Gas|
+1204703|Gas|
+1204704|Gas Oil|
+1204706|Gas Oil|
+1204709|Gas Oil|
+1204711|Gas Oil|
+1204713|Gas Oil|
+1204727|Gas Oil|
+1204733|Oil|
+1204734|Oil|
+1204740|Gas|
+1204747|Gas|
+1205259|Coal|
+1205260|Coal|
+1205271|Coal|
+1205297|Gas|
+1205298|Gas|
+1205299|Gas|
+1205302|Gas Oil|
+1205366|Gas Oil|
+1205369|Gas Oil|
+1205378|Oil|
+1205695|Coal|
+1205733|Coal|
+1205789|Gas|
+1206030|Gas Oil|
+1206420|Coal|
+1206421|Coal Gas|
+1206423|Gas|
+1206429|Gas Oil|
+1206431|Gas Oil|
+1206436|Gas Oil|
+1206437|Gas Oil|
+1206445|Gas Oil|
+1206447|Gas Oil|
+1206450|Gas Oil|
+1206460|Oil|
+1206461|Gas Oil|
+1206462|Oil|
+1206466|Gas|
+1206469|Gas|
+1206474|Oil|
+1206475|Oil|
+1206476|Gas Oil|
+1206731|Gas Oil|
+1206987|Coal|
+1206988|Coal|
+1206989|Coal|
+1207029|Gas Oil|
+1207031|Gas Oil|
+1207032|Gas Oil|
+1207033|Gas Oil|
+1207093|Gas|
+1207104|Gas|
+1207262|Cu|Ag Au Mo Re
+1207421|Coal|
+1207422|Coal|
+1207447|Coal|
+1207506|Cu|Ag Au Mo Re
+1207653|Ti|Sc V
+1207766|Au|
+1208146|Coal|
+1208155|Gas Oil|
+1208158|Gas Oil|
+1208159|Gas Oil|
+1208160|Gas Oil|
+1208163|Gas Oil|
+1208166|Gas Oil|
+1208169|Gas Oil|
+1208170|Gas Oil|
+1208172|Gas Oil|
+1208174|Gas Oil|
+1208179|Gas Oil|
+1208180|Gas Oil|
+1208184|Gas Oil|
+1208195|Gas|
+1208200|Oil|
+1208201|Gas|
+1208204|Gas Oil|
+1208205|Gas|
+1208265|Cu Ni Pd Pt|Ag Au Co Mo Re
+1208266|Cu Ni Pd Pt|Ag Au Co Mo Re
+1208754|Gas Oil|
+1208757|Gas Oil|
+1208758|Gas Oil|
+1208759|Gas Oil|
+1208821|Gas|
+1209148|Coal|
+1209149|Coal|
+1209163|Coal Fe|
+1209170|Coal|
+1209190|Coal|
+1209193|Coal|
+1209335|Au|
+1209509|Au|
+1209840|Coal|
+1209877|Coal|
+1209883|Gas Oil|
+1209884|Gas Oil|
+1209885|Gas Oil|
+1209886|Gas Oil|
+1209887|Gas Oil|
+1209888|Gas Oil|
+1209890|Gas Oil|
+1209892|Gas Oil|
+1209895|Gas Oil|
+1209898|Gas Oil|
+1209899|Gas Oil|
+1209905|Gas Oil|
+1209911|Gas Oil|
+1209917|Gas|
+1209919|Oil|
+1209920|Oil|
+1209927|Gas|
+1209932|Gas|
+1210486|Gas Oil|
+1210725|Oil|
+1210897|Coal|
+1210919|Coal|
+1211025|Cu|Ag Au Mo Re
+1211609|Gas Oil|
+1211611|Gas Oil|
+1211612|Gas Oil|
+1211615|Gas Oil|
+1211616|Gas Oil|
+1211617|Gas Oil|
+1211619|Gas Oil|
+1211622|Gas Oil|
+1211628|Gas Oil|
+1211631|Oil|
+1211634|Gas Oil|
+1211648|Oil|
+1211649|Oil|
+1211652|Gas|
+1211655|Oil|
+1211657|Gas|
+1211659|Oil|
+1211660|Gas|
+1212175|Coal|
+1212205|Gas Oil|
+1212208|Gas Oil|
+1212210|Gas Oil|
+1212212|Gas Oil|
+1212451|Oil|
+1212456|Oil|
+1212457|Oil|
+1212718|Pb|Ag Bi
+1212818|Coal|
+1213332|Gas Oil|
+1213334|Gas Oil|
+1213339|Gas Oil|
+1213340|Gas Oil|
+1213341|Gas Oil|
+1213343|Gas Oil|
+1213345|Gas Oil|
+1213347|Gas Oil|
+1213354|Gas Oil|
+1213359|Gas Oil|
+1213360|Oil|
+1213363|Gas Oil|
+1213366|Gas Oil|
+1213378|Gas Oil|
+1213384|Oil|
+1213387|Oil|
+1213622|Co Cu Ni|Ag Au Mo Pd Pt Re
+1213930|Gas Oil|
+1213932|Gas Oil|
+1213934|Gas Oil|
+1213935|Gas Oil|
+1213936|Gas Oil|
+1213939|Gas Oil|
+1213940|Gas Oil|
+1214179|Oil|
+1214186|Oil|
+1214379|Coal|
+1214380|Fe|
+1215021|Ag Au Pb Zn|Bi Cd Ga In Tl
+1215022|Ag Au Cu|Mo Re
+1215061|Gas Oil|
+1215062|Gas Oil|
+1215063|Gas Oil|
+1215064|Gas Oil|
+1215066|Gas Oil|
+1215068|Gas Oil|
+1215069|Gas Oil|
+1215070|Gas Oil|
+1215076|Gas Oil|
+1215081|Gas Oil|
+1215089|Gas Oil|
+1215090|Gas Oil|
+1215091|Gas Oil|
+1215094|Gas Oil|
+1215106|Gas|
+1215112|Oil|
+1215660|Gas Oil|
+1215663|Gas Oil|
+1215671|Gas Oil|
+1215891|Cu|Ag Au Mo Re
+1215912|Oil|
+1216042|Fe|
+1216199|Cu|Ag Au Mo Re
+1216214|Cu|Ag Au Mo Re
+1216233|Au|
+1216246|Coal|
+1216788|Gas Oil|
+1216789|Gas Oil|
+1216790|Gas Oil|
+1216791|Gas Oil|
+1216792|Gas Oil|
+1216793|Gas Oil|
+1216795|Gas Oil|
+1216796|Gas Oil|
+1216827|Gas Oil|
+1216835|Gas Oil|
+1216837|Oil|
+1217379|Gas Oil|
+1217383|Gas Oil|
+1217384|Gas Oil|
+1217385|Gas Oil|
+1217386|Gas Oil|
+1217387|Gas Oil|
+1217391|Gas Oil|
+1217633|Oil|
+1217644|Gas Oil|
+1217664|Cu|Ag Au Mo Re
+1217837|Coal|
+1217974|Coal|
+1217975|Coal|
+1217976|Coal|
+1218495|Au Cu|Ag Mo Re
+1218515|Gas Oil|
+1218517|Gas Oil|
+1218518|Gas Oil|
+1218520|Gas Oil|
+1218521|Gas Oil|
+1218524|Gas Oil|
+1218525|Gas Oil|
+1218547|Gas Oil|
+1218552|Gas Oil|
+1218560|Gas|
+1218566|Oil|
+1218567|Oil|
+1218569|Oil|
+1218570|Gas Oil|
+1219105|Oil|
+1219107|Gas Oil|
+1219108|Gas Oil|
+1219109|Gas Oil|
+1219110|Gas Oil|
+1219112|Gas Oil|
+1219113|Gas Oil|
+1219115|Gas Oil|
+1219117|Gas Oil|
+1219118|Gas Oil|
+1219679|Cu|Ag Au Mo Re
+1219685|Coal|
+1219702|Coal|
+1219703|Coal|
+1220201|Au Cu|Ag Mo Re
+1220241|Gas|
+1220242|Gas Oil|
+1220245|Gas Oil|
+1220246|Gas Oil|
+1220248|Gas|
+1220250|Gas Oil|
+1220251|Gas|
+1220252|Gas Oil|
+1220255|Gas Oil|
+1220257|Gas|
+1220262|Gas Oil|
+1220265|Gas Oil|
+1220282|Gas Oil|
+1220296|Oil|
+1220298|Oil|
+1220299|Gas Oil|
+1220300|Oil|
+1220835|Gas Oil|
+1220836|Gas Oil|
+1220837|Gas Oil|
+1220839|Gas Oil|
+1220840|Gas Oil|
+1220841|Gas Oil|
+1220842|Gas Oil|
+1220843|Gas Oil|
+1220845|Gas Oil|
+1221089|Gas Oil|
+1221091|Oil|
+1221098|Oil|
+1221126|Zn|Cd Ga In Tl
+1221213|Gas Oil|
+1221340|Oil|
+1221341|Gas Oil|
+1221377|Cu|Ag Au Mo Re
+1221399|Coal|
+1221930|Au Cu Mo|Ag Re
+1221969|Gas|
+1221970|Gas Oil|
+1221973|Gas Oil|
+1221974|Gas Oil|
+1221977|Gas Oil|
+1221979|Gas Oil|
+1221981|Gas Oil|
+1221983|Gas Oil|
+1221984|Gas Oil|
+1221987|Gas Oil|
+1222008|Gas Oil|
+1222023|Oil|
+1222024|Oil|
+1222025|Oil|
+1222026|Oil|
+1222562|Gas Oil|
+1222563|Gas Oil|
+1222564|Gas Oil|
+1222565|Gas Oil|
+1222566|Gas Oil|
+1222568|Gas Oil|
+1222569|Gas Oil|
+1222582|Gas Oil|
+1222841|Pt|
+1222936|Gas Oil|
+1223135|Cu|Ag Au Mo Re
+1223665|Au Cu|Ag Mo Re
+1223687|Pb Zn|Ag Bi Cd Ga In Tl
+1223699|Gas|
+1223701|Gas|
+1223705|Gas Oil|
+1223709|Gas Oil|
+1223815|Gas Oil|
+1224289|Gas Oil|
+1224290|Gas Oil|
+1224293|Gas Oil|
+1224294|Gas Oil|
+1224296|Gas Oil|
+1224575|Pt|
+1224666|Gas Oil|
+1224685|Fe|
+1224744|Cu|Ag Au Mo Re
+1224797|Oil|
+1224869|Cu|Ag Au Mo Re
+1224934|Pt|
+1225435|Gas|
+1225438|Gas|
+1225440|Gas|
+1226011|Gas Oil|
+1226015|Gas Oil|
+1226020|Gas Oil|
+1226024|Gas Oil|
+1226037|Gas Oil|
+1226105|Ca|
+1226307|Au|
+1226378|Gas Oil|
+1226617|Fe|
+1227098|Ag Au Pb Zn|Bi Cd Ga In Tl
+1227174|Gas Oil|
+1227178|Gas|
+1227739|Gas Oil|
+1227740|Gas Oil|
+1227744|Gas Oil|
+1227745|Gas Oil|
+1227746|Gas Oil|
+1227747|Gas Oil|
+1227748|Gas Oil|
+1227749|Gas Oil|
+1227750|Gas Oil|
+1227751|Gas Oil|
+1227752|Gas Oil|
+1227753|Gas Oil|
+1228031|Cu|Ag Au Mo Re
+1228107|Gas Oil|
+1228193|Pb|Ag Bi
+1228251|Oil|
+1228256|Oil|
+1228260|Cu|Ag Au Mo Re
+1228292|Au|
+1228826|Au|
+1228855|Ag Cu Pb Zn|Au Bi Cd Ga In Mo Re Tl
+1228882|Gas|
+1228898|Gas Oil|
+1229456|Gas Oil|
+1229463|Gas Oil|
+1229464|Oil|
+1229465|Gas Oil|
+1229471|Gas Oil|
+1229472|Gas Oil|
+1229476|Gas Oil|
+1229477|Gas Oil|
+1229478|Gas Oil|
+1229479|Gas Oil|
+1229480|Gas Oil|
+1229481|Gas Oil|
+1229759|Fe|
+1229835|Gas Oil|
+1229850|Gas Oil|
+1229925|Fe|
+1229965|Coal|
+1230044|Fe|
+1230615|Gas|
+1230623|Gas|
+1230630|Gas Oil|
+1231198|Gas Oil|
+1231199|Gas Oil|
+1231200|Gas Oil|
+1231201|Gas Oil|
+1231202|Gas Oil|
+1231204|Gas Oil|
+1231206|Gas Oil|
+1231207|Gas Oil|
+1231208|Gas Oil|
+1231209|Gas Oil|
+1231231|Ti|Sc V
+1231275|Zn|Cd Ga In Tl
+1231439|Cu|Ag Au Mo Re
+1231586|Gas Oil|
+1231588|Fe|
+1231651|Cu|Ag Au Mo Re
+1231654|Fe|
+1231675|Fe|
+1231676|Fe|
+1231698|Fe|
+1231757|Sn|In Nb Ta
+1232336|Gas|
+1232339|Gas|
+1232341|Gas|
+1232343|Gas|
+1232348|Gas|
+1232350|Gas Oil|
+1232353|Gas Oil|
+1232933|Gas Oil|
+1232934|Gas Oil|
+1232935|Gas Oil|
+1232938|Gas Oil|
+1232962|Mo|Re
+1232965|Ni|Co Pd Pt
+1233213|Fe Ti|Sc V
+1233281|Oil|
+1233282|Gas Oil|
+1233399|Fe|
+1233480|Au|
+1233578|Zr|Hf
+1233586|Au|
+1233594|Cu|Ag Au Mo Re
+1234007|Au|
+1234071|Gas Oil|
+1234073|Gas Oil|
+1234075|Gas|
+1234085|Gas Oil|
+1234088|Gas Oil|
+1234662|Gas Oil|
+1234663|Gas Oil|
+1234664|Gas Oil|
+1234666|Gas Oil|
+1234667|Gas Oil|
+1234668|Gas Oil|
+1234728|Zn|Cd Ga In Tl
+1234941|Pt|
+1234942|Pt|
+1235012|Oil|
+1235032|Gas Oil|
+1235123|Cu|Ag Au Mo Re
+1235154|Fe|
+1235801|Gas|
+1235811|Gas Oil|
+1235816|Gas Oil|
+1236390|Gas Oil|
+1236394|Gas Oil|
+1236395|Gas Oil|
+1236656|Oil|
+1236727|Oil|
+1236739|Gas Oil|
+1236832|Fe|
+1236959|Cu|Ag Au Mo Re
+1237152|Coal|
+1237528|Gas|
+1237529|Gas|
+1237531|Gas Oil|
+1237537|Gas|
+1237540|Gas Oil|
+1237542|Gas Oil|
+1238119|Gas Oil|
+1238120|Gas Oil|
+1238121|Gas Oil|
+1238122|Gas Oil|
+1238123|Gas Oil|
+1238124|Gas Oil|
+1238384|Oil|
+1238385|Oil|
+1238488|Gas|
+1239257|Gas Oil|
+1239260|Gas Oil|
+1239267|Gas Oil|
+1239274|Gas Oil|
+1239846|Gas Oil|
+1239847|Gas Oil|
+1239849|Gas Oil|
+1240283|Fe|
+1240301|Fe|
+1240311|Cu|Ag Au Mo Re
+1240323|Cu|Ag Au Mo Re
+1240358|Gas Oil|
+1240576|Cu|Ag Au Mo Re
+1240907|Au Co Cu|Ag Mo Ni Re
+1240976|Gas Oil|
+1240978|Gas|
+1240983|Gas|
+1241573|Gas Oil|
+1241575|Gas Oil|
+1241576|Gas Oil|
+1241577|Gas Oil|
+1241578|Gas Oil|
+1241579|Gas Oil|
+1241580|Gas Oil|
+1241614|Ag|
+1241840|Na|
+1242102|Gas Oil|
+1242256|Au|
+1242550|Au Cu|Ag Mo Re
+1242566|Gas Oil|
+1242568|Gas Oil|
+1242699|Gas|
+1242714|Gas|
+1243301|Gas Oil|
+1243307|Gas Oil|
+1243308|Gas Oil|
+1243625|Oil|
+1243635|Oil|
+1243637|Gas Oil|
+1243659|Oil|
+1243741|Au|
+1243819|Gas Oil|
+1244297|Gas Oil|
+1244392|Mo W|Re
+1245005|Gas Oil|
+1245032|Gas Oil|
+1245035|Gas Oil|
+1245036|Gas Oil|
+1245096|W|
+1245312|Al|Ga Sc
+1245356|Oil|
+1245365|Oil|
+1245372|Oil|
+1245373|Oil|
+1245385|Gas Oil|
+1245511|Fe|
+1245549|Gas Oil|
+1245556|Gas Oil|
+1245571|Cu|Ag Au Mo Re
+1245708|Au|
+1246536|Au|
+1246731|Gas Oil|
+1246732|Gas Oil|
+1246765|Gas Oil|
+1246825|Zn|Cd Ga In Tl
+1246829|Zn|Cd Ga In Tl
+1247086|Gas Oil|
+1247198|Au|
+1247217|Gas Oil|
+1247290|Gas Oil|
+1247475|Au|
+1247754|Gas Oil|
+1248458|Gas Oil|
+1248468|Gas Oil|
+1248488|Gas Oil|
+1248489|Gas Oil|
+1248492|Gas Oil|
+1248493|Gas Oil|
+1248495|Gas Oil|
+1248811|Oil|
+1248820|Oil|
+1248825|Gas Oil|
+1248826|Oil|
+1248828|Gas Oil|
+1248831|Oil|
+1248835|Gas Oil|
+1248836|Oil|
+1248837|Oil|
+1248948|Cu|Ag Au Mo Re
+1249006|Gas|
+1249010|Gas Oil|
+1249480|Gas Oil|
+1249482|Gas Oil|
+1249483|Gas Oil|
+1249657|Pb Zn|Ag Bi Cd Ga In Tl
+1250187|Gas Oil|
+1250194|Gas Oil|
+1250195|Gas Oil|
+1250208|Gas Oil|
+1250214|Gas Oil|
+1250216|Gas Oil|
+1250221|Gas Oil|
+1250225|Gas Oil|
+1250543|Oil|
+1250549|Oil|
+1250555|Gas Oil|
+1250557|Oil|
+1250571|Oil|
+1250651|Cu|Ag Au Mo Re
+1250768|Gas|
+1250776|Gas|
+1251209|Gas Oil|
+1251716|Zr|Hf
+1251921|Gas Oil|
+1251922|Gas Oil|
+1251925|Gas Oil|
+1251927|Gas|
+1251942|Gas Oil|
+1251943|Gas Oil|
+1251944|Gas Oil|
+1251947|Gas Oil|
+1251948|Gas Oil|
+1251951|Gas Oil|
+1251952|Gas Oil|
+1252276|Oil|
+1252281|Oil|
+1252286|Oil|
+1252302|Gas Oil|
+1252307|Oil|
+1252379|Fe|
+1252401|Gas Oil|
+1252429|Au|
+1252460|Gas Oil|
+1252599|Au|
+1252938|Gas Oil|
+1252939|Gas Oil|
+1253644|Gas Oil|
+1253653|Gas Oil|
+1253667|Gas Oil|
+1253668|Gas Oil|
+1253669|Gas Oil|
+1253670|Gas Oil|
+1253674|Gas Oil|
+1253675|Gas Oil|
+1253679|Gas Oil|
+1253680|Gas Oil|
+1253681|Gas Oil|
+1253799|W|
+1254016|Oil|
+1254028|Oil|
+1254031|Gas Oil|
+1254402|Au|
+1255176|Nb|
+1255395|Gas Oil|
+1255396|Gas Oil|
+1255398|Gas Oil|
+1255399|Gas Oil|
+1255401|Gas Oil|
+1255402|Gas Oil|
+1255403|Gas Oil|
+1255404|Gas Oil|
+1255408|Gas Oil|
+1255409|Gas Oil|
+1255411|Gas Oil|
+1255511|Ni|Co Pd Pt
+1255711|Gas Oil|
+1255730|Oil|
+1255753|Oil|
+1255757|Gas Oil|
+1255970|Gas|
+1256182|Au|
+1256434|Cu|Ag Au Mo Re
+1256767|Cu Ni Pd Pt|Ag Au Co Mo Re
+1257124|Gas Oil|
+1257125|Gas Oil|
+1257126|Gas Oil|
+1257127|Gas Oil|
+1257129|Gas Oil|
+1257130|Gas Oil|
+1257132|Gas Oil|
+1257226|Au|
+1257442|Gas Oil|
+1257456|Oil|
+1257468|Oil|
+1257470|Gas Oil|
+1257476|Gas Oil|
+1257479|Oil|
+1257482|Oil|
+1257483|Gas Oil|
+1257500|Oil|
+1257566|Fe|
+1257665|Gas|
+1257828|Au|
+1257829|Au|
+1257834|Au|
+1258861|Gas Oil|
+1258965|Au|
+1259167|Gas Oil|
+1259169|Gas Oil|
+1259194|Gas Oil|
+1259200|Oil|
+1259202|Gas Oil|
+1259205|Gas Oil|
+1259209|Oil|
+1259219|Gas Oil|
+1259391|Gas Oil|
+1259566|Au|
+1259575|Au|
+1259816|Au|
+1260591|Gas Oil|
+1260714|Ni|Co Pd Pt
+1260824|Oil|
+1260904|Gas Oil|
+1260928|Oil|
+1260935|Oil|
+1260948|Gas Oil|
+1260953|Oil|
+1261618|Cu|Ag Au Mo Re
+1261665|Ag Pb Zn|Bi Cd Ga In Tl
+1262436|Ni|Co Pd Pt
+1262627|Oil|
+1262638|Gas Oil|
+1262645|Gas Oil|
+1262660|Oil|
+1262664|Oil|
+1262956|Coal|
+1263391|Ag Pb Zn|Bi Cd Ga In Tl
+1263411|Ag Pb Zn|Bi Cd Ga In Tl
+1263493|Be Nb Ta Zr|Hf
+1264274|Na|
+1264354|Oil|
+1264381|Gas Oil|
+1264384|Oil|
+1264386|Oil|
+1264390|Gas Oil|
+1264396|Oil|
+1264403|Gas Oil|
+1264407|Gas Oil|
+1264414|Gas Oil|
+1264416|Gas Oil|
+1264630|Gas|
+1264655|Coal|
+1264780|Sn|In Nb Ta
+1265152|Cu|Ag Au Mo Re
+1265211|Au|
+1265899|Cu|Ag Au Mo Re
+1266100|Oil|
+1266123|Oil|
+1266172|Fe|
+1266428|Au|
+1266505|Au|
+1266508|Coal|
+1266821|Au Cu Mo|Ag Re
+1267625|Ni|Co Pd Pt
+1267842|Oil|
+1268197|Au|
+1268346|Coal|
+1268773|Au|
+1268973|Cr|
+1269258|Cu|Ag Au Mo Re
+1269366|Au|
+1269540|Oil|
+1269573|Gas Oil|
+1269582|Gas Oil|
+1269949|Au|
+1270074|Coal|
+1270318|Cu W|Ag Au Mo Re
+1271284|Oil|
+1271292|Gas Oil|
+1271306|Gas Oil|
+1271330|Oil|
+1271993|Ag Au Cu Mo|Re
+1272698|Gas Oil|
+1272781|Pt|
+1272930|Oil|
+1273041|Gas Oil|
+1273110|Fe|
+1273329|Cu|Ag Au Mo Re
+1273365|Ag|
+1273396|Pb|Ag Bi
+1273417|Ag|
+1273432|Fe|
+1273508|Hg|
+1274505|Zn|Cd Ga In Tl
+1274533|Zn|Cd Ga In Tl
+1274674|Gas Oil|
+1274756|Oil|
+1275411|Coal|
+1275478|Ag Pb Zn|Bi Cd Ga In Tl
+1276248|Ni|Co Pd Pt
+1276480|Gas Oil|
+1276497|Gas Oil|
+1276500|Gas Oil|
+1276510|Gas Oil|
+1276716|Gas|
+1276719|Gas|
+1276896|Au|
+1277250|Fe|
+1277299|Au|
+1277888|Gas Oil|
+1277992|Ni|Co Pd Pt
+1278214|Gas Oil|
+1278888|Au|
+1279618|Gas Oil|
+1279620|Gas Oil|
+1279621|Gas Oil|
+1279719|Ti|Sc V
+1279923|Gas Oil|
+1279947|Gas Oil|
+1279952|Gas Oil|
+1280021|Ta|
+1280173|Gas|
+1280262|Au|
+1280517|Au|
+1281071|Fe|
+1281344|Gas Oil|
+1281345|Gas Oil|
+1281348|Gas Oil|
+1281408|Cu|Ag Au Mo Re
+1281432|Zn|Cd Ga In Tl
+1281674|Gas Oil|
+1281685|Gas Oil|
+1281695|Gas|
+1281969|W|
+1281995|Au|
+1282004|Au|
+1283077|Gas Oil|
+1283137|Au|
+1283186|Fe|
+1283401|Gas Oil|
+1283408|Gas|
+1283426|Gas Oil|
+1283893|Coal|
+1284060|Au|
+1284064|Au|
+1284798|Gas Oil|
+1284800|Gas Oil|
+1284801|Gas Oil|
+1285143|Gas Oil|
+1285518|Au|
+1286526|Gas Oil|
+1286527|Gas Oil|
+1286528|Gas Oil|
+1286769|Oil|
+1286848|Oil|
+1286867|Gas Oil|
+1287015|Coal|
+1287975|Nb|
+1288258|Gas Oil|
+1288259|Gas Oil|
+1288511|Cu|Ag Au Mo Re
+1288605|Gas|
+1288934|Cu|Ag Au Mo Re
+1289986|Gas Oil|
+1289988|Gas Oil|
+1290086|V|
+1290242|Cu|Ag Au Mo Re
+1290314|Gas Oil|
+1290348|Gas Oil|
+1290888|Au|
+1291716|Gas Oil|
+1291798|Cr|
+1292050|Gas|
+1292306|Pb|Ag Bi
+1292319|Ag|
+1292398|Coal|
+1293443|Gas Oil|
+1293444|Gas Oil|
+1293445|Gas Oil|
+1293447|Gas Oil|
+1293506|Zn|Cd Ga In Tl
+1293697|Coal|
+1293751|Gas Oil|
+1293771|Oil|
+1293778|Gas Oil|
+1293779|Gas|
+1293786|Gas Oil|
+1293789|Gas Oil|
+1293791|Gas Oil|
+1293818|Fe|
+1295174|Gas Oil|
+1295175|Gas Oil|
+1295217|Pb|Ag Bi
+1295411|Oil|
+1295501|Gas Oil|
+1295513|Gas Oil|
+1296348|Au|
+1296988|Au|
+1297220|Gas Oil|
+1297232|Gas Oil|
+1297237|Gas Oil|
+1297522|Au|
+1297541|Pb|Ag Bi
+1297654|Cu|Ag Au Mo Re
+1298865|Oil|
+1298963|Gas Oil|
+1299011|Cu|Ag Au Mo Re
+1299596|Gas Oil|
+1300344|Gas Oil|
+1300590|Oil|
+1300688|Gas Oil|
+1300691|Gas Oil|
+1300698|Gas Oil|
+1300706|Gas Oil|
+1300980|Au|
+1302073|Gas Oil|
+1302081|Gas Oil|
+1302319|Oil|
+1302359|Cu|Ag Au Mo Re
+1302408|Gas|
+1302413|Gas Oil|
+1302419|Oil|
+1303025|Ag Cu Zn|Au Cd Ga In Mo Re Tl
+1304048|Oil|
+1304080|Coal|
+1304161|Gas Oil|
+1304167|Gas Oil|
+1304193|Cu|Ag Au Mo Re
+1305602|Cu|Ag Au Mo Re
+1305789|Gas Oil|
+1305809|Coal|
+1305874|Gas Oil|
+1305882|Gas Oil|
+1305884|Gas Oil|
+1305902|Gas Oil|
+1307328|Fe|
+1307352|Au|
+1307378|Fe|
+1307496|Gas Oil|
+1307522|Gas Oil|
+1307537|Coal|
+1307538|Coal|
+1307539|Coal|
+1307541|Coal|
+1307546|Cu|Ag Au Mo Re
+1307622|Gas|
+1307631|Gas Oil|
+1307648|Cu|Ag Au Mo Re
+1308101|Sn|In Nb Ta
+1309100|REE|Ce Dy Er Eu Gd Ho La Lu Nd Pr Sm Tb Tm Y Yb
+1309117|Ni|Co Pd Pt
+1309126|REE|Ce Dy Er Eu Gd Ho La Lu Nd Pr Sm Tb Tm Y Yb
+1309219|Gas|
+1309240|Oil|
+1309242|Oil|
+1309278|Cu|Ag Au Mo Re
+1309308|Gas Oil|
+1309329|Gas Oil|
+1309343|Gas Oil|
+1309344|Gas Oil|
+1309360|Gas Oil|
+1309376|Cu|Ag Au Mo Re
+1309765|Au|
+1309906|Ag Pb Zn|Bi Cd Ga In Tl
+1310948|Au|
+1311009|Cu|Ag Au Mo Re
+1311053|Gas Oil|
+1311062|Gas|
+1311069|Gas|
+1311632|Ag Pb Zn|Bi Cd Ga In Tl
+1312262|Au|
+1312574|Fe|
+1312674|Gas|
+1312769|Gas|
+1312834|Cu|Ag Au Mo Re
+1313213|Au|
+1314426|Gas Oil|
+1314427|Gas Oil|
+1314523|Gas Oil|
+1314528|Gas Oil|
+1314545|Gas Oil|
+1316025|REE|Ce Dy Er Eu Gd Ho La Lu Nd Pr Sm Tb Tm Y Yb
+1316027|Fe Ti|Sc V
+1316149|Oil|
+1317955|Gas|
+1317969|Gas|
+1318425|Hg|
+1319608|Oil|
+1319690|Gas|
+1320161|Au|
+1320163|Sn|In Nb Ta
+1321411|Gas|
+1321446|Gas Oil|
+1321477|Coal|
+1321479|Pt|
+1321547|Fe|
+1321753|Pb|Ag Bi
+1322931|Ni|Co Pd Pt
+1323055|Oil|
+1323165|Gas Oil|
+1323455|Sn|In Nb Ta
+1323609|Sn|In Nb Ta
+1323796|Gas Oil|
+1324782|Oil|
+1324852|Gas Oil|
+1324904|Gas|
+1325159|Au|
+1325329|Sn|In Nb Ta
+1326594|Gas|
+1326886|Au|
+1327254|Gas Oil|
+1327262|Gas Oil|
+1327265|Gas Oil|
+1328965|Oil|
+1328967|Gas Oil|
+1328970|Gas Oil|
+1328972|Gas Oil|
+1328976|Gas Oil|
+1328982|Gas Oil|
+1328983|Oil|
+1328984|Oil|
+1328985|Gas Oil|
+1328987|Oil|
+1329804|REE|Ce Dy Er Eu Gd Ho La Lu Nd Pr Sm Tb Tm Y Yb
+1330703|Gas Oil|
+1330704|Gas Oil|
+1330706|Gas Oil|
+1330710|Gas Oil|
+1331751|Gas Oil|
+1331752|Gas|
+1331820|Gas Oil|
+1331829|Oil|
+1333553|Gas Oil|
+1333569|Gas|
+1335239|Gas Oil|
+1335368|Fe|
+1336361|Zn|Cd Ga In Tl
+1336707|Gas Oil|
+1336924|Gas|
+1336928|Gas|
+1336951|Gas Oil|
+1337167|Nb|
+1338443|Gas Oil|
+1338444|Gas Oil|
+1338446|Gas Oil|
+1340165|Gas Oil|
+1343403|Mo|Re
+1343618|Gas Oil|
+1347072|Gas Oil|
+1347073|Gas Oil|
+1347290|Gas|
+1347315|Gas|
+1348590|Cu|Ag Au Mo Re
+1348801|Gas Oil|
+1348918|Gas|
+1349030|Gas|
+1349059|Gas Oil|
+1350828|Coal|
+1351754|Ag Pb Zn|Bi Cd Ga In Tl
+1352373|Gas|
+1354216|Gas|
+1355510|Cu|Ag Au Mo Re
+1355733|Gas Oil|
+1355931|Gas|
+1355932|Gas|
+1356002|Coal|
+1356154|Oil|
+1364546|Gas|
+1369775|Gas|
+1371488|Gas Oil|
+1372433|Pb Zn|Ag Bi Cd Ga In Tl
+1393711|Coal|
+1395436|Coal|
+1395437|Coal|
+1434964|Zn|Cd Ga In Tl
