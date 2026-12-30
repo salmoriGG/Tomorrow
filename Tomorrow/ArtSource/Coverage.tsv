@@ -1,0 +1,131 @@
+1	Pain and emergency drugs	1	blister
+2	Long-term care	3	infusion inhaler jar
+4	First aid	6	brace glove respirator roll stretcher syringe
+5	Surgical instruments	4	forceps scalpel scissors tweezers
+6	Diagnostics	7	crutches gasCylinder monitor scanner steth thermometer wheelchair
+7	Steel and metals	1	copperBar
+10	Welding and abrasives	2	grindingWheel twistBit
+11	Mechanical parts	3	bearing bolt gearMesh
+12	Machine tools	2	lathe press
+13	Power and lifting	3	excavator forklift pump
+14	Tools and meters	11	Drill adjustable caliper chainsaw crowbar heatGun hexKeys level meter pipeWrench totalStation
+15	Computing	6	drive flash gpu laptop memory pcb
+16	Communications and sensing	2	drone radio
+17	Components and power	1	cell
+18	Crop seed	2	seedBag wheat
+19	Garden seed	12	beans broccoli carrot cauliflower garlic ginger leaf melon pottedPlant pumpkin scallion strawberry
+20	Livestock and aquaculture	9	bird cow crayfish duck goat horse pet pig rabbit
+21	Farm supplies	5	hoe rake shovel snips tractor
+22	Laboratory equipment	3	dewar microscope pipette
+23	Reagents and supplies	3	beaker petri wellPlate
+24	Precious metals and gems	2	gem ingot
+25	Watches and luxury goods	8	cigar digitalWatch handbag lighter pen ring spirit watch
+26	Stamps and coins	2	coin stamp
+27	Modern collectibles	6	cameraProp handheld instantCamera instrument piano retroConsole
+28	Traditional vessels	1	ding
+29	Art and antiquities	2	antikythera sextant
+30	Heritage artifacts	1	boneFlute
+31	Calligraphy and paintings	1	scroll
+32	World heritage	1	relic
+47	Staples	6	bowl bread meatTin pouch sack wrap
+48	Meat and dairy	2	carton egg
+49	Fresh produce	20	apple avocado banana berries cabbage cherries chili cucumber dragonFruit durian enoki kiwi lemon lychee mango mushroom onion orange pineapple tomato
+50	Drinks	3	bottle can wine
+51	Condiments	4	cookingOil honey salt tin
+60	Seafood	2	fish shrimp
+62	Hair and body care	5	pumpBottle soap tissue toothbrush tube
+63	Skin care	1	lipstick
+66	Hair and makeup	1	perfume
+70	Furniture and textiles	9	Mattress bulb flask kitchenKnife lamp pan socket sofa umbrella
+71	Home appliances	27	Keyboard Monitor Mouse aircon appliance blender coffeeMaker dryer fan fridge headphones hood iron kettle microwave oven powerBank printer riceCooker router smartSpeaker speaker stickVac stove television vacuum washer
+72	Furniture	6	bed bookcase cabinet desk lowCabinet shelves
+73	Linens	3	Pillow Quilt folded
+74	Kitchenware	1	pot
+76	Lighting	1	downlight
+78	Food storage	1	boxPack
+79	Storage and laundry	2	Chest hanger
+80	Rain and cleaning	2	mop spray
+81	Home hardware	1	toolChest
+82	Kitchen appliances	1	pressureCooker
+83	Cooking utensils	3	chopsticks cuttingBoard ladle
+86	Cleaning tools	3	broom brush dustpan
+87	Clothing	8	dressShoe goggles jacket pants parka shirt sneaker suitcase
+88	Performance wear	1	sandal
+89	Accessories	1	comb
+94	Baby care	2	formula stroller
+95	Toys	1	blocks
+98	Children and play	1	scooter
+100	Pet accessories	3	aquarium crate petBowl
+101	Stationery	4	calculator notebook pencil stapler
+102	Office machines	1	chair
+104	Photo and audio	2	lens tripod
+105	Vehicles	4	bike car motorbike pickup
+106	Parts and fluids	4	battery filter sparkPlug tire
+107	Car accessories	1	carVac
+108	Masonry and boards	1	cement
+110	Pipes and wiring	2	pipe spool
+111	Fixtures and tools	4	faucet hinge screw wrench
+112	Building supplies	1	brickStack
+113	Doors and locks	1	door
+114	Hand tools	6	driver hammer needleNose pliers ratchet sideCutters
+115	Power tools	1	grinder
+119	Camping and grilling	3	binoculars flashlight grill
+120	Garden supplies	1	tongs
+122	Balls	6	ball pingPong shuttlecock soccer tennis volley
+123	Exercise	5	dumbbell pullBar rower spinBike treadmill
+125	Racquet sports	2	paddle racket
+126	Outdoor equipment	1	tent
+128	Skating	2	board skate
+129	Camping gear	1	cap
+130	Fire and security	2	extinguisher smokeAlarm
+131	Personal protection	3	earplugs gasMask helmet
+132	Emergency supplies	2	emergencyRadio vest
+133	Nonprescription drugs	3	bandage capsule swabs
+136	Books and press	2	atlas book
+137	Audio and video	2	dvd vinyl
+140	Chips and processors	1	chipPack
+141	Semiconductor materials	1	wafer
+144	Wearables and VR	3	earbuds foldPhone headset
+147	Aircraft supplies	1	jetFuel
+149	Engine parts	1	blade
+150	Spacecraft parts	1	lidar
+152	Aircraft and propulsion	2	helicopter plane
+153	Rockets and satellites	4	rocket satellite thruster tracker
+155	Spacecraft and probes	1	rover
+157	Solar and wind	1	solarPanel
+158	Nuclear power	2	reactor tokamak
+160	Wind power	1	windTurbine
+162	Robots	3	quadruped robot robotArm
+165	Quantum technology	1	cryostat
+166	Compute infrastructure	1	serverRack
+169	Implants and instruments	1	stimulator
+170	Deep ocean	1	submersible
+171	Polar exploration	2	ship sonar
+172	Additive manufacturing	1	printer3d
+174	Advanced materials	1	metalGlass
+175	Smart home	1	smartLock
+176	Wearables and devices	1	charger
+178	Polymers and composites	1	carbonTow
+179	Chemicals and gases	1	drum
+183	Machining	2	laserCutter machine
+186	Drives and valves	1	compressor
+194	Heavy equipment	2	engine truck
+195	Measurement	1	flowMeter
+197	Pneumatics and hydraulics	1	seal
+198	Process equipment	1	heatExchanger
+200	Production lines	1	conveyor
+204	Welding	1	weldRods
+205	Insulation and connections	1	shrinkTube
+209	Consumer electronics	1	phone
+211	Wafer and computing hardware	1	motherboard
+212	Power generation	1	transformer
+216	Road and rail	3	containerShip locomotive train
+217	Passenger and freight	1	suv
+221	Medicines	1	vial
+222	Medical devices	1	stent
+226	Food and drink	1	coffeeTin
+231	Petrochemicals	1	oilBarrel
+232	Minerals and battery inputs	1	ore
+235	Footwear and outdoors	2	backpack boot
+238	Automotive and sport	1	van
+240	Shelter	7	FloorLight Ingredients Meal Mural Neon Poster WallLight

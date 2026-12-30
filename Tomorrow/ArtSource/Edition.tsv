@@ -1,0 +1,366 @@
+Selection	SKU	Save ID	English	zh-CN	Section	Model	Width	Height
+Core	0070	70	Paracetamol Tablets	对乙酰氨基酚片	Pharmaceuticals	blister	1	1
+Core	0163	163	Salbutamol Aerosol (Originator)	沙丁胺醇气雾剂（原研药）	Pharmaceuticals	inhaler	1	1
+Core	0201	201	Vitamin B1 (Originator)	维生素B1（原研药）	Pharmaceuticals	jar	1	1
+Core	0205	205	Glucose Injection	葡萄糖注射液	Pharmaceuticals	infusion	1	3
+Core	0230	230	CAT Tourniquet	CAT旋压止血带	Medical equipment	brace	1	2
+Core	0242	242	Scoop Stretcher	铲式担架	Medical equipment	stretcher	5	8
+Core	0255	255	Disposable Syringe	一次性注射器	Medical equipment	syringe	1	2
+Core	0256	256	Sterile Gauze	无菌纱布	Medical equipment	roll	1	1
+Core	0271	271	N95 Respirator	N95口罩	Medical equipment	respirator	1	2
+Core	0272	272	Latex Gloves	乳胶手套	Medical equipment	glove	1	1
+Core	0281	281	Scalpel Handle No. 3	手术刀柄3号	Medical equipment	scalpel	1	2
+Core	0286	286	Mayo Scissors	梅奥剪	Medical equipment	scissors	1	2
+Core	0291	291	Non-Toothed Forceps	无齿镊	Medical equipment	tweezers	1	2
+Core	0292	292	Mosquito Hemostatic Forceps	蚊式止血钳	Medical equipment	forceps	1	2
+Core	0323	323	3M Littmann stethoscope	3M Littmann听诊器	Medical equipment	steth	2	2
+Core	0324	324	Digital thermometer	电子体温计	Medical equipment	thermometer	1	2
+Core	0334	334	Multi-parameter patient monitor	多参数监护仪	Medical equipment	monitor	3	4
+Core	0341	341	Medical oxygen cylinder	医用氧气瓶	Medical equipment	gasCylinder	2	4
+Core	0350	350	CT Scanner	CT扫描仪	Medical equipment	scanner	8	8
+Core	0367	367	wheelchair	轮椅	Medical equipment	wheelchair	7	7
+Core	0368	368	underarm crutches	腋下拐杖	Medical equipment	crutches	2	7
+Core	0406	406	T2 pure copper	T2紫铜	Industrial materials	copperBar	3	1
+Core	0531	531	Abrasive Cutting Disc	砂轮切割片	Industrial materials	grindingWheel	2	1
+Core	0538	538	Twist Drill Bit	麻花钻头	Industrial materials	twistBit	1	2
+Core	0542	542	Deep Groove Ball Bearing	深沟球轴承	Industrial materials	bearing	1	1
+Core	0546	546	Hex Head Bolt	六角头螺栓	Industrial materials	bolt	1	1
+Core	0558	558	Gear	齿轮	Industrial materials	gearMesh	2	1
+Core	0562	562	CA6140 conventional lathe	CA6140普通车床	Industrial machinery	lathe	8	8
+Core	0568	568	Z516 bench drilling machine	Z516台钻	Industrial machinery	press	6	6
+Core	0607	607	Centrifugal water pump	离心水泵	Industrial machinery	pump	4	4
+Core	0622	622	Toyota 8FG Forklift	丰田8FG叉车	Industrial machinery	forklift	8	8
+Core	0627	627	Caterpillar 320 Excavator	卡特彼勒320挖掘机	Industrial machinery	excavator	8	8
+Core	0636	636	Makita DHP486 Cordless Hammer Drill Driver	牧田DHP486电钻	Industrial machinery	Drill	2	3
+Core	0640	640	STIHL MS 180 Chainsaw	STIHL MS 180油锯	Industrial machinery	chainsaw	5	2
+Core	0643	643	Heat Gun	热风枪	Industrial machinery	heatGun	2	3
+Core	0650	650	Adjustable Wrench	活动扳手	Industrial machinery	adjustable	3	1
+Core	0652	652	Hex Key (Allen Wrench)	内六角扳手	Industrial machinery	hexKeys	1	2
+Core	0653	653	Pipe Wrench	管钳	Industrial machinery	pipeWrench	2	4
+Core	0658	658	Pry Bar (Crowbar)	撬棍	Industrial machinery	crowbar	1	6
+Core	0659	659	Vernier Caliper	游标卡尺	Industrial machinery	caliper	3	1
+Core	0664	664	Spirit Level	水平仪	Industrial machinery	level	5	1
+Core	0669	669	Fluke 17B+ Multimeter	福禄克17B+万用表	Industrial machinery	meter	1	2
+Core	0687	687	Raspberry Pi 4B	树莓派4B	Electronics	pcb	1	1
+Core	0703	703	GeForce RTX 3060	RTX 3060	Electronics	gpu	3	2
+Core	0725	725	Apple MacBook Air M2	苹果MacBook Air M2	Electronics	laptop	4	3
+Core	0731	731	Kingston DDR4 memory	金士顿DDR4内存	Electronics	memory	2	1
+Core	0735	735	Seagate IronWolf HDD	希捷酷狼机械硬盘	Electronics	drive	2	1
+Core	0738	738	SanDisk USB flash drive	闪迪U盘	Electronics	flash	1	1
+Core	0741	741	Baofeng UV-5R Two-Way Radio	宝峰UV-5R对讲机	Electronics	radio	1	2
+Core	0761	761	DJI Mavic 3E Drone	大疆Mavic 3E	Electronics	drone	2	2
+Core	0803	803	Nanfu Alkaline Battery	南孚碱性电池	Electronics	cell	1	1
+Core	0812	812	Rice Seed	水稻种	Agriculture	seedBag	1	2
+Core	0813	813	Winter Wheat Seed	冬小麦种	Agriculture	wheat	1	2
+Core	0859	859	Pumpkin	南瓜	Agriculture	pumpkin	3	3
+Core	0864	864	Watermelon	西瓜	Agriculture	melon	3	3
+Core	0869	869	Cauliflower	花椰菜	Agriculture	cauliflower	2	2
+Core	0870	870	Broccoli	西兰花	Agriculture	broccoli	2	2
+Core	0871	871	Spinach	菠菜	Agriculture	leaf	2	3
+Core	0875	875	Welsh Onion	大葱	Agriculture	scallion	1	5
+Core	0877	877	Garlic	大蒜	Agriculture	garlic	1	1
+Core	0878	878	Ginger	生姜	Agriculture	ginger	1	1
+Core	0880	880	Carrot	胡萝卜	Agriculture	carrot	1	3
+Core	0882	882	Snap Bean	四季豆	Agriculture	beans	1	2
+Core	0889	889	Strawberry	草莓	Agriculture	strawberry	1	1
+Core	0909	909	Mint	薄荷	Agriculture	pottedPlant	2	2
+Core	0914	914	Holstein Dairy Cow	荷斯坦奶牛	Agriculture	cow	8	7
+Core	0918	918	Duroc Pig	杜洛克猪	Agriculture	pig	8	6
+Core	0921	921	Boer goat	波尔山羊	Agriculture	goat	8	5
+Core	0925	925	Mongolian horse	蒙古马	Agriculture	horse	8	7
+Core	0928	928	New Zealand White rabbit	新西兰白兔	Agriculture	rabbit	4	3
+Core	0929	929	Leghorn chicken	来航鸡	Agriculture	bird	3	4
+Core	0932	932	Peking duck	北京鸭	Agriculture	duck	3	4
+Core	0946	946	Red swamp crayfish	小龙虾	Agriculture	crayfish	1	1
+Core	0947	947	German Shepherd Dog	德国牧羊犬	Agriculture	pet	8	5
+Core	0975	975	Dongfanghong tractor	东方红拖拉机	Agriculture	tractor	8	8
+Core	0989	989	Hoe	锄头	Agriculture	hoe	2	8
+Core	0990	990	Shovel	铁锹	Agriculture	shovel	2	8
+Core	0991	991	Garden Rake	钉耙	Agriculture	rake	3	8
+Core	0993	993	Pruning Shears	修枝剪	Agriculture	snips	1	3
+Core	0995	995	Optical Microscope	光学显微镜	Laboratory	microscope	3	4
+Core	1072	1072	Petri Dish	培养皿	Laboratory	petri	1	1
+Core	1083	1083	Beaker	烧杯	Laboratory	beaker	1	2
+Core	1090	1090	Investment Gold Bar	投资金条	Valuables	ingot	1	1
+Core	1102	1102	Diamond	钻石	Valuables	gem	1	1
+Core	1130	1130	Rolex Submariner	劳力士潜航者型	Valuables	watch	1	1
+Core	1144	1144	Casio F-91W	卡西欧F-91W	Valuables	digitalWatch	1	1
+Core	1149	1149	Tiffany & Co. six-prong diamond ring	蒂芙尼六爪钻戒	Valuables	ring	1	1
+Core	1150	1150	Hermès Birkin bag	爱马仕Birkin包	Valuables	handbag	4	3
+Core	1153	1153	Zippo lighter	Zippo打火机	Valuables	lighter	1	1
+Core	1155	1155	Montblanc 149 fountain pen	万宝龙149钢笔	Valuables	pen	1	2
+Core	1158	1158	Wuliangye	五粮液	Valuables	spirit	1	3
+Core	1178	1178	Yuan Shikai Silver Dollar (Year 3)	袁大头三年银元	Collectibles	coin	1	1
+Core	1211	1211	Nintendo Game Boy (Original)	任天堂Game Boy初代	Collectibles	handheld	1	2
+Core	1212	1212	Nintendo Famicom (Family Computer)	红白机Famicom	Collectibles	retroConsole	3	2
+Core	1219	1219	Leica M3 Camera	徕卡M3相机	Collectibles	cameraProp	2	2
+Core	1241	1241	Fender Stratocaster 1954	Fender Stratocaster 1954	Collectibles	instrument	3	8
+Core	1242	1242	Steinway D-274 Piano	施坦威D-274钢琴	Collectibles	piano	8	8
+Core	1244	1244	Shang-Zhou Bronze Ding Cauldron	商周青铜鼎	Antiques	ding	5	5
+Core	1419	1419	Five Oxen (Wu Niu Tu) by Han Huang	《五牛图》	Antiques	scroll	2	6
+Core	1459	1459	Moai Statues	摩艾石像	Antiques	relic	8	7
+Core	1939	1939	Rice	大米	Food and beverages	sack	4	3
+Core	1942	1942	Instant Noodles	方便面	Food and beverages	bowl	2	2
+Core	1949	1949	Bread	面包	Food and beverages	bread	2	3
+Core	1951	1951	Potato Chips	薯片	Food and beverages	pouch	2	3
+Core	1954	1954	Chocolate	巧克力	Food and beverages	wrap	1	2
+Core	1960	1960	Canned Luncheon Meat	午餐肉罐头	Food and beverages	meatTin	2	1
+Core	1966	1966	Eggs	鸡蛋	Food and beverages	egg	1	1
+Core	1967	1967	Milk	牛奶	Food and beverages	carton	1	2
+Core	1978	1978	Apple	苹果	Food and beverages	apple	1	1
+Core	1979	1979	Orange	橙子	Food and beverages	orange	1	1
+Core	1980	1980	Banana	香蕉	Food and beverages	banana	3	1
+Core	1981	1981	Kiwifruit	猕猴桃	Food and beverages	kiwi	1	1
+Core	1982	1982	Blueberry	蓝莓	Food and beverages	berries	2	1
+Core	1983	1983	Cherries	车厘子	Food and beverages	cherries	1	1
+Core	1984	1984	Durian	榴莲	Food and beverages	durian	3	3
+Core	1985	1985	Avocado	牛油果	Food and beverages	avocado	1	2
+Core	1986	1986	Dragon Fruit	火龙果	Food and beverages	dragonFruit	1	2
+Core	1988	1988	Lychee	荔枝	Food and beverages	lychee	1	1
+Core	1989	1989	Mango	芒果	Food and beverages	mango	1	2
+Core	1990	1990	Pineapple	菠萝	Food and beverages	pineapple	2	4
+Core	1992	1992	Lemon	柠檬	Food and beverages	lemon	1	1
+Core	1993	1993	Fresh Tomatoes	新鲜番茄	Food and beverages	tomato	1	1
+Core	1994	1994	Fresh Cucumbers	新鲜黄瓜	Food and beverages	cucumber	1	3
+Core	1995	1995	Chinese Cabbage	白菜	Food and beverages	cabbage	2	4
+Core	1997	1997	Fresh Onions	新鲜洋葱	Food and beverages	onion	1	1
+Core	1999	1999	Fresh Chili Peppers	新鲜辣椒	Food and beverages	chili	1	2
+Core	2000	2000	Enoki Mushrooms	金针菇	Food and beverages	enoki	2	3
+Core	2001	2001	King Oyster Mushrooms	杏鲍菇	Food and beverages	mushroom	1	2
+Core	2002	2002	Bottled Mineral Water	矿泉水	Food and beverages	bottle	1	3
+Core	2018	2018	Beer	啤酒	Food and beverages	can	1	2
+Core	2019	2019	Wine	葡萄酒	Food and beverages	wine	1	4
+Core	2037	2037	Edible Salt	食盐	Food and beverages	salt	1	2
+Core	2039	2039	Edible Oil	食用油	Food and beverages	cookingOil	2	3
+Core	2046	2046	Honey	蜂蜜	Food and beverages	honey	2	2
+Core	2047	2047	Tea	茶叶	Food and beverages	tin	2	1
+Core	2132	2132	Fish	鱼	Food and beverages	fish	4	2
+Core	2133	2133	Shrimp	虾	Food and beverages	shrimp	1	2
+Core	2148	2148	Shampoo	洗发水	Personal care	pumpBottle	1	3
+Core	2151	2151	Bar Soap	香皂	Personal care	soap	1	1
+Core	2158	2158	Toothpaste	牙膏	Personal care	tube	1	2
+Core	2159	2159	Toothbrush	牙刷	Personal care	toothbrush	1	2
+Core	2162	2162	Facial Tissue	抽纸	Personal care	tissue	2	2
+Core	2172	2172	Lipstick	口红	Personal care	lipstick	1	1
+Core	2201	2201	Perfume	香水	Personal care	perfume	1	1
+Core	2234	2234	Mattress	床垫	Home and appliances	Mattress	7	8
+Core	2235	2235	Sofa	沙发	Home and appliances	sofa	8	6
+Core	2236	2236	Umbrella	雨伞	Home and appliances	umbrella	1	5
+Core	2237	2237	Vacuum Insulated Bottle	保温杯	Home and appliances	flask	1	3
+Core	2238	2238	Kitchen Knife	菜刀	Home and appliances	kitchenKnife	2	4
+Core	2240	2240	Non-Stick Pan	不粘锅	Home and appliances	pan	3	3
+Core	2242	2242	Desk Lamp	台灯	Home and appliances	lamp	2	4
+Core	2243	2243	Light Bulb	灯泡	Home and appliances	bulb	1	1
+Core	2244	2244	Power Strip	插线板	Home and appliances	socket	4	1
+Core	2245	2245	Rice Cooker	电饭煲	Home and appliances	riceCooker	3	2
+Core	2247	2247	Electric Kettle	电水壶	Home and appliances	kettle	2	3
+Core	2248	2248	Microwave Oven	微波炉	Home and appliances	microwave	5	4
+Core	2249	2249	Electric Oven	烤箱	Home and appliances	oven	5	4
+Core	2251	2251	Juicer	榨汁机	Home and appliances	blender	2	4
+Core	2255	2255	Coffee Machine	咖啡机	Home and appliances	coffeeMaker	4	3
+Core	2257	2257	Range Hood	油烟机	Home and appliances	hood	7	5
+Core	2258	2258	Gas Stove	燃气灶	Home and appliances	stove	4	4
+Core	2259	2259	Refrigerator	冰箱	Home and appliances	fridge	6	8
+Core	2260	2260	Washing Machine	洗衣机	Home and appliances	washer	6	6
+Core	2261	2261	Air Conditioner	空调	Home and appliances	aircon	8	3
+Core	2262	2262	Television	电视	Home and appliances	television	8	5
+Core	2263	2263	Robot Vacuum	扫地机器人	Home and appliances	vacuum	3	3
+Core	2264	2264	Vacuum Cleaner	吸尘器	Home and appliances	stickVac	3	7
+Core	2265	2265	Electric Fan	电风扇	Home and appliances	fan	5	6
+Core	2266	2266	Hair Dryer	电吹风	Home and appliances	dryer	2	3
+Core	2268	2268	Electric Iron	电熨斗	Home and appliances	iron	2	3
+Core	2270	2270	Air Purifier	空气净化器	Home and appliances	appliance	4	5
+Core	2273	2273	Smart Speaker	智能音箱	Home and appliances	smartSpeaker	2	2
+Core	2274	2274	Router	路由器	Home and appliances	router	2	2
+Core	2276	2276	Power Bank	充电宝	Home and appliances	powerBank	1	2
+Core	2280	2280	Monitor	显示器	Home and appliances	Monitor	6	5
+Core	2281	2281	Keyboard	键盘	Home and appliances	Keyboard	4	2
+Core	2282	2282	Mouse	鼠标	Home and appliances	Mouse	1	1
+Core	2283	2283	Printer	打印机	Home and appliances	printer	5	4
+Core	2284	2284	Speaker System	音响	Home and appliances	speaker	3	2
+Core	2285	2285	Headphones	耳机	Home and appliances	headphones	2	2
+Core	2286	2286	Bed	床	Home and appliances	bed	7	8
+Core	2287	2287	Wardrobe	衣柜	Home and appliances	cabinet	7	8
+Core	2288	2288	Dining Table	餐桌	Home and appliances	desk	8	6
+Core	2290	2290	TV Stand	电视柜	Home and appliances	lowCabinet	8	4
+Core	2292	2292	Bookshelf	书架	Home and appliances	bookcase	6	8
+Core	2293	2293	Storage Rack	置物架	Home and appliances	shelves	6	8
+Core	2297	2297	Pillow	枕头	Home and appliances	Pillow	6	3
+Core	2298	2298	Quilt	被子	Home and appliances	Quilt	4	5
+Core	2302	2302	Towel	毛巾	Home and appliances	folded	2	2
+Core	2317	2317	Soup Pot	汤锅	Home and appliances	pot	3	2
+Core	2323	2323	Downlight	筒灯	Home and appliances	downlight	1	1
+Core	2335	2335	Food Storage Container	保鲜盒	Home and appliances	boxPack	2	2
+Core	2349	2349	Storage Box	收纳箱	Home and appliances	Chest	7	6
+Core	2350	2350	Clothes Hanger	衣架	Home and appliances	hanger	4	2
+Core	2357	2357	Mop	拖把	Home and appliances	mop	2	8
+Core	2359	2359	Insecticide Aerosol Spray	杀虫气雾剂	Home and appliances	spray	1	3
+Core	2361	2361	Toolbox	工具箱	Home and appliances	toolChest	4	3
+Core	2379	2379	Pressure Cooker	压力锅	Home and appliances	pressureCooker	3	2
+Core	2384	2384	Chopsticks	筷子	Home and appliances	chopsticks	1	3
+Core	2385	2385	Cutting Board	砧板	Home and appliances	cuttingBoard	4	3
+Core	2387	2387	Soup Ladle	汤勺	Home and appliances	ladle	3	1
+Core	2397	2397	Broom	扫把	Home and appliances	broom	2	7
+Core	2398	2398	Dustpan	簸箕	Home and appliances	dustpan	2	5
+Core	2400	2400	Cleaning Brush	刷子	Home and appliances	brush	2	1
+Core	2403	2403	T-Shirt	T恤	Clothing and bags	shirt	2	3
+Core	2405	2405	Jeans	牛仔裤	Clothing and bags	pants	3	3
+Core	2407	2407	Down Jacket	羽绒服	Clothing and bags	parka	3	4
+Core	2408	2408	Jacket	夹克	Clothing and bags	jacket	4	3
+Core	2409	2409	Athletic Footwear	运动鞋	Clothing and bags	sneaker	3	3
+Core	2411	2411	Leather Shoes	皮鞋	Clothing and bags	dressShoe	3	3
+Core	2416	2416	Luggage	行李箱	Clothing and bags	suitcase	4	5
+Core	2417	2417	Sunglasses	太阳镜	Clothing and bags	goggles	1	1
+Core	2428	2428	Flip-Flops	人字拖	Clothing and bags	sandal	2	3
+Core	2440	2440	Comb	梳子	Clothing and bags	comb	1	2
+Core	2463	2463	Infant Formula Milk Powder	婴童奶粉	Baby and toys	formula	2	3
+Core	2467	2467	Baby Stroller	婴儿车	Baby and toys	stroller	7	7
+Core	2483	2483	Building Blocks	积木	Baby and toys	blocks	3	2
+Core	2510	2510	Kids Scooter	儿童滑板车	Baby and toys	scooter	3	7
+Core	2522	2522	Pet Bowl	宠物碗	Pets	petBowl	2	2
+Core	2529	2529	Pet Carrier	宠物航空箱	Pets	crate	6	5
+Core	2546	2546	Aquarium	鱼缸	Pets	aquarium	6	5
+Core	2569	2569	Pencil	铅笔	Office and devices	pencil	1	3
+Core	2571	2571	Notebook	笔记本	Office and devices	notebook	2	3
+Core	2574	2574	Stapler	订书机	Office and devices	stapler	1	2
+Core	2581	2581	Calculator	计算器	Office and devices	calculator	1	2
+Core	2587	2587	Ergonomic Office Chair	办公椅	Office and devices	chair	6	6
+Core	2611	2611	Camera Lens	镜头	Office and devices	lens	2	2
+Core	2612	2612	Tripod	三脚架	Office and devices	tripod	1	6
+Core	2619	2619	Sedan	轿车	Vehicles	car	8	8
+Core	2621	2621	Pickup Truck	皮卡	Vehicles	pickup	8	8
+Core	2623	2623	Electric Bicycle	电动自行车	Vehicles	bike	8	4
+Core	2624	2624	Motorcycle	摩托车	Vehicles	motorbike	8	6
+Core	2625	2625	Tire	轮胎	Vehicles	tire	5	5
+Core	2627	2627	Automotive Battery	蓄电池	Vehicles	battery	3	2
+Core	2628	2628	Spark Plug	火花塞	Vehicles	sparkPlug	1	1
+Core	2630	2630	Air Filter	空气滤清器	Vehicles	filter	2	3
+Core	2639	2639	Car Vacuum Cleaner	车载吸尘器	Vehicles	carVac	2	4
+Core	2661	2661	Cement	水泥	Construction and hardware	cement	5	4
+Core	2673	2673	PVC Pipe	PVC管	Construction and hardware	pipe	1	8
+Core	2675	2675	Electrical Wire	电线	Construction and hardware	spool	2	3
+Core	2680	2680	Faucet	水龙头	Construction and hardware	faucet	2	2
+Core	2684	2684	Hinge	合页	Construction and hardware	hinge	1	1
+Core	2685	2685	Screw	螺丝	Construction and hardware	screw	1	1
+Core	2686	2686	Wrench	扳手	Construction and hardware	wrench	1	3
+Core	2703	2703	Red Brick	红砖	Construction and hardware	brickStack	2	3
+Core	2734	2734	Security Door	防盗门	Construction and hardware	door	6	8
+Core	2736	2736	Screwdriver	螺丝刀	Construction and hardware	driver	1	3
+Core	2737	2737	Combination Pliers (Linesman Pliers)	老虎钳	Construction and hardware	pliers	1	2
+Core	2738	2738	Needle-Nose Pliers	尖嘴钳	Construction and hardware	needleNose	1	2
+Core	2739	2739	Diagonal Cutting Pliers	斜口钳	Construction and hardware	sideCutters	1	2
+Core	2742	2742	Socket Wrench	套筒扳手	Construction and hardware	ratchet	1	3
+Core	2744	2744	Hammer	锤子	Construction and hardware	hammer	2	4
+Core	2745	2745	Angle Grinder	角磨机	Construction and hardware	grinder	2	4
+Core	2766	2766	Barbecue Grill	烧烤炉	Garden and camping	grill	5	5
+Core	2767	2767	Flashlight	手电筒	Garden and camping	flashlight	1	2
+Core	2768	2768	Binoculars	望远镜	Garden and camping	binoculars	2	2
+Core	2773	2773	Barbecue Tongs	烧烤夹	Garden and camping	tongs	1	4
+Core	2781	2781	Basketball	篮球	Sport and fitness	ball	3	3
+Core	2782	2782	Soccer Ball	足球	Sport and fitness	soccer	3	3
+Core	2783	2783	Volleyball	排球	Sport and fitness	volley	3	3
+Core	2784	2784	Table Tennis Ball	乒乓球	Sport and fitness	pingPong	1	1
+Core	2785	2785	Shuttlecock	羽毛球	Sport and fitness	shuttlecock	1	1
+Core	2786	2786	Tennis Ball	网球	Sport and fitness	tennis	1	1
+Core	2787	2787	Treadmill	跑步机	Sport and fitness	treadmill	8	6
+Core	2790	2790	Dumbbell	哑铃	Sport and fitness	dumbbell	3	2
+Core	2791	2791	Exercise Bike	健身车	Sport and fitness	spinBike	8	6
+Core	2793	2793	Rowing Machine	划船机	Sport and fitness	rower	8	4
+Core	2795	2795	Pull-up Bar	引体向上架	Sport and fitness	pullBar	5	8
+Core	2803	2803	Badminton Racket	羽毛球拍	Sport and fitness	racket	2	6
+Core	2805	2805	Table Tennis Racket	乒乓球拍	Sport and fitness	paddle	2	3
+Core	2810	2810	Tent	帐篷	Sport and fitness	tent	4	4
+Core	2824	2824	Skateboard	滑板	Sport and fitness	board	2	6
+Core	2825	2825	Inline Skates	轮滑鞋	Sport and fitness	skate	4	3
+Core	2836	2836	Sun Hat	遮阳帽	Sport and fitness	cap	2	2
+Core	2837	2837	Fire Extinguisher	灭火器	Safety	extinguisher	2	5
+Core	2838	2838	Smoke Alarm	烟雾报警器	Safety	smokeAlarm	2	2
+Core	2840	2840	Respirator Mask	防毒面具	Safety	gasMask	2	3
+Core	2841	2841	Safety Helmet	安全帽	Safety	helmet	3	2
+Core	2843	2843	Earplug	耳塞	Safety	earplugs	1	1
+Core	2849	2849	Emergency Radio	应急收音机	Safety	emergencyRadio	2	2
+Core	2850	2850	Reflective Vest	反光背心	Safety	vest	2	3
+Core	2857	2857	Lianhua Qingwen Capsules (Originator)	连花清瘟（原研药）	Health and home care	capsule	1	2
+Core	2863	2863	Adhesive Bandage	创可贴	Health and home care	bandage	1	1
+Core	2870	2870	Medical Cotton Swabs	医用棉签	Health and home care	swabs	1	1
+Core	2907	2907	Character Dictionaries	字典	Books and recordings	book	2	3
+Core	2908	2908	Maps	地图	Books and recordings	atlas	1	2
+Core	2913	2913	CD (Compact Disc)	CD	Books and recordings	dvd	2	1
+Core	2914	2914	Vinyl Records	黑胶唱片	Books and recordings	vinyl	3	3
+Core	2931	2931	Central Processing Unit	CPU	Semiconductors	chipPack	1	1
+Core	2958	2958	Large Silicon Wafers	大硅片	Semiconductors	wafer	3	3
+Core	2998	2998	VR Headset	VR头显	Semiconductors	headset	2	3
+Core	3001	13001	True Wireless Earbuds	TWS耳机	Semiconductors	earbuds	1	1
+Core	3003	13003	Foldable Smartphone	折叠屏手机	Semiconductors	foldPhone	1	1
+Core	3041	3041	Aviation Fuel	航空燃油	Aerospace materials	jetFuel	3	6
+Core	3120	3120	Large Commercial Aircraft	大型客机	Aircraft and spacecraft	plane	8	8
+Core	3121	3121	Helicopter	直升机	Aircraft and spacecraft	helicopter	8	8
+Core	3125	3125	Launch Vehicle	运载火箭	Aircraft and spacecraft	rocket	8	8
+Core	3126	3126	Communication Satellite	通信卫星	Aircraft and spacecraft	satellite	8	8
+Core	3165	3165	PV Module	光伏组件	Renewable energy	solarPanel	7	8
+Core	3167	3167	Nuclear Reactor	核反应堆	Renewable energy	reactor	8	8
+Core	3184	3184	Wind Turbine	风电整机	Renewable energy	windTurbine	8	8
+Core	3194	3194	Industrial Robotic Arm	工业机械臂	Robotics	robotArm	7	8
+Core	3196	3196	Humanoid Robot	人形机器人	Robotics	robot	5	8
+Core	3228	3228	AI Server	AI服务器	Advanced computing	serverRack	7	5
+Core	3266	3266	Metal 3D Printer	金属3D打印机	Advanced manufacturing	printer3d	8	8
+Core	3295	3295	Smart Door Lock	智能门锁	Connected home	smartLock	1	3
+Core	3308	3308	GaN Charger	氮化镓充电器	Connected home	charger	1	1
+Core	3319	3319	Carbon Fiber	碳纤维	Raw materials	carbonTow	2	2
+Core	3338	3338	Industrial Lubricant	工业润滑油	Raw materials	drum	3	6
+Core	3368	3368	Laser Cutting Machine	激光切割机	Industrial equipment	laserCutter	8	8
+Core	3390	3390	Air Compressor	空压机	Industrial equipment	compressor	5	6
+Core	3447	3447	Diesel Generator Set	柴油发电机组	Industrial equipment	engine	8	6
+Core	3449	3449	Mining Dump Truck	矿用自卸车	Industrial equipment	truck	8	8
+Core	3483	3483	O-ring	O型圈	Industrial automation	seal	1	1
+Core	3499	3499	Automated Assembly Line	自动化装配线	Process machinery	conveyor	8	7
+Core	3522	3522	Welding Electrode	焊条	Industrial supplies	weldRods	1	4
+Core	3554	3554	Smartphone	智能手机	Electronic components	phone	1	2
+Core	3563	3563	Motherboard	主板	Electronic components	motherboard	3	2
+Core	3569	3569	High-voltage Transformer	高压变压器	Energy and grid	transformer	7	7
+Core	3581	3581	High-speed Train	高速列车	Aerospace and transport	train	8	8
+Core	3583	3583	Container Ship	集装箱船	Aerospace and transport	containerShip	8	8
+Core	3588	3588	Off-road Vehicle	越野车	Aerospace and transport	suv	8	8
+Core	3608	3608	Insulin (Originator)	胰岛素（原研药）	Medicine and biotechnology	vial	1	1
+Core	3634	3634	Coffee	咖啡	Lifestyle brands	coffeeTin	1	2
+Core	3651	3651	Crude Oil	原油	Energy and mining	oilBarrel	5	6
+Core	3656	3656	Iron Ore	铁矿石	Energy and mining	ore	5	5
+Core	3673	3673	Hiking Boot	登山靴	Consumer brands	boot	3	3
+Core	3674	3674	Backpack	双肩背包	Consumer brands	backpack	3	4
+Core	3679	3679	Multi-purpose Vehicle	MPV	Consumer brands	van	8	8
+Core	H3001	3001	Floor Lamp	立灯	Shelter	FloorLight	3	8
+Core	H3002	3002	Wall Lamp	壁灯	Shelter	WallLight	2	3
+Core	H3003	3003	Mural	壁画	Shelter	Mural	8	6
+Core	H3004	3004	Neon Strip	霓虹灯带	Shelter	Neon	2	8
+Core	H3005	3005	Poster	海报	Shelter	Poster	6	1
+Core	H3101	3101	Ingredients	食材	Shelter	Ingredients	3	2
+Core	H3102	3102	Cooked Meal	熟食	Shelter	Meal	2	2
+Special	0666	666	Total Station	全站仪	Industrial machinery	totalStation	2	3
+Special	1000	1000	Eppendorf Pipette	Eppendorf移液器	Laboratory	pipette	1	3
+Special	1023	1023	Liquid Nitrogen Tank	液氮罐	Laboratory	dewar	4	5
+Special	1075	1075	96-Well Plate	96孔板	Laboratory	wellPlate	2	1
+Special	1161	1161	Cohiba Cigars	高希霸雪茄	Valuables	cigar	1	2
+Special	1170	1170	1980 Year of the Monkey Stamp (T46)	庚申年猴票	Collectibles	stamp	1	1
+Special	1222	1222	Polaroid SX-70	宝丽来SX-70	Collectibles	instantCamera	2	2
+Special	1329	1329	Antikythera Mechanism	安提基特拉机械	Antiques	antikythera	3	4
+Special	1341	1341	Marine Sextant	航海六分仪	Antiques	sextant	3	4
+Special	1376	1376	Jiahu Bone Flute	贾湖骨笛	Antiques	boneFlute	1	4
+Special	3074	3074	Single-crystal Turbine Blade	单晶涡轮叶片	Aerospace materials	blade	1	3
+Special	3101	13101	Spaceborne lidar	星载激光雷达	Aerospace materials	lidar	3	4
+Special	3133	3133	Star tracker	星敏感器	Aircraft and spacecraft	tracker	2	2
+Special	3135	3135	Hall Effect Thruster	霍尔推进器	Aircraft and spacecraft	thruster	2	3
+Special	3156	3156	Mars rover	火星车	Aircraft and spacecraft	rover	8	8
+Special	3169	3169	Tokamak Device	托卡马克装置	Renewable energy	tokamak	8	8
+Special	3197	3197	Quadruped Robot	四足机器人	Robotics	quadruped	6	5
+Special	3223	3223	Dilution Refrigerator	稀释制冷机	Advanced computing	cryostat	7	8
+Special	3252	3252	Deep Brain Stimulator	脑起搏器	Medical technology	stimulator	1	1
+Special	3256	3256	Manned Submersible	载人潜水器	Ocean and polar	submersible	8	8
+Special	3261	3261	Sonar	声呐	Ocean and polar	sonar	4	4
+Special	3264	3264	Icebreaker	破冰船	Ocean and polar	ship	8	8
+Special	3275	3275	Metallic Glass	金属玻璃	Advanced manufacturing	metalGlass	2	2
+Special	3366	3366	Five-axis Machining Center	五轴加工中心	Industrial equipment	machine	8	8
+Special	3462	3462	Flow Meter	流量计	Industrial automation	flowMeter	2	3
+Special	3487	3487	Plate Heat Exchanger	板式换热器	Process machinery	heatExchanger	6	5
+Special	3527	3527	Heat Shrink Tubing	热缩管	Industrial supplies	shrinkTube	1	4
+Special	3582	3582	Industrial Locomotive	工业机车	Aerospace and transport	locomotive	8	8
+Special	3616	3616	Vascular Stent	血管支架	Medicine and biotechnology	stent	1	1

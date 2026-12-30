@@ -1,0 +1,336 @@
+23|chair|41|chair
+23|desk|60|table
+23|crate|36|basket
+23|firstAid|38|tool set
+24|scooter|220|scooter
+24|sneaker|95|skates
+24|board|69|skateboard
+16|blade|44|knife
+16|kettle|30|flask
+16|appliance|95|grinder|noodle maker|mixer
+16|WallLight|42|wall lamp
+16|FloorLight|67|floor lamp
+16|jacket|29|raincoat
+16|bowl|22|wok
+16|phone|610|smartphone
+26|meter|54|shaver
+34|bioreactor|14500|bioreactor
+34|bottle|55|medium
+34|jar|380|resin
+34|ring|1550|lens|aligner
+34|bolt|1300|implant
+34|pump|69000|artificial heart
+36|ingot|290|alloy|metallic glass|magnetic material
+36|carbonSheet|150|composite|ceramic
+45|plc|2000|autonomous driving system
+47|wrench|22|hand tool
+47|roll|12|tape
+47|tin|14|coffee
+47|watch|6700|luxury watch
+47|handbag|1780|handbag
+49|watch|0|watch
+49|ring|0|ring|necklace|pendant|earrings|bracelet
+13|vase|680|crystal|porcelain|glassware
+13|pot|240|cookware|kitchenware
+13|blade|95|knives|knife
+13|headphones|340|headphone
+13|guitar|2100|guitar
+12|truck|48000|pickup
+12|bearing|150|wheelset|wheel brand
+12|helmet|160|helmet brand
+3,39|lathe|0|lathe|milling
+1,46|scanner|930000|mri|ct scanner
+1,46|meter|55|sphygmomanometer|pressure monitor
+40|component|18|contactor
+40|socket|46|breaker
+31|gasCylinder|950|hydrogen storage
+30|rocket|180000000|crewed spacecraft
+30|satellite|1400000000|station$
+0,26,34,46|vial|64000|gene editing therapy|car-t|cell therapy|cell and gene|oncology
+0,26,34,46|vial|57|vaccine|insulin|antibody|interferon|biosimilar
+0,26,34,46|vial|18|injection|injectable|infusion|penicillin|ceftriaxone|ceftazidime|meropenem|vancomycin|heparin|morphine|epinephrine|lidocaine|fentanyl|furosemide|atropine|cillin sodium
+0,26,34,46|bottle|9|oral liquid|syrup|drops|solution|fish oil
+0,26,34,46|capsule|12|capsule|softgel
+0,26,34,46|jar|23|protein powder|vitamin|calcium|melatonin|probiotic
+0,26,34,46|pouch|8|granule|powder|patch
+0,26,34,46|tube|8|cream|ointment|gel\b
+0,26,34,46|blister|6|ibuprofen|aspirin|paracetamol|acetaminophen|metformin|omeprazole|loratadine
+1,46|roll|7|bandage|gauze|suture|tape
+1,46|syringe|2|syringe$|needle$|catheter
+1,46|stretcher|265|stretcher|spine board|operating table
+1,46|brace|34|splint|brace|collar|binder|tourniquet
+1,46|pipe|8|tube|airway|infusion set|transfusion set
+1,46|pouch|6|granule|drainage bag|chest seal|ice pack|test strip
+1,46|scalpel|13|scalpel|chisel|curette|surgical probe|dental elevator|suction tip
+1,46|scissors|29|scissor|shear|rongeur
+1,46|stapler|65|stapl
+1,46|scope|1430|endoscope|laparoscope|arthroscope|gastroscope|bronchoscope|laryngoscope|otoscope|ophthalmoscope
+1,46|steth|99|stethoscope
+1,46|thermometer|18|thermometer
+1,46|meter|48|oximeter|glucose meter|sphygmomanometer|pressure monitor
+1,46|scanner|920000|mri|ct scanner
+1,46|machine|35000|x-ray|heart-lung|ecmo|analyzer|anesthesia machine|dialysis|sequencer|chromatography
+1,46|monitor|5600|ventilator|ultrasound|patient monitor|defibrillator|aed plus|electrocardiograph
+1,46|wheelchair|320|wheelchair
+1,46|vial|23|reagent|solution|disinfectant|alcohol|iodine
+1,46|machine|1260|pump|concentrator|sterilizer|incubator
+2,29,38,48|ingot|245|titanium|nickel|tungsten|cobalt|magnesium
+2,29,38,48|ingot|96|copper|bronze|brass
+2,29,38,48|drum|72|paint|resin|acid|solvent|fluid|alcohol|acetone|ethanol|benzene|acetate|lubricant
+2,29,38,48|gasCylinder|125|argon|oxygen|helium|nitrogen|acetylene|hydrogen|gas\b
+2,29,38,48|sack|33|powder|granule|pellet|hydroxide|sulfate|carbonate|chloride|polyethylene$|polypropylene$
+2,29,38,48|spool|65|fiber$|wire|rope|filament|prepreg
+2,29,38,48|carbonSheet|55|sheet|composite|panel|plate$|fabric|cloth|glass|ceramic
+2,29,38,48|weldRods|32|rod$|rebar|electrode
+2,29,38,48|oilBarrel|110|fuel|oil\b|gasoline|diesel|kerosene
+2,29,38,48|blade|55|blade|cutter|cutting|mill$|drill|insert
+2,29,38,48|grindingWheel|17|disc|grinding|abrasive|wheel|sandpaper
+2,29,38,48|bearing|19|bearing
+2,29,38,48|bolt|3|bolt|screw|fastener|nut$|rivet
+2,29,38,48|gearMesh|54|gear|coupling|sprocket|chain
+2,29,38,48|pipe|26|tube|pipe|hose|hollow
+2,29,38,48|roll|12|seal|gasket|o-ring|belt|washer
+3,39,41|machine|128000|five.axis|machining center|cnc
+3,39,41|lathe|14500|lathe|milling
+3,39,41|truck|78000|truck|forklift|bulldozer|loader|excavator|crane|tractor
+3,39,41|engine|24500|diesel|generator|engine
+3,39,41|pump|580|motor|pump|actuator|cylinder
+3,39,41|compressor|1300|compressor|blower|vacuum
+3,39,41|conveyor|16000|conveyor|assembly line|packaging line|automation system
+3,39,41|heatExchanger|14500|heat exchanger|chiller|radiator
+3,39,41|gearMesh|720|gear|reducer|rotary
+3,39,41|laserCutter|58000|laser
+3,39,41|printer3d|83000|3d printer|additive
+3,39,41|faucet|165|valve
+3,39,41|robotArm|22500|robot arm|industrial robot|scara|end effector
+3,39,41|robot|14000|logistics robot|mobile robot|agv
+3,39,41|plc|585|controller|drive|plc|inverter
+3,39,41|filter|210|filter|separator
+3,39,41|reactor|24000|boiler|reactor|vessel|tank|collector|treatment
+3,39,41|cryostat|2100000|quantum|superconducting
+3,39,41|meter|370|meter|tester|gauge|level|caliper|micrometer|detector
+3,39,41|monitor|680|oscilloscope|analyzer
+3,39,41|lamp|280|light
+4,28,33,43|laptop|1050|laptop|notebook computer
+4,28,33,43|pcb|590|graphics card|motherboard|mainboard|memory module|ram module|accelerator
+4,28,33,43|serverRack|16500|server|supercomputer|workstation|data center
+4,28,33,43|chipPack|370|processor|cpu|gpu|processing unit|quantum chip
+4,28,33,43|chipPack|19|chip|microcontroller|integrated circuit
+4,28,33,43|component|0.85|resistor|capacitor|diode|transistor|inductor|fuse|mlcc|relay|mosfet
+4,28,33,43|wafer|1200|wafer|foundry
+4,28,33,43|machine|135000000|lithography
+4,28,33,43|gasCylinder|630|specialty gas
+4,28,33,43|spool|25|fiber|cable|wire$
+4,28,33,43|sensor|34|sensor|detector|gyroscope|lidar|radar
+4,28,33,43|radio|86|radio|handset|walkie
+4,28,33,43|router|135|router|switch|modem|gateway|access point
+4,28,33,43|pcb|52|module|raspberry|arduino|board|converter|adapter|driver|ssd|nvme
+4,28,33,43|battery|76|battery|batteries|lithium|power supply|power bank
+4,28,33,43|monitor|210|monitor|display|screen|oled|backlight
+4,28,33,43|goggles|375|vr |ar glasses
+4,28,33,43|solarPanel|185|solar|photovoltaic
+5|cow|1700|cow|cattle|buffalo
+5|pig|165|\bpig\b
+5|goat|230|goat|sheep
+5|horse|2900|horse|donkey|mule
+5|bird|18|chicken|duck|goose|pigeon|turkey|quail
+5|fish|1.2|fry|crayfish
+5|pet|330|dog|collie|rabbit
+5|tractor|23500|tractor|harvester|seeder|transplanter
+5|pump|370|irrigation|pump
+5|bottle|15|herbicide|pesticide|insecticide|fungicide|solution|spray
+5|pottedPlant|8|seedling|sapling|rootstock|cutting
+5|wheat|4|wheat|barley|rye|oat
+6,46|microscope|1200|microscope
+6,46|bioreactor|12000|fermenter|bioreactor
+6,46|petri|9|dish|plate|agar|culture
+6,46|pipette|135|pipette
+6,46|machine|5100|centrifuge|incubator|autoclave|cycler|shaker|spectrometer|reader|cabinet|freezer
+6,46|syringe|6|syringe|needle
+6,46|bottle|45|medium|buffer|water|ethanol
+7,8|coin|38|silver coin
+7,8|coin|3200|gold coin|krugerrand|philharmonic
+7,8|ingot|10500|gold bar
+7,8|ingot|1100|ingot
+7,8|stamp|285|stamp|revenue|postal
+7,8|book|4800|edition|comic|manuscript
+7,8|handbag|7600|bag|birkin|kelly|chanel
+7,8|bottle|690|wine|lafite|whisky|champagne|ch.teau
+7,8|ring|3200|ring\b|necklace|earring|bracelet
+9|scroll|0|scroll|calligraphy| tie\b|letter|silk|bamboo slips
+9|vase|0|vase|bottle|jar|ewer|urn|porcelain|zun |amphora
+9|ding|0|ding\b|cauldron|vessel|tripod
+9|biDisk|0|jade|disk|disc
+9|bowl|0|cup|bowl|basin|plate
+9|relic|0|statue|sculpture|bust|head|stele|figurine|sphinx|venus|terracotta|mask
+9|blade|0|sword|dagger|axe
+10,11,12,13|ring|3100|diamond|fine jewelry|jewellery|jewelry brand|goldsmith
+10,11,12,13|sneaker|220|shoe|footwear|sneaker|boot
+10,11,12,13|watch|7100|watch
+10,11,12,13|pen|350|writing instrument|fountain pen
+10,11,12,13|goggles|205|sunglasses|eyewear|spectacle|goggle
+10,11,12,13|backpack|190|backpack|rucksack
+10,11,12,13|jacket|245|jacket|outerwear|outdoor apparel|workwear
+10,11,12,13|tin|75|cigar|tea brand
+10,11,12,13|motorbike|13900|motorcycle|motocross|motorbike
+10,11,12,13|piano|18700|piano|steinway
+10,11,12,13|speaker|750|audio|sound system|speaker
+10,11,12,13|chair|850|furniture|chair
+14|carton|3|milk|yogurt|cream\b|soy milk
+14|can|3|canned|cola|beer|soda|energy drink|sparkling
+14|bottle|2|water|juice|drink|tea beverage
+14|bottle|6|vinegar|sauce|oil|syrup|wine|liquor
+14|jar|6|jam|paste|honey|butter|salt|pepper|spice|powder|bean curd
+14|sack|4|flour|^rice$|grain|sugar
+14|bread|4|bread|cake|pastry|bun|toast
+14|fish|10|^fish$|salmon|tuna|carp|trout
+14|egg|4|egg\b|eggs
+14|banana|2|banana
+14|carrot|2|carrot|radish|cucumber|corn|eggplant|pepper$|zucchini|chili
+14|leaf|3|cabbage|lettuce|spinach|broccoli|cauliflower|celery|leek|greens|cilantro
+14|apple|3|apple|orange|grape|melon|peach|berry|pear|tomato|potato|lemon|mango|onion|garlic|fruit|cherry
+14|tin|10|tea$|coffee|cocoa
+14|bowl|3|instant noodle|ramen
+15,26,47,49|spray|7|spray|freshener|degreaser|glass cleaner
+15,26,47,49|pumpBottle|10|shampoo|lotion|wash|conditioner|soap liquid|shower gel|sanitizer
+15,26,47,49|lipstick|17|lip |lipstick|mascara|eyeliner|brow
+15,26,47,49|tube|8|toothpaste|sunscreen|cleanser|hand cream|gel$
+15,26,47,49|toothbrush|6|toothbrush|dental floss
+15,26,47,49|perfume|69|perfume|fragrance
+15,26,47,49|soap|3|soap
+15,26,47,49|tissue|5|tissue|wipes|paper
+15,26,47,49|bottle|15|oil|water|toner|serum|liquid|remover|mouthwash
+16|sofa|680|sofa|couch
+16|chair|139|chair|stool
+16|bed|460|^bed$|bunk
+16|desk|210|table$|desk
+16|cabinet|390|wardrobe|cabinet|shelf|bookshelf|rack$
+16|fridge|850|refrigerator|fridge|freezer
+16|washer|590|washer|washing machine|clothes dryer
+16|fan|48|fan\b
+16|monitor|380|television|tv\b|projector
+16|pot|49|cooker|pot\b|steamer|pan$|griddle
+16|kettle|35|kettle|thermos|teapot
+16|oven|165|oven|microwave|dishwasher|sterilizer|toaster
+16|bowl|14|bowl|dish$|plate$
+16|roll|7|wrap|paper towel
+16|spray|7|spray|repellent
+16|umbrella|23|umbrella
+16,17,18,23,24,47,49|backpack|78|backpack|rucksack|schoolbag
+16,17,18,23,24,47,49|handbag|0|handbag|wallet|purse|shoulder bag|tote|leather bag
+16,17,18,23,24,47,49|suitcase|125|suitcase|luggage
+16,17,18,23,24,47,49|sneaker|95|shoe|boot|sandal|slipper|sneaker
+16,17,18,23,24,47,49|pants|39|jeans|pants|trousers|shorts|leggings
+16,17,18,23,24,47,49|jacket|65|coat|jacket|shirt|hoodie|sweater|parka|apparel|wear$|top$
+16,17,18,23,24,47,49|cap|19|hat$|cap$|beanie
+16,17,18,23,24,47,49|folded|24|towel|sock|scarf|blanket|sheet|pillowcase
+16,17,18,23,24,47,49|ring|0|ring$|bracelet|bangle|necklace|earring|belt
+18,19|sack|27|pet food|dog food|cat food|litter|diaper
+18,19|tin|29|formula|milk powder|cereal
+18,19|tissue|6|wipes
+18,19|teddy|25|doll|teddy|plush
+18,19|robot|48|robot|figure
+18,19|car|29|model|toy car
+18,19|crate|36|carrier|cage|box|stroller
+18,19|bottle|13|shampoo|cleaner
+18,19|book|10|book
+18,19|ball|8|ball
+20|stapler|7|stapler|punch
+20|notebook|4|notebook|folder|paper|pad\b
+20|tripod|79|tripod|stand
+20|roll|4|tape
+20|laptop|925|laptop|notebook computer
+20|phone|385|tablet
+21,45,49|motorbike|9500|motorcycle|motorbike|scooter
+21,45,49|truck|63500|truck|lorry|commercial vehicle|pickup|bus\b
+21,45,49|car|86000|luxury|sports car
+21,45,49|car|28000|sedan|suv|passenger car|coupe|hybrid vehicle|electric vehicle|automobile|economy car
+21,45,49|tire|135|tire|wheel
+21,45,49|bottle|32|oil|fluid|coolant|antifreeze|wax
+21,45,49|battery|150|battery
+21,45,49|gearMesh|620|brak|transmission
+21,45,49|chipPack|125|chip
+21,45,49|engine|3800|automotive engine
+21,45,49|dumbbell|685|strength training
+22,23,24,25,42|spool|18|wire|cable|rope|hose|cord|fishing line
+22,23,24,25,42|pipe|14|pipe|tube|tubing
+22,23,24,25,42|carbonSheet|34|sheet|plywood|fiberboard|panel
+22,23,24,25,42|weldRods|18|rebar|rod$|electrode
+22,23,24,25,42|faucet|45|faucet|shower|valve
+22,23,24,25,42|hammer|19|^hammer|claw hammer|mallet|axe
+22,23,24,25,42|pliers|23|pliers|shears|tongs|cutter|pruner
+22,23,24,25,42|driver|9|screwdriver|hex key
+22,23,24,25,42|wrench|23|wrench|spanner
+22,23,24,25,42|saw|42|saw\b
+22,23,24,25,42|bolt|2|screw|nail|bolt|rivet
+22,23,24,25,42|roll|6|tape|wipe
+22,23,24,25,42|tube|9|adhesive|sealant|grease|glue
+22,23,24,25,42|sack|14|cement|fertilizer|soil|powder
+22,23,24,25,42|shovel|24|shovel|spade|rake
+22,23,24,25,42|pottedPlant|14|plant|flower pot|flowerpot
+22,23,24,25,42|flashlight|32|flashlight|torch|headlamp
+22,23,24,25,42|tent|148|tent
+22,23,24,25,42|grill|89|stove|grill|barbecue
+22,23,24,25,42|goggles|24|glasses|goggles|binocular|mask|respirator
+22,23,24,25,42|treadmill|799|treadmill|elliptical
+22,23,24,25,42|roll|24|mat$
+22,23,24,25,42|bike|360|exercise bike|bicycle$
+22,23,24,25,42|sensor|35|alarm|detector
+22,23,24,25,42|helmet|49|helmet
+22,23,24,25,42|gasCylinder|13|canister
+27|vinyl|29|vinyl
+30,45,35|satellite|68000000|satellite$|spacecraft|station$|probe$|orbiter
+30,45,35|solarPanel|360000|solar array
+30,45,35|rocket|58000000|launch vehicle|rocket$|missile
+30,45,35|helicopter|9700000|helicopter|rotorcraft
+30,45,35|engine|3500000|engine|turbofan|turboprop
+30,45,35|drone|7400|drone|unmanned aerial|uav$|take.off
+30,45,35|plane|98000000|commercial aircraft|airliner|wide.body
+30,45,35|plane|3100000|general aviation|light aircraft
+30,45,35|submersible|1700000|submersible|underwater vehicle|underwater robot
+30,45,35|spool|3900|cable
+30,45,35|sensor|85000|radar|lidar|avionics
+30,45,35|ship|128000000|icebreaker|ship$|vessel$
+31,44|windTurbine|3100000|wind turbine$|wind generator
+31,44|bearing|72000|bearing
+31,44|gearMesh|210000|gearbox
+31,44|blade|145000|blade
+31,44|pipe|13000|pipe
+31,44|faucet|54000|valve
+31,44|battery|1200|battery|fuel cell|storage
+31,44|plc|975|inverter|converter
+31,44|reactor|4800000000|nuclear reactor|tokamak
+31,44|engine|12000000|steam turbine|gas turbine
+31,44|transformer|620000|transformer
+32|car|38000|vehicle$|car$
+32|plc|810|controller
+32|robot|19000|humanoid|service robot|delivery|cleaning|quadruped
+32|robotArm|27000|arm|industrial|collaborative
+34|vial|890|vaccine
+35|sonar|34000|sonar
+36|sack|265|powder
+37|socket|30|socket|switch
+37|sensor|65|lock|sensor|doorbell
+37|lamp|19|bulb|light
+37|phone|179|e-reader
+40|pump|185|cylinder|actuator
+40|bearing|22|seal|ring
+40|meter|290|meter|gauge
+*|Drill|125|power tool$|cordless drill|impact drill|hammer drill|electric drill|drill driver
+*|phone|670|smartphone|mobile phone
+*|watch|235|smartwatch|sports watch|wristwatch|smart band|luxury watch
+*|cameraProp|590|camera|camcorder|projector|camera lens
+*|headphones|148|headphone|earbud|earphone|headset
+*|speaker|110|speaker|soundbar
+*|lamp|64|lamp|lantern|ceiling light
+*|gasCylinder|145|gas cylinder|oxygen cylinder
+*|jacket|34|protective suit|gown
+*|glove|14|glove
+*|goggles|19|mask|respirator|goggle
+*|hammer|22|hammer$
+*|drone|365|drone
+*|bottle|14|bottle$
+*|ball|24|soccer ball|basketball|volleyball
+*|battery|120|battery$
+*|sensor|95|sensor$
+*|chair|0|designer chair

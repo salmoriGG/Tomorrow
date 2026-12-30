@@ -1,0 +1,144 @@
+stickVac 2264
+scrubber 2326
+carVac 2639
+dryer 2266
+heatGun 643
+iron 2268
+coffeeMaker 2255
+riceCooker 2245 2309 2310 2312 2377
+pressureCooker 2246 2379
+pan 2240 2315 2316
+flask 2237 2319 2380 2381 2478
+hood 2257
+aircon 2261
+bulb 2243 3296
+downlight 2322 2323
+shelves 2293 2351
+bookcase 2292
+lowCabinet 2290 2291
+pullBar 2795
+screw 2685 2718
+twistBit 538 540 3359 3360
+sparkPlug 2628
+hinge 2684
+seal 443 548 555 3482 3483 3484
+adjustable 650
+pipeWrench 653
+ratchet 651 2742
+hexKeys 652
+crowbar 658
+hoe 989
+rake 991
+tongs 2773
+tweezers 290 291
+forceps 296 317
+hammer 307
+kitchenKnife 994 2238 2318
+level 664
+crutches 368
+shirt 2403 2404 2456 3640 3642 3650
+parka 2356 2407 2423 2445 2446 2447 3639
+vest 2455 2850
+boot 2412 2427 2459 2808 3673
+skate 2512 2825
+dressShoe 2411
+sandal 2428
+shuttlecock 2785
+digitalWatch 1144 2513 2809 3000 3303
+lighter 1153
+charger 3308
+handbag 1152
+pen 1155 1289
+bottle 1158 2056 2080
+tube 3363 3032
+watch 1230
+vinyl 1208 1209
+laptop 1215 1216
+cameraProp 1221 1222
+phone 1217
+radio 1229
+book 1283 1304
+brickStack 1255
+folded 1296
+cell 810 3557
+meter 665 3408
+spool 3384
+fridge 1022
+vial 1073
+lens 3677
+chipPack 3446
+chair 3595
+speaker 2849
+suv 2620 3586 3588 3602
+pickup 2621
+van 3679
+train 3581
+locomotive 3582
+spinBike 2791
+forklift 622
+excavator 3448
+tractor 3450
+windTurbine 3458
+rover 3155 3156
+robotArm 3159
+pouch 3158 2141 2144
+pcb 3132 3149
+sensor 3133
+component 3138 3217
+wafer 3175
+potato 846
+pumpkin 859
+melon 860 864 865
+onion 876 1997
+garlic 877 1998
+orange 1979 1991
+lemon 1992
+kiwi 1981
+berries 1982
+cherries 1983
+lychee 1988
+avocado 1985
+mango 1989
+tomato 1993
+strawberry 889
+pineapple 1990
+mushroom 2001
+enoki 2000
+cucumber 861 863 1994
+chili 1999
+beans 882 883 884
+cabbage 866 867 1995
+broccoli 870
+cauliflower 869
+scallion 873 874 875
+ginger 878 1163
+shrimp 2133
+crayfish 946
+roundFruit 1987 2094
+dragonFruit 1986
+durian 1984
+rabbit 928
+duck 932
+goose 934
+soccer 2782
+volley 2783
+pingPong 2784
+tennis 2786
+paddle 2805
+snips 993 2764
+sideCutters 2739
+needleNose 2738
+comb 2440 2525
+mop 2357
+brush 2399 2400
+dustpan 2398
+earplugs 2843
+cigar 1161
+jar 1166
+pouch 1164
+lumber 1169
+instrument 1241
+piano 1242
+handheld 1211
+keyboardDeck 1218
+retroConsole 1212 1213 2616 3556

@@ -1,0 +1,290 @@
+Pharmaceuticals
+Antimicrobials blister 24
+Pain and emergency drugs vial 16
+Long-term care blister 22
+Vaccines vial 55
+Medical equipment
+First aid firstAid 14
+Surgical instruments forceps 48
+Diagnostics monitor 320
+Industrial materials
+Steel and metals ingot 42
+Polymers and composites carbonSheet 38
+Chemicals and oils drum 46
+Welding and abrasives weldRods 22
+Mechanical parts bearing 18
+Industrial machinery
+Machine tools machine 18500
+Power and lifting pump 840
+Tools and meters meter 120
+Electronics
+Computing pcb 95
+Communications and sensing radio 78
+Components and power chipPack 4
+Agriculture
+Crop seed seedBag 7
+Garden seed seedBag 3
+Livestock and aquaculture crate 75
+Farm supplies sack 29
+Laboratory
+Laboratory equipment microscope 2400
+Reagents and supplies vial 95
+Valuables
+Precious metals and gems gem 2200
+Watches and luxury goods watch 9400
+Collectibles
+Stamps and coins coin 460
+Modern collectibles card 1500
+Antiques
+Traditional vessels vase 25000
+Art and antiquities frame 2500000
+Heritage artifacts ding 9000000
+Calligraphy and paintings scroll 6400000
+World heritage frame 22000000
+Luxury brands
+Fashion and leather handbag 1800
+Jewelry and watches watch 6800
+Fragrance and accessories perfume 175
+Cellar and tea bottle 145
+Apparel brands
+Sports and workwear sneaker 110
+Outdoor apparel jacket 230
+Climbing and trekking backpack 175
+Transport and outdoors
+Eyewear goggles 120
+Off-road vehicles car 46000
+Bicycles bike 1650
+Cycle components gearMesh 190
+Paddling kayak 1150
+Audio and design
+Imaging and audio cameraProp 1450
+Music and interiors guitar 2400
+Food and beverages
+Staples sack 4
+Meat and dairy wrap 7
+Fresh produce apple 3
+Drinks bottle 2
+Condiments bottle 4
+Convenience food pouch 4
+Snacks pouch 3
+Seasoning and dry food jar 5
+Tea and coffee tin 9
+Soy and dairy carton 3
+Spirits bottle 29
+Frozen food wrap 7
+Confectionery pouch 3
+Seafood fish 11
+Snack packs pouch 4
+Personal care
+Hair and body care pumpBottle 8
+Skin care jar 19
+Hair and beauty bottle 16
+Cleaning spray 5
+Hair and makeup lipstick 12
+Cosmetics jar 18
+Paper and hygiene boxPack 6
+Personal accessories pouch 5
+Home and appliances
+Furniture and textiles sofa 280
+Home appliances appliance 135
+Furniture cabinet 310
+Linens folded 32
+Kitchenware pot 65
+Cleaning and storage tissue 5
+Lighting lamp 36
+Small appliances appliance 90
+Food storage boxPack 8
+Storage and laundry crate 24
+Rain and cleaning broom 18
+Home hardware firstAid 37
+Kitchen appliances appliance 150
+Cooking utensils pot 27
+Furniture and organizers cabinet 85
+Lamps lamp 49
+Cleaning tools broom 12
+Clothing and bags
+Clothing jacket 42
+Performance wear jacket 70
+Accessories handbag 42
+Tops jacket 49
+Bottoms pants 40
+Underwear folded 14
+Footwear and bags sneaker 89
+Baby and toys
+Baby care babyBottle 19
+Toys blocks 24
+Baby food tin 12
+Nursery supplies pouch 17
+Children and play teddy 28
+Pets
+Pet food sack 30
+Pet accessories petBowl 19
+Office and devices
+Stationery pen 3
+Office machines appliance 210
+Mobile and computing phone 44
+Photo and audio cameraProp 380
+Vehicles
+Vehicles car 32500
+Parts and fluids tire 78
+Car accessories meter 35
+Construction and hardware
+Masonry and boards brickStack 24
+Paint and adhesives tin 32
+Pipes and wiring pipe 15
+Fixtures and tools faucet 43
+Building supplies sack 19
+Doors and locks door 360
+Hand tools wrench 16
+Power tools Drill 129
+Electrical fittings socket 8
+Tape and sundries spool 6
+Garden and camping
+Gardening pottedPlant 22
+Camping and grilling grill 49
+Garden supplies wateringCan 20
+Outdoor dining shovel 28
+Sport and fitness
+Balls ball 25
+Exercise dumbbell 66
+Water sports goggles 30
+Racquet sports racket 65
+Outdoor equipment tent 145
+Cycling and angling helmet 42
+Skating board 87
+Camping gear lamp 39
+Safety
+Fire and security extinguisher 45
+Personal protection helmet 34
+Emergency supplies firstAid 38
+Health and home care
+Nonprescription drugs blister 11
+Supplements jar 24
+Home care brace 30
+Books and recordings
+Books and press book 13
+Audio and video dvd 18
+Literature book 17
+Media dvd 25
+Semiconductors
+Chips and processors chipPack 235
+Semiconductor materials wafer 470
+Fab equipment machine 2450000
+Displays and optics monitor 220
+Wearables and VR goggles 380
+Aerospace materials
+Structural metals ingot 620
+Advanced composites carbonSheet 320
+Aircraft supplies carbonSheet 440
+Prepreg and resins spool 290
+Engine parts blade 2600
+Spacecraft parts carbonSheet 17000
+Propulsion and testing engine 920000
+Aircraft and spacecraft
+Aircraft and propulsion plane 32000000
+Rockets and satellites satellite 53000000
+Low altitude aviation drone 14000
+Spacecraft and probes satellite 470000000
+Renewable energy
+Cells and hydrogen battery 230
+Solar and wind solarPanel 140
+Nuclear power reactor 3500000000
+Photovoltaics solarPanel 125
+Wind power windTurbine 168000
+Nuclear and storage reactor 370000
+Robotics
+Robots robotArm 32000
+Driver assistance sensor 650
+Service robots robot 11500
+Advanced computing
+Quantum technology cryostat 3600000
+Compute infrastructure serverRack 18500
+Advanced computing cryostat 930000
+Medical technology
+Biopharmaceuticals vial 16500
+Implants and instruments sensor 17500
+Ocean and polar
+Deep ocean submersible 2400000
+Polar exploration sonar 195000
+Advanced manufacturing
+Additive manufacturing printer3d 189000
+Industrial lasers laserCutter 39000
+Advanced materials sack 95
+Connected home
+Smart home smartSpeaker 73
+Wearables and devices watch 198
+Raw materials
+Metals and alloys ingot 78
+Polymers and composites carbonSheet 58
+Chemicals and gases gasCylinder 145
+Aviation materials carbonSheet 460
+Metals and ceramics ingot 130
+Cutting tools blade 49
+Industrial equipment
+Machining machine 89000
+Semiconductor equipment machine 1250000
+Lasers and additive manufacturing laserCutter 62000
+Drives and valves pump 2100
+Automation and robots robotArm 38000
+Industrial metrology meter 16500
+Actuators and transmission pump 820
+Fluid filtration filter 760
+Environmental equipment reactor 28000
+Industrial electrics plc 1700
+Aviation and industry engine 630000
+Heavy equipment truck 162000
+Industrial automation
+Measurement sensor 115
+Drives and switching plc 355
+Pneumatics and hydraulics faucet 140
+Process machinery
+Process equipment heatExchanger 28500
+Plastics and packaging machine 47000
+Production lines conveyor 225000
+Industrial supplies
+Consumables roll 21
+Protective gear goggles 32
+Battery materials sack 175
+Welding weldRods 38
+Insulation and connections spool 24
+Electronic components
+Components and sensors chipPack 5
+Optics and displays cameraProp 910
+Computing and networking pcb 320
+Consumer electronics phone 565
+Cells and modules battery 65
+Wafer and computing hardware wafer 660
+Energy and grid
+Power generation transformer 2360000
+Aerospace and transport
+Aircraft systems plane 26500000
+Space exploration satellite 360000000
+Drone equipment pcb 285
+Road and rail car 38500
+Passenger and freight car 44000
+Vehicle systems engine 1700
+Aircraft and platforms plane 57000000
+Automotive brands car 39000
+Medicine and biotechnology
+Medicines vial 135
+Medical devices monitor 16000
+Lab technology machine 56000
+Brand medicines blister 35
+International pharmaceuticals vial 195
+Lifestyle brands
+Food and drink bottle 16
+Luxury and fashion handbag 1950
+Industrial brands Drill 95
+Personal care jar 37
+Fashion jacket 150
+Energy and mining
+Petrochemicals oilBarrel 78
+Minerals and battery inputs ore 145
+Consumer brands
+Jewelry and watches watch 4200
+Leather and fashion folded 245
+Footwear and outdoors sneaker 145
+Beauty and care jar 124
+Imaging cameraProp 740
+Automotive and sport car 63500
+Designer furniture chair 890

@@ -1,0 +1,7 @@
+3001	2	4	FloorLight	12	Home	Floor Lamp	A weighted reading light with an adjustable colour temperature. Requires power.
+3002	2	2	WallLight	12	Home	Wall Lamp	A compact wall-mounted utility light. Needs power and a supporting wall.
+3003	4	2	Mural	12	Home	Mural	A wide wall panel for locally selected artwork.
+3004	4	1	Neon	12	Home	Neon Strip	A flexible illuminated strip for powered wall installations.
+3005	2	3	Poster	12	Home	Poster	A vertical print mount for local pictures.
+3101	1	1	Ingredients	13	Food	Ingredients	A sealed portion of mixed ingredients for the kitchen.
+3102	1	1	Meal	13	Food	Cooked Meal	A prepared portion ready to eat.
