@@ -1,0 +1,1637 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>品类通用建模总览 · 49 类</title>
+<style>
+  :root { --bg:#0d0e10; --panel:#15171b; --panel2:#1b1d22; --line:#2b2d33; --gold:#c7a66a; --ink:#ebe6db; --mut:#8d887d; }
+  * { box-sizing: border-box; }
+  html, body { margin:0; height:100%; background:var(--bg); color:var(--ink); overflow:hidden;
+    font-family:"Segoe UI","Microsoft YaHei","PingFang SC","Noto Sans SC",sans-serif; }
+  #app { display:grid; grid-template-columns:340px 1fr; height:100vh; }
+  #side { background:linear-gradient(180deg,#14161a,#0f1012); border-right:1px solid var(--line); display:flex; flex-direction:column; min-height:0; z-index:2; }
+  #sideHead { padding:18px 18px 8px; }
+  h1 { margin:0; font-size:16px; font-weight:600; letter-spacing:.08em; }
+  .sub { margin-top:4px; font-size:10px; color:var(--mut); letter-spacing:.18em; text-transform:uppercase; }
+  #controls { padding:8px 14px 10px; display:flex; gap:6px; flex-wrap:wrap; }
+  .btn { background:var(--panel2); color:#d6d0c4; border:1px solid var(--line); border-radius:7px; padding:6px 9px; font-size:11px; cursor:pointer; transition:.15s; }
+  .btn:hover { border-color:#6d5a3d; color:#fff; }
+  .btn.on { border-color:var(--gold); color:#f2dfb8; background:#231f18; }
+  #handWrap { display:flex; align-items:center; gap:7px; padding:0 16px 10px; font-size:11px; color:var(--mut); }
+  #handWrap input { flex:1; accent-color:var(--gold); }
+  #handVal { width:32px; text-align:right; color:#c9b68e; }
+  #gallery { flex:1; overflow:auto; padding:4px 10px 18px; display:grid; grid-template-columns:1fr 1fr; gap:7px; align-content:start; }
+  #gallery::-webkit-scrollbar { width:7px; }
+  #gallery::-webkit-scrollbar-thumb { background:#2f3137; border-radius:4px; }
+  .card { background:#191b1f; border:1px solid #272a30; border-radius:9px; padding:5px; cursor:pointer; transition:.14s; display:flex; flex-direction:column; gap:4px; }
+  .card:hover { border-color:#6b5a3c; transform:translateY(-1px); }
+  .card.active { border-color:var(--gold); box-shadow:0 0 0 1px rgba(199,166,106,.35) inset; background:#1c1a16; }
+  .card img { width:100%; aspect-ratio:4/3; object-fit:cover; display:block; border-radius:5px; background:#0d0e10; }
+  .card .name { font-size:10.5px; line-height:1.25; color:#d7d1c5; min-height:26px; }
+  .card .idx { position:relative; }
+  #main { position:relative; min-width:0; min-height:0; background:radial-gradient(120% 90% at 50% 35%, #292b31 0%, #17181c 48%, #0c0d0f 100%); overflow:hidden; }
+  #gl { position:absolute; inset:0; width:100%; height:100%; display:block; cursor:grab; }
+  #gl:active { cursor:grabbing; }
+  #title { position:absolute; left:30px; top:24px; pointer-events:none; text-shadow:0 2px 22px rgba(0,0,0,.85); }
+  #title .cn { font-size:30px; font-weight:600; letter-spacing:.06em; }
+  #title .en { margin-top:5px; font-size:11px; color:#b7b1a4; letter-spacing:.17em; text-transform:uppercase; }
+  #tag { position:absolute; right:24px; top:24px; font-size:10.5px; color:#d7be8b; border:1px solid #4a4030; background:rgba(16,17,20,.72); padding:7px 11px; border-radius:999px; letter-spacing:.1em; backdrop-filter:blur(8px); }
+  #notes { position:absolute; left:30px; bottom:24px; width:min(470px, calc(100% - 60px)); background:rgba(14,15,18,.74); border:1px solid #2d2f35; border-radius:11px; padding:12px 15px; font-size:11.5px; line-height:1.68; color:#b9b3a7; backdrop-filter:blur(10px); }
+  #notes b { color:#e9e0ce; font-weight:600; }
+  #hint { position:absolute; right:24px; bottom:24px; font-size:10.5px; line-height:1.7; text-align:right; color:#7c7972; pointer-events:none; }
+  #loading { position:absolute; inset:0; z-index:5; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:10px; background:#0d0e10; color:#c7a66a; font-size:11px; letter-spacing:.25em; }
+  #loading .bar { width:180px; height:2px; background:#24262b; overflow:hidden; border-radius:2px; }
+  #loading .bar i { display:block; height:100%; width:0; background:var(--gold); transition:width .18s; }
+  #title .num { display:inline-block; font-size:12px; color:var(--gold); margin-right:10px; letter-spacing:.08em; vertical-align:middle; }
+  @media (max-width:860px) {
+    #app { grid-template-columns:1fr; grid-template-rows:54vh 46vh; }
+    #main { order:1; } #side { order:2; border-right:0; border-top:1px solid var(--line); }
+    #gallery { grid-template-columns:repeat(4,1fr); } .card .name { font-size:9px; min-height:22px; }
+    #title .cn { font-size:21px; } #notes { display:none; } #hint { display:none; }
+  }
+</style>
+<script data-yan-lib="three"></script>
+</head>
+<body>
+<div id="app">
+  <aside id="side">
+    <div id="sideHead">
+      <h1>品类通用建模 <span style="color:var(--gold)">/ 49</span></h1>
+      <div class="sub">Hand-modeled category studies · 2026</div>
+    </div>
+    <div id="controls">
+      <button class="btn on" id="btnRotate">自动旋转</button>
+      <button class="btn" id="btnWire">线框检查</button>
+      <button class="btn" id="btnReset">重置视角</button>
+      <button class="btn" id="btnRebuild">重新手作</button>
+    </div>
+    <div id="handWrap"><span>手作瑕疵</span><input id="handRange" type="range" min="0" max="2" step="0.05" value="1"><span id="handVal">1.0</span></div>
+    <div id="gallery"></div>
+  </aside>
+  <main id="main">
+    <canvas id="gl"></canvas>
+    <div id="title"><div class="cn"><span class="num" id="titleNum">01</span><span id="titleCn">—</span></div><div class="en" id="titleEn">—</div></div>
+    <div id="tag">GENERIC PROP STUDY</div>
+    <div id="notes"><b>建模要点</b>：<span id="noteText">—</span></div>
+    <div id="hint">拖拽旋转 · 滚轮缩放 · 双击复位<br>手作瑕疵：微歪斜 · 顶点扰动 · 接缝不齐</div>
+    <div id="loading"><div>GENERATING 49 CATEGORY MODELS</div><div class="bar"><i id="loadBar"></i></div></div>
+  </main>
+</div>
+<script>
+(() => {
+  const TAU = Math.PI * 2;
+  const HAND = { v: 1 };
+  let SEED = 1, RND = Math.random;
+
+  function mulberry32(a) {
+    return function () {
+      a |= 0; a = (a + 0x6D2B79F5) | 0;
+      let t = Math.imul(a ^ (a >>> 15), 1 | a);
+      t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+      return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+    };
+  }
+  function reseed(s) { SEED = s; RND = mulberry32(s); }
+  function jit(a) { return (RND() - 0.5) * a * HAND.v; }
+  function hash(x, y, z, s) {
+    const n = Math.sin(x * 127.1 + y * 311.7 + z * 74.7 + s * 19.19) * 43758.5453;
+    return n - Math.floor(n);
+  }
+  function rough(geo, amp) {
+    if (!amp) return geo;
+    amp *= HAND.v;
+    const p = geo.attributes.position;
+    const s = SEED;
+    for (let i = 0; i < p.count; i++) {
+      const x = p.getX(i), y = p.getY(i), z = p.getZ(i);
+      const n1 = hash(x, y, z, s) - 0.5;
+      const n2 = hash(y, z, x, s + 3) - 0.5;
+      const n3 = hash(z, x, y, s + 7) - 0.5;
+      p.setXYZ(i, x + n1 * amp * 2, y + n2 * amp * 2, z + n3 * amp * 2);
+    }
+    p.needsUpdate = true;
+    geo.computeVertexNormals();
+    return geo;
+  }
+  function mat(color, o = {}) {
+    return new THREE.MeshStandardMaterial({
+      color,
+      roughness: Math.max(0.08, Math.min(1, (o.r ?? 0.68) + (RND() - 0.5) * 0.08 * HAND.v)),
+      metalness: o.m ?? 0.12,
+      flatShading: !!o.flat,
+      side: o.side ?? THREE.FrontSide,
+      transparent: !!o.t,
+      opacity: o.o ?? 1,
+      emissive: o.e ?? 0x000000,
+      emissiveIntensity: o.ei ?? 0
+    });
+  }
+  function G() { return new THREE.Group(); }
+  function put(parent, mesh, x = 0, y = 0, z = 0, rx = 0, ry = 0, rz = 0, j = 0.028) {
+    const a = j * HAND.v;
+    mesh.position.set(x + (RND() - 0.5) * a * 0.45, y + (RND() - 0.5) * a * 0.35, z + (RND() - 0.5) * a * 0.45);
+    mesh.rotation.set(rx + (RND() - 0.5) * a, ry + (RND() - 0.5) * a, rz + (RND() - 0.5) * a);
+    mesh.castShadow = true; mesh.receiveShadow = true;
+    parent.add(mesh);
+    return mesh;
+  }
+  function roundedShape(w, h, r) {
+    const s = new THREE.Shape();
+    const x = -w / 2, y = -h / 2, rr = Math.max(0.001, Math.min(r, w / 2, h / 2));
+    s.moveTo(x + rr, y);
+    s.lineTo(x + w - rr, y); s.quadraticCurveTo(x + w, y, x + w, y + rr);
+    s.lineTo(x + w, y + h - rr); s.quadraticCurveTo(x + w, y + h, x + w - rr, y + h);
+    s.lineTo(x + rr, y + h); s.quadraticCurveTo(x, y + h, x, y + h - rr);
+    s.lineTo(x, y + rr); s.quadraticCurveTo(x, y, x + rr, y);
+    return s;
+  }
+  function rbox(w, h, d, r, color, o = {}) {
+    const shape = roundedShape(w, h, r);
+    const bevel = Math.min(o.bevel ?? Math.min(w, h, d) * 0.035, d * 0.22, w * 0.18, h * 0.18);
+    const depth = Math.max(0.002, d - bevel * 2);
+    const geo = new THREE.ExtrudeGeometry(shape, {
+      depth,
+      bevelEnabled: true,
+      bevelSegments: o.bevelSeg ?? 2,
+      bevelSize: bevel,
+      bevelThickness: bevel,
+      curveSegments: o.curveSeg ?? 5
+    });
+    geo.translate(0, 0, -depth / 2);
+    rough(geo, (o.rough ?? 0.006) * Math.min(1.2, Math.max(w, h, d)));
+    return new THREE.Mesh(geo, mat(color, o));
+  }
+  function box(w, h, d, color, o = {}) {
+    const geo = new THREE.BoxGeometry(w, h, d, o.seg ?? 2, o.seg ?? 2, o.seg ?? 2);
+    rough(geo, (o.rough ?? 0.004) * Math.min(1.2, Math.max(w, h, d)));
+    return new THREE.Mesh(geo, mat(color, o));
+  }
+  function cyl(rt, rb, h, seg, color, o = {}) {
+    const geo = new THREE.CylinderGeometry(rt, rb, h, seg, 2, !!o.open);
+    rough(geo, (o.rough ?? 0.006) * Math.min(1, Math.max(h, rt, rb) * 1.5));
+    return new THREE.Mesh(geo, mat(color, o));
+  }
+  function sphere(r, color, o = {}, seg = 14) {
+    const geo = new THREE.SphereGeometry(r, seg, Math.max(8, Math.round(seg * 0.75)));
+    rough(geo, (o.rough ?? 0.008) * r * 3);
+    return new THREE.Mesh(geo, mat(color, o));
+  }
+  function ico(r, color, o = {}, detail = 0) {
+    const geo = new THREE.IcosahedronGeometry(r, detail);
+    rough(geo, (o.rough ?? 0.02) * r * 2);
+    return new THREE.Mesh(geo, mat(color, Object.assign({ flat: true }, o)));
+  }
+  function cone(r, h, color, o = {}, seg = 12) { return cyl(0.001, r, h, seg, color, o); }
+  function lathe(profile, color, seg = 20, o = {}) {
+    const pts = profile.map(p => new THREE.Vector2(p[0], p[1]));
+    const geo = new THREE.LatheGeometry(pts, seg);
+    rough(geo, (o.rough ?? 0.005) * 1.2);
+    return new THREE.Mesh(geo, mat(color, o));
+  }
+  function tube(points, r, color, o = {}) {
+    const curve = new THREE.CatmullRomCurve3(points.map(p => new THREE.Vector3(p[0], p[1], p[2])), false, 'catmullrom', 0.45);
+    const geo = new THREE.TubeGeometry(curve, o.seg ?? Math.max(12, points.length * 5), r, o.radial ?? 7, false);
+    rough(geo, (o.rough ?? 0.004) * r * 6);
+    return new THREE.Mesh(geo, mat(color, o));
+  }
+  function torus(R, r, color, o = {}) {
+    const geo = new THREE.TorusGeometry(R, r, o.radial ?? 8, o.seg ?? 24, o.arc ?? TAU);
+    rough(geo, (o.rough ?? 0.005) * r * 4);
+    return new THREE.Mesh(geo, mat(color, o));
+  }
+  function polyShape(pts) {
+    const s = new THREE.Shape();
+    s.moveTo(pts[0][0], pts[0][1]);
+    for (let i = 1; i < pts.length; i++) s.lineTo(pts[i][0], pts[i][1]);
+    s.closePath();
+    return s;
+  }
+  function extrude(shape, depth, color, o = {}) {
+    const bevel = o.bevel ?? 0.012;
+    const geo = new THREE.ExtrudeGeometry(shape, {
+      depth: Math.max(0.002, depth - bevel * 2),
+      bevelEnabled: true,
+      bevelSegments: o.bevelSeg ?? 2,
+      bevelSize: bevel,
+      bevelThickness: bevel,
+      curveSegments: o.curveSeg ?? 6
+    });
+    geo.translate(0, 0, -Math.max(0.002, depth - bevel * 2) / 2);
+    rough(geo, (o.rough ?? 0.006) * 1.1);
+    return new THREE.Mesh(geo, mat(color, o));
+  }
+  function canvasTex(w, h, draw) {
+    const c = document.createElement('canvas'); c.width = w; c.height = h;
+    const x = c.getContext('2d'); draw(x, w, h);
+    const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 4;
+    return t;
+  }
+  function fitText(x, text, maxW, start, font) {
+    let fs = start;
+    while (fs > 20) {
+      x.font = `${font}${fs}px "Microsoft YaHei","PingFang SC","Segoe UI",sans-serif`;
+      if (x.measureText(text).width <= maxW) break;
+      fs -= 3;
+    }
+  }
+  function labelPlane(text, w, h, o = {}) {
+    const tex = canvasTex(512, 160, (x) => {
+      x.fillStyle = o.bg || '#191a1e'; x.fillRect(0, 0, 512, 160);
+      if (o.border) { x.strokeStyle = o.border; x.lineWidth = 7; x.strokeRect(4, 4, 504, 152); }
+      x.fillStyle = o.fg || '#e8dfcb'; x.textAlign = 'center'; x.textBaseline = 'middle';
+      fitText(x, text, 452, o.font || 72, '600 ');
+      x.fillText(text, 256, 84);
+    });
+    const m = new THREE.Mesh(new THREE.PlaneGeometry(w, h), new THREE.MeshBasicMaterial({ map: tex, transparent: true, depthWrite: false }));
+    m.renderOrder = 3; return m;
+  }
+  function labelSquare(text, size, o = {}) {
+    const tex = canvasTex(256, 256, (x) => {
+      x.fillStyle = o.bg || '#e6ddc9'; x.fillRect(0, 0, 256, 256);
+      if (o.border) { x.strokeStyle = o.border; x.lineWidth = 8; x.strokeRect(4, 4, 248, 248); }
+      x.fillStyle = o.fg || '#222'; x.textAlign = 'center'; x.textBaseline = 'middle';
+      fitText(x, text, 210, o.font || 76, '700 ');
+      x.fillText(text, 128, 134);
+      if (o.small) { x.font = '500 24px sans-serif'; x.fillText(o.small, 128, 214); }
+    });
+    const m = new THREE.Mesh(new THREE.PlaneGeometry(size, size), new THREE.MeshBasicMaterial({ map: tex, transparent: true, depthWrite: false }));
+    m.renderOrder = 3; return m;
+  }
+  function carbonTex() {
+    return canvasTex(128, 128, (x, w) => {
+      x.fillStyle = '#23262b'; x.fillRect(0, 0, w, w);
+      x.strokeStyle = 'rgba(190,200,210,.16)'; x.lineWidth = 2;
+      for (let i = -w; i < w * 2; i += 16) { x.beginPath(); x.moveTo(i, 0); x.lineTo(i + w, w); x.stroke(); }
+      x.strokeStyle = 'rgba(0,0,0,.25)';
+      for (let i = -w; i < w * 2; i += 16) { x.beginPath(); x.moveTo(i + w, 0); x.lineTo(i, w); x.stroke(); }
+    });
+  }
+  function basePlate(title, accent) {
+    const g = G();
+    put(g, rbox(2.95, 0.14, 2.08, 0.3, 0x26272b, { r: 0.72, m: 0.08, bevel: 0.025, rough: 0.004 }), 0, -0.07, 0, 0, 0, 0, 0.006);
+    put(g, rbox(2.76, 0.028, 1.9, 0.2, 0x393631, { r: 0.87, m: 0.03, bevel: 0.012, rough: 0.004 }), 0, 0.004, 0, 0, 0, 0, 0.004);
+    put(g, rbox(1.95, 0.012, 0.022, 0.006, accent, { r: 0.42, m: 0.5, bevel: 0.004 }), 0, 0.024, 1.012, 0, 0, 0, 0.004);
+    const lab = labelPlane(title, 1.65, 0.31, { bg: 'rgba(18,19,22,.94)', fg: '#eadfc9', border: '#' + accent.toString(16).padStart(6, '0'), font: 66 });
+    put(g, lab, 0, 0.02, 1.046, 0, jit(0.045), jit(0.02), 0.002);
+    for (const [x, z] of [[-1.31, -0.86], [1.31, -0.86], [-1.31, 0.86], [1.31, 0.86]]) {
+      put(g, cyl(0.05, 0.05, 0.022, 10, 0x8f826d, { m: 0.55, r: 0.45, bevel: 0.002 }), x, 0.028, z, 0, 0, 0, 0.012);
+    }
+    for (let i = 0; i < 5; i++) {
+      put(g, rbox(0.16 + RND() * 0.34, 0.005, 0.01, 0.003, 0x6f6454, { r: 0.8, m: 0 }), -1.15 + RND() * 2.3, 0.023, -0.82 + RND() * 1.64, 0, RND() * 1.6, 0, 0);
+    }
+    return g;
+  }
+
+  // ---------- shared props ----------
+  function bottle(color, capColor, labelText, h = 0.9, r = 0.22, o = {}) {
+    const g = G();
+    const pts = [[0, 0], [r * 0.88, 0], [r, 0.045], [r, h * 0.56], [r * 0.92, h * 0.68], [r * 0.58, h * 0.78], [r * 0.38, h * 0.82], [r * 0.36, h * 0.9], [0, h * 0.9]];
+    put(g, lathe(pts, color, 18, { r: o.r ?? 0.5, m: o.m ?? 0.08, rough: 0.006 }), 0, 0, 0, 0, 0, 0, 0.006);
+    put(g, torus(r * 0.94, r * 0.055, color, { r: 0.6, m: 0.05 }), 0, h * 0.68, 0, Math.PI / 2, 0, 0, 0.01);
+    put(g, cyl(r * 0.34, r * 0.34, h * 0.12, 14, capColor, { r: 0.45, m: 0.18 }), 0, h * 0.96, 0, 0, 0, 0, 0.02);
+    put(g, torus(r * 0.32, r * 0.04, capColor, { r: 0.5, m: 0.1 }), 0, h * 0.9, 0, Math.PI / 2, 0, 0, 0.012);
+    if (labelText) {
+      const lab = labelSquare(labelText, r * 1.33, { bg: '#e9e0cd', fg: '#20304a', border: '#20304a', font: 66, small: o.small || '' });
+      put(g, lab, 0, h * 0.38, r * 0.985, 0, jit(0.12), jit(0.03), 0.005);
+    }
+    for (let i = 0; i < 3; i++) { // 瓶身捏痕
+      put(g, torus(r * 0.96, 0.006, color, { r: 0.8, m: 0.05, arc: TAU }), 0, 0.12 + i * 0.16, 0, Math.PI / 2, 0, 0, 0.03);
+    }
+    return g;
+  }
+  function bottleSmall(color, capColor, labelText) { return bottle(color, capColor, labelText, 0.7, 0.17, { small: '100' }); }
+  function can(color, labelText) {
+    const g = G();
+    put(g, cyl(0.2, 0.2, 0.6, 18, color, { r: 0.35, m: 0.65 }), 0, 0.3, 0, 0, 0, 0, 0.008);
+    put(g, torus(0.2, 0.017, 0xbfc4c9, { r: 0.28, m: 0.9 }), 0, 0.59, 0, Math.PI / 2, 0, 0, 0.01);
+    put(g, torus(0.2, 0.017, 0xbfc4c9, { r: 0.28, m: 0.9 }), 0, 0.01, 0, Math.PI / 2, 0, 0, 0.01);
+    put(g, cyl(0.195, 0.195, 0.38, 18, color, { r: 0.3, m: 0.4 }), 0, 0.3, 0, 0, 0, 0, 0.006);
+    if (labelText) { const l = labelSquare(labelText, 0.31, { bg: '#e8dfce', fg: '#1d2430', border: '#b23b2f', font: 56 }); put(g, l, 0, 0.3, 0.202, 0, jit(0.08), jit(0.02), 0.004); }
+    put(g, torus(0.035, 0.006, 0xc9ced4, { r: 0.3, m: 0.9, arc: Math.PI }), 0.03, 0.6, 0.02, Math.PI / 2, 0, 0.3, 0.01);
+    return g;
+  }
+  function boxPack(w, h, d, color, labelText, o = {}) {
+    const g = G();
+    put(g, rbox(w, h, d, Math.min(w, h, d) * 0.12, color, Object.assign({ r: 0.62, m: 0.08, bevel: 0.022 }, o)), 0, h / 2, 0, 0, 0, 0, 0.006);
+    put(g, rbox(w * 0.92, 0.025, d * 0.92, 0.05, o.top || color, { r: 0.7, m: 0.05 }), 0, h - 0.002, 0, 0, 0, 0, 0.004);
+    if (labelText) { const l = labelSquare(labelText, Math.min(w, h) * 0.58, { bg: o.lbg || '#e8dfcc', fg: o.lfg || '#25313f', border: o.lbd || '#25313f', font: 58, small: o.small || '' }); put(g, l, 0, h * 0.52, d / 2 + 0.006, 0, jit(0.06), jit(0.02), 0.004); }
+    put(g, box(w * 0.36, 0.014, 0.012, 0x6f6a60, { r: 0.7, m: 0.05 }), 0, 0.045, d / 2 + 0.008, 0, 0, jit(0.3), 0.004);
+    return g;
+  }
+  function capsule(color, bandColor = 0xffffff) {
+    const g = G();
+    const geo = new THREE.CapsuleGeometry(0.075, 0.22, 5, 12); rough(geo, 0.004);
+    put(g, new THREE.Mesh(geo, mat(color, { r: 0.4, m: 0.05 })), 0, 0.18, 0, 0, 0, 0.25, 0.015);
+    put(g, torus(0.086, 0.012, bandColor, { r: 0.5, m: 0.1 }), 0, 0.18, 0, Math.PI / 2, 0, 0.25, 0.02);
+    return g;
+  }
+  function blister() {
+    const g = G();
+    put(g, rbox(0.95, 0.045, 0.66, 0.08, 0xc8ccd1, { r: 0.38, m: 0.62, t: true, o: 0.62, bevel: 0.012 }), 0, 0.06, 0, -0.2, 0, 0.02, 0.01);
+    for (let i = 0; i < 5; i++) {
+      const x = -0.32 + (i % 3) * 0.32, z = -0.15 + Math.floor(i / 3) * 0.3;
+      put(g, cyl(0.075, 0.075, 0.05, 12, 0xd7dadd, { r: 0.3, m: 0.3, t: true, o: 0.5 }), x, 0.095, z, -0.2, 0, 0, 0.02);
+      put(g, capsule(0xf0e8d7, 0xaa4a3d), x + jit(0.03), 0.13, z, 0.15, 0, 0, 0.02);
+    }
+    put(g, rbox(0.28, 0.01, 0.66, 0.03, 0xc2c5c8, { r: 0.3, m: 0.7 }), -0.55, 0.05, 0, -0.2, 0, -0.1, 0.01);
+    return g;
+  }
+  function syringe() {
+    const g = G();
+    put(g, cyl(0.1, 0.1, 0.55, 16, 0xdfe7ec, { r: 0.22, m: 0.05, t: true, o: 0.55 }), 0, 0.45, 0, Math.PI / 2, 0, 0.35, 0.02);
+    put(g, cyl(0.075, 0.075, 0.3, 14, 0x5d9bb5, { r: 0.25, t: true, o: 0.65 }), 0, 0.45, 0.08, Math.PI / 2, 0, 0.35, 0.02);
+    put(g, cyl(0.035, 0.035, 0.26, 10, 0xe7e7e3, { r: 0.3, m: 0.2 }), 0, 0.45, -0.36, Math.PI / 2, 0, 0.35, 0.02);
+    put(g, rbox(0.26, 0.028, 0.05, 0.01, 0xe7e7e3, { r: 0.3 }), 0, 0.45, -0.5, 0, 0, 0.35, 0.02);
+    put(g, rbox(0.25, 0.25, 0.035, 0.02, 0xb8c2c8, { r: 0.35, m: 0.25 }), 0, 0.45, 0.28, 0, 0, 0.35, 0.02);
+    put(g, cyl(0.012, 0.004, 0.42, 8, 0xc9d0d4, { r: 0.2, m: 0.85 }), 0, 0.45, 0.68, Math.PI / 2, 0, 0.35, 0.02);
+    for (let i = 0; i < 6; i++) put(g, box(0.025, 0.007, 0.006, 0x35414a, { r: 0.6 }), -0.085, 0.45, -0.08 + i * 0.065, 0, 0, 0.35, 0.005);
+    return g;
+  }
+  function monitor(w = 0.95, h = 0.58) {
+    const g = G();
+    put(g, rbox(w, h, 0.13, 0.09, 0x23262b, { r: 0.5, m: 0.2, bevel: 0.025 }), 0, 0.46 + h / 2, 0, -0.12, 0, 0, 0.01);
+    put(g, rbox(w * 0.86, h * 0.76, 0.015, 0.04, 0x0e1d22, { r: 0.25, m: 0.1, e: 0x1b6570, ei: 0.4 }), 0, 0.46 + h * 0.52, 0.076, -0.12, 0, 0, 0.01);
+    put(g, box(w * 0.62, 0.022, 0.008, 0x45c7c0, { r: 0.3, e: 0x35b8b0, ei: 0.9 }), -0.08, 0.46 + h * 0.48, 0.086, -0.12, 0, 0.03, 0.01);
+    put(g, box(w * 0.24, 0.018, 0.008, 0xe0b85b, { r: 0.3, e: 0xd2a94e, ei: 0.8 }), 0.14, 0.46 + h * 0.62, 0.086, -0.12, 0, -0.02, 0.01);
+    put(g, cyl(0.045, 0.07, 0.38, 12, 0x2d3036, { m: 0.5, r: 0.35 }), 0, 0.26, 0, 0, 0, 0, 0.02);
+    put(g, rbox(0.52, 0.08, 0.34, 0.1, 0x24272c, { m: 0.35, r: 0.4 }), 0, 0.045, 0, 0, 0, 0, 0.025);
+    for (let i = 0; i < 4; i++) put(g, cyl(0.022, 0.022, 0.025, 10, i === 0 ? 0xc96f58 : 0x777b82, { m: 0.3, r: 0.4 }), 0.28, 0.27 + i * 0.045, 0.0, Math.PI / 2, 0, 0, 0.01);
+    return g;
+  }
+  function steth() {
+    const g = G();
+    const pts = [[-0.34, 0.05, 0.2], [-0.38, 0.18, 0.25], [-0.28, 0.34, 0.22], [-0.05, 0.4, 0.15], [0.18, 0.34, 0.12], [0.32, 0.2, 0.15], [0.4, 0.08, 0.18], [0.38, 0.04, 0.25]];
+    put(g, tube(pts, 0.022, 0x2c3238, { r: 0.55, m: 0.15 }), 0, 0.02, 0, 0, 0, 0, 0.02);
+    put(g, tube([[-0.34, 0.05, 0.2], [-0.32, 0.0, 0.12], [-0.3, 0.02, 0.0]], 0.032, 0x4b5257, {}), 0, 0.02, 0, 0, 0, 0, 0.02);
+    put(g, tube([[0.38, 0.04, 0.25], [0.43, 0.0, 0.28], [0.45, 0.07, 0.34]], 0.032, 0x4b5257, {}), 0, 0.02, 0, 0, 0, 0, 0.02);
+    put(g, cyl(0.14, 0.14, 0.035, 18, 0x9099a0, { r: 0.3, m: 0.8 }), 0.36, 0.07, 0.3, 1.0, 0.2, 0.3, 0.02);
+    put(g, torus(0.13, 0.014, 0x2c3238, { r: 0.5, m: 0.2 }), 0.36, 0.085, 0.3, 1.0, 0.2, 0.3, 0.02);
+    return g;
+  }
+  function ingot(color = 0xd4a843, w = 0.82, h = 0.24, d = 0.4) {
+    const g = G();
+    const s = polyShape([[-w / 2, -h / 2], [w / 2, -h / 2], [w * 0.42, h / 2], [-w * 0.42, h / 2]]);
+    put(g, extrude(s, d, color, { r: 0.32, m: 0.78, bevel: 0.018 }), 0, h / 2 + 0.004, 0, 0, 0, 0, 0.015);
+    put(g, rbox(0.26, 0.006, 0.18, 0.015, color, { r: 0.35, m: 0.8 }), -0.07, h + 0.008, 0.02, 0, 0.05, 0.06, 0.008);
+    return g;
+  }
+  function gearMesh(radius = 0.36, teeth = 14, color = 0x8b9298, thick = 0.1) {
+    const shape = new THREE.Shape();
+    for (let i = 0; i < teeth * 2; i++) {
+      const a = i / (teeth * 2) * TAU;
+      const rr = i % 2 === 0 ? radius : radius * 0.86;
+      const x = Math.cos(a) * rr, y = Math.sin(a) * rr;
+      if (i === 0) shape.moveTo(x, y); else shape.lineTo(x, y);
+    }
+    shape.closePath();
+    const hole = new THREE.Path(); hole.absarc(0, 0, radius * 0.22, 0, TAU, true); shape.holes.push(hole);
+    return extrude(shape, thick, color, { r: 0.35, m: 0.78, bevel: 0.01 });
+  }
+  function pcb(w = 1.05, d = 0.72) {
+    const g = G();
+    put(g, rbox(w, 0.045, d, 0.06, 0x1d5c3a, { r: 0.55, m: 0.2, bevel: 0.012 }), 0, 0.065, 0, 0, 0.03, 0, 0.01);
+    for (let i = 0; i < 7; i++) put(g, box(0.04 + RND() * 0.13, 0.012, 0.022, 0xb79a54, { r: 0.35, m: 0.5 }), -0.42 + RND() * 0.82, 0.092, -0.27 + RND() * 0.54, 0, RND() * 0.6, 0, 0.01);
+    const chips = [[-0.24, 0.12, 0.28, 0.2], [0.18, -0.1, 0.24, 0.3], [0.3, 0.18, 0.15, 0.15]];
+    chips.forEach(([x, z, cw, cdp], i) => {
+      put(g, rbox(cw, 0.07, cdp, 0.02, 0x181a1e, { r: 0.4, m: 0.18 }), x, 0.13, z, 0, 0.03 * i, 0, 0.015);
+      for (let k = 0; k < 5; k++) put(g, box(0.014, 0.012, 0.055, 0xc4c9cf, { m: 0.8, r: 0.3 }), x - cw / 2 + 0.03 + k * (cw - 0.06) / 4, 0.11, z - cdp / 2 - 0.025, 0, 0, 0, 0.008);
+    });
+    for (let i = 0; i < 4; i++) put(g, cyl(0.045, 0.045, 0.13, 12, 0x2c3238, { r: 0.45, m: 0.35 }), -0.36 + i * 0.2, 0.14, -0.25, 0, 0, 0, 0.015);
+    put(g, rbox(0.2, 0.095, 0.14, 0.025, 0xe4e0d4, { r: 0.55, m: 0.1 }), -0.38, 0.13, 0.25, 0, 0.05, 0.02, 0.015);
+    put(g, cyl(0.025, 0.025, 0.03, 10, 0xd85b45, { r: 0.35, e: 0x9e2e1f, ei: 0.8 }), 0.42, 0.095, 0.26, 0, 0, 0, 0.015);
+    return g;
+  }
+  function chipPack(size = 0.42, o = {}) {
+    const g = G();
+    put(g, rbox(size, 0.09, size, 0.035, 0x191b1f, { r: 0.38, m: 0.18, bevel: 0.012 }), 0, 0.05, 0, 0, 0, 0, 0.012);
+    put(g, rbox(size * 0.55, 0.02, size * 0.55, 0.025, 0x8f979e, { r: 0.32, m: 0.72 }), 0, 0.105, 0, 0, 0, 0, 0.008);
+    for (let i = 0; i < 6; i++) {
+      const p = -size * 0.36 + i * size * 0.144;
+      put(g, box(0.018, 0.012, 0.07, 0xc6b27d, { r: 0.3, m: 0.75 }), p, 0.035, size / 2 + 0.034, 0, 0, 0, 0.006);
+      put(g, box(0.018, 0.012, 0.07, 0xc6b27d, { r: 0.3, m: 0.75 }), p, 0.035, -size / 2 - 0.034, 0, 0, 0, 0.006);
+    }
+    if (o.label) { const l = labelSquare(o.label, size * 0.32, { bg: '#25282d', fg: '#e1d7bf', border: '#5f5540', font: 52 }); put(g, l, 0, 0.13, 0.001, -Math.PI / 2, 0, 0, 0.01); }
+    return g;
+  }
+  function gem(color = 0x9fd8ff, size = 0.35) {
+    const g = G();
+    const geo = new THREE.OctahedronGeometry(size, 0); rough(geo, 0.018);
+    put(g, new THREE.Mesh(geo, mat(color, { r: 0.12, m: 0.2, flat: true })), 0, size * 1.05, 0, 0, 0.3, 0, 0.04);
+    put(g, cyl(size * 0.35, size * 0.5, 0.03, 8, color, { r: 0.15, m: 0.2, flat: true }), 0, 0.03, 0, 0, 0, 0, 0.04);
+    return g;
+  }
+  function coin(color = 0xc7a45a, r = 0.26) {
+    const g = G();
+    put(g, cyl(r, r, 0.055, 26, color, { r: 0.34, m: 0.8 }), 0, 0.05, 0, 0.06, 0, 0.02, 0.015);
+    put(g, torus(r * 0.86, 0.014, color, { r: 0.4, m: 0.8 }), 0, 0.082, 0, Math.PI / 2, 0, 0, 0.02);
+    put(g, cyl(r * 0.25, r * 0.32, 0.018, 10, color, { r: 0.35, m: 0.8 }), 0.02, 0.087, 0, 0, 0, 0, 0.02);
+    return g;
+  }
+  function stamp() {
+    const g = G();
+    put(g, rbox(0.72, 0.02, 0.9, 0.015, 0xe9e2d0, { r: 0.9, m: 0, bevel: 0.004 }), 0, 0.03, 0, 0, 0.05, 0, 0.012);
+    const art = labelSquare('80', 0.55, { bg: '#c7543f', fg: '#f1e5c8', border: '#f1e5c8', font: 110, small: 'POSTAGE' });
+    put(g, art, 0, 0.044, 0, -Math.PI / 2, 0.05, 0, 0.012);
+    for (let i = 0; i < 9; i++) {
+      const p = -0.34 + i * 0.085;
+      put(g, cyl(0.015, 0.015, 0.008, 8, 0x24262a, { r: 0.8 }), p, 0.041, 0.43, 0, 0, 0, 0.004);
+      put(g, cyl(0.015, 0.015, 0.008, 8, 0x24262a, { r: 0.8 }), p, 0.041, -0.43, 0, 0, 0, 0.004);
+      put(g, cyl(0.015, 0.015, 0.008, 8, 0x24262a, { r: 0.8 }), 0.345, 0.041, -0.34 + i * 0.085, 0, 0, Math.PI / 2, 0.004);
+      put(g, cyl(0.015, 0.015, 0.008, 8, 0x24262a, { r: 0.8 }), -0.345, 0.041, -0.34 + i * 0.085, 0, 0, Math.PI / 2, 0.004);
+    }
+    put(g, torus(0.14, 0.01, 0x6d4a3c, { r: 0.7, m: 0.1, arc: TAU }), 0.18, 0.046, 0.22, -Math.PI / 2, 0, 0, 0.02);
+    return g;
+  }
+  function card() {
+    const g = G();
+    put(g, rbox(0.7, 0.035, 0.98, 0.06, 0x2c3e52, { r: 0.45, m: 0.12, bevel: 0.012 }), 0, 0.05, 0, 0, 0.08, 0.02, 0.012);
+    const art = canvasTex(256, 360, (x, w, h) => {
+      const gr = x.createLinearGradient(0, 0, w, h); gr.addColorStop(0, '#efc66a'); gr.addColorStop(.48, '#c65d4d'); gr.addColorStop(1, '#3e5d86');
+      x.fillStyle = gr; x.fillRect(0, 0, w, h);
+      x.strokeStyle = '#f4e3b5'; x.lineWidth = 8; x.strokeRect(12, 12, w - 24, h - 24);
+      x.fillStyle = '#fff5d8'; x.beginPath(); x.arc(128, 132, 46, 0, TAU); x.fill();
+      x.font = '700 42px sans-serif'; x.fillStyle = '#fff3cf'; x.textAlign = 'center'; x.fillText('RARE', 128, 306);
+    });
+    const plane = new THREE.Mesh(new THREE.PlaneGeometry(0.58, 0.82), new THREE.MeshBasicMaterial({ map: art, transparent: true }));
+    put(g, plane, 0, 0.072, 0, -Math.PI / 2, 0.08, 0, 0.008);
+    put(g, torus(0.085, 0.008, 0xd9c27b, { m: 0.6, r: 0.35 }), 0.22, 0.076, 0.37, -Math.PI / 2, 0, 0, 0.02);
+    return g;
+  }
+  function ding() {
+    const g = G();
+    put(g, lathe([[0, 0], [0.34, 0], [0.48, 0.12], [0.52, 0.35], [0.47, 0.58], [0.38, 0.72], [0.35, 0.74]], 0x5c725f, 22, { r: 0.58, m: 0.65, flat: false }), 0, 0.14, 0, 0, 0, 0, 0.02);
+    for (let i = 0; i < 3; i++) {
+      const a = i * TAU / 3 + 0.4;
+      put(g, tube([[Math.cos(a) * 0.28, 0.3, Math.sin(a) * 0.28], [Math.cos(a) * 0.3, 0.06, Math.sin(a) * 0.3]], 0.055, 0x536957, { r: 0.58, m: 0.65 }), 0, 0, 0, 0, 0, 0, 0.02);
+    }
+    for (const s of [-1, 1]) put(g, torus(0.14, 0.035, 0x536957, { r: 0.55, m: 0.65, arc: Math.PI }), s * 0.42, 0.95, 0, Math.PI / 2, 0, s * 0.5, 0.02);
+    for (let i = 0; i < 8; i++) put(g, sphere(0.025, 0x7b9b7e, { r: 0.8, m: 0.2 }), -0.35 + RND() * 0.7, 0.33 + RND() * 0.3, -0.3 + RND() * 0.6, 0, 0, 0, 0.02);
+    return g;
+  }
+  function vase(color = 0xe7e0cf, accent = 0x345477) {
+    const g = G();
+    const pts = [[0, 0], [0.2, 0], [0.34, 0.12], [0.38, 0.4], [0.34, 0.68], [0.2, 0.88], [0.18, 1.0], [0.25, 1.08], [0.25, 1.12], [0.19, 1.12], [0.16, 1.02], [0.17, 0.86], [0.3, 0.65], [0.33, 0.4], [0.28, 0.14], [0.16, 0.04], [0, 0.04]];
+    put(g, lathe(pts, color, 24, { r: 0.25, m: 0.08, side: THREE.DoubleSide }), 0, 0.04, 0, 0, 0, 0, 0.015);
+    for (const y of [0.34, 0.48, 0.62]) put(g, torus(0.365 - Math.abs(y - 0.4) * 0.12, 0.012, accent, { r: 0.45, m: 0.15 }), 0, y, 0, Math.PI / 2, 0, 0, 0.015);
+    for (let i = 0; i < 6; i++) put(g, sphere(0.02, accent, { r: 0.6, m: 0.1 }), Math.cos(i * 1.1) * 0.28, 0.28 + i * 0.07, Math.sin(i * 1.1) * 0.28, 0, 0, 0, 0.02);
+    put(g, tube([[0.18, 0.85, 0.22], [0.14, 0.7, 0.3], [0.08, 0.45, 0.36]], 0.012, 0x2b2d30, { r: 0.8, m: 0.1 }), 0, 0, 0, 0, 0, 0, 0.03);
+    return g;
+  }
+  function biDisk(color = 0x6f9a80) {
+    const g = G();
+    const shape = new THREE.Shape(); shape.absarc(0, 0, 0.46, 0, TAU, false);
+    const hole = new THREE.Path(); hole.absarc(0, 0, 0.1, 0, TAU, true); shape.holes.push(hole);
+    const geo = new THREE.ExtrudeGeometry(shape, { depth: 0.055, bevelEnabled: true, bevelSize: 0.012, bevelThickness: 0.012, bevelSegments: 2, curveSegments: 24 });
+    geo.translate(0, 0, -0.027); rough(geo, 0.004);
+    put(g, new THREE.Mesh(geo, mat(color, { r: 0.3, m: 0.15, flat: false })), 0, 0.48, 0, Math.PI / 2, 0, 0.05, 0.015);
+    for (let i = 0; i < 10; i++) {
+      const a = i * TAU / 10;
+      put(g, sphere(0.025, 0x8ab29a, { r: 0.45, m: 0.1 }), Math.cos(a) * 0.42, 0.51, Math.sin(a) * 0.42, 0, 0, 0, 0.02);
+    }
+    return g;
+  }
+  function handbag(color = 0x5b3a35, metal = 0xd2b16a) {
+    const g = G();
+    put(g, rbox(0.86, 0.7, 0.38, 0.16, color, { r: 0.56, m: 0.08, bevel: 0.03 }), 0, 0.4, 0, 0, 0, 0, 0.012);
+    put(g, rbox(0.89, 0.3, 0.42, 0.14, color, { r: 0.5, m: 0.08, bevel: 0.025 }), 0, 0.66, 0, 0, 0, 0, 0.012);
+    put(g, tube([[-0.22, 0.8, 0], [-0.18, 1.06, 0.06], [0, 1.18, 0.08], [0.18, 1.06, 0.06], [0.22, 0.8, 0]], 0.045, color, { r: 0.58, m: 0.06 }), 0, 0, 0, 0, 0, 0, 0.02);
+    put(g, rbox(0.15, 0.1, 0.03, 0.03, metal, { r: 0.32, m: 0.8 }), 0, 0.65, 0.225, 0, 0, 0.06, 0.02);
+    for (let i = 0; i < 7; i++) put(g, box(0.012, 0.014, 0.012, 0xd3b476, { r: 0.4, m: 0.4 }), -0.3 + i * 0.1, 0.78, 0.221, 0, 0, 0, 0.008);
+    for (const x of [-0.34, 0.34]) for (const z of [-0.12, 0.12]) put(g, cyl(0.035, 0.035, 0.03, 10, metal, { r: 0.35, m: 0.75 }), x, 0.04, z, 0, 0, 0, 0.02);
+    return g;
+  }
+  function perfume(color = 0xd7b36a) {
+    const g = G();
+    put(g, rbox(0.48, 0.58, 0.3, 0.09, color, { r: 0.2, m: 0.25, t: true, o: 0.78, bevel: 0.03 }), 0, 0.34, 0, 0, 0, 0, 0.012);
+    put(g, rbox(0.38, 0.36, 0.21, 0.06, 0xc99649, { r: 0.3, m: 0.35, t: true, o: 0.62 }), 0, 0.26, 0, 0, 0, 0, 0.012);
+    put(g, cyl(0.12, 0.12, 0.1, 14, 0x2a2a2c, { r: 0.35, m: 0.45 }), 0, 0.68, 0, 0, 0, 0, 0.02);
+    put(g, rbox(0.26, 0.2, 0.26, 0.05, 0x1f2023, { r: 0.3, m: 0.4, bevel: 0.02 }), 0, 0.82, 0, 0, 0, 0, 0.02);
+    put(g, labelSquare('N°5', 0.31, { bg: '#f0e8d7', fg: '#23252a', border: '#b08c4e', font: 52 }), 0, 0.33, 0.158, 0, 0, jit(0.04), 0.006);
+    put(g, torus(0.075, 0.018, 0x9a3b37, { r: 0.6, m: 0.1 }), 0.1, 0.73, 0.08, 0.9, 0.5, 0.7, 0.02);
+    return g;
+  }
+  function watch() {
+    const g = G();
+    put(g, rbox(0.26, 0.09, 0.62, 0.06, 0x2a2420, { r: 0.62, m: 0.05, bevel: 0.015 }), 0, 0.035, 0, 0, 0, 0, 0.01);
+    put(g, cyl(0.24, 0.24, 0.11, 26, 0xc4c7cb, { r: 0.28, m: 0.9 }), 0, 0.11, 0, Math.PI / 2, 0, 0.03, 0.012);
+    put(g, torus(0.225, 0.022, 0xd7c07e, { r: 0.25, m: 0.85 }), 0, 0.112, 0.045, 0, 0, 0, 0.012);
+    put(g, cyl(0.2, 0.2, 0.012, 26, 0x15212b, { r: 0.25, m: 0.3 }), 0, 0.112, 0.068, Math.PI / 2, 0, 0.03, 0.01);
+    put(g, box(0.018, 0.012, 0.15, 0xe7dfc6, { r: 0.3, m: 0.3 }), 0, 0.12, 0.02, 0, 0.6, 0, 0.008);
+    put(g, box(0.016, 0.012, 0.1, 0xe7dfc6, { r: 0.3, m: 0.3 }), 0.03, 0.122, 0.025, 0, 1.9, 0, 0.008);
+    put(g, cyl(0.045, 0.045, 0.06, 12, 0xc9ccd0, { m: 0.85, r: 0.3 }), 0.26, 0.11, 0.02, 0, 0, Math.PI / 2, 0.015);
+    return g;
+  }
+  function sneaker(baseColor = 0xe6e1d6, accent = 0x344b67) {
+    const g = G();
+    put(g, rbox(0.34, 0.11, 0.9, 0.16, 0xf0ede5, { r: 0.6, m: 0.04, bevel: 0.025 }), 0, 0.08, 0, 0, 0, 0, 0.012);
+    for (let i = 0; i < 5; i++) put(g, box(0.02, 0.02, 0.62, 0xd8d2c5, { r: 0.9 }), -0.16 + i * 0.08, 0.045, 0, 0, 0, 0, 0.006);
+    const upper = rbox(0.31, 0.25, 0.66, 0.14, baseColor, { r: 0.65, m: 0.03, bevel: 0.03 }); put(g, upper, 0, 0.25, -0.05, 0.08, 0, 0, 0.015);
+    put(g, sphere(0.17, baseColor, { r: 0.6, m: 0.03 }, 12), 0, 0.19, 0.36, 0, 0, 0, 0.015).scale.set(0.95, 0.72, 0.9);
+    put(g, rbox(0.34, 0.16, 0.25, 0.08, accent, { r: 0.6, m: 0.05 }), 0, 0.25, -0.34, -0.1, 0, 0, 0.015);
+    for (let i = 0; i < 4; i++) put(g, tube([[-0.1, 0.38 + i * 0.012, 0.06 + i * 0.075], [0, 0.44 + i * 0.012, 0.07 + i * 0.075], [0.1, 0.38 + i * 0.012, 0.06 + i * 0.075]], 0.012, 0xefebe2, { r: 0.75, m: 0.02 }), 0, 0, 0, 0, 0, 0, 0.012);
+    put(g, box(0.012, 0.06, 0.42, accent, { r: 0.6 }), -0.166, 0.25, -0.02, 0, 0, 0.03, 0.01);
+    return g;
+  }
+  function jacket(color = 0x3f5368, accent = 0xd6c7a7) {
+    const g = G();
+    put(g, rbox(0.78, 0.82, 0.28, 0.16, color, { r: 0.7, m: 0.03, bevel: 0.035 }), 0, 0.48, 0, 0, 0, 0, 0.015);
+    put(g, cyl(0.16, 0.14, 0.52, 12, color, { r: 0.7, m: 0.03 }), -0.5, 0.5, 0, 0, 0, Math.PI / 2 + 0.12, 0.025);
+    put(g, cyl(0.16, 0.14, 0.52, 12, color, { r: 0.7, m: 0.03 }), 0.5, 0.49, 0, 0, 0, -Math.PI / 2 - 0.12, 0.025);
+    put(g, torus(0.19, 0.045, accent, { r: 0.7, m: 0.03 }), 0, 0.9, 0, Math.PI / 2, 0, 0, 0.02);
+    put(g, box(0.025, 0.72, 0.02, accent, { r: 0.4, m: 0.3 }), 0, 0.48, 0.148, 0, 0, 0.02, 0.01);
+    put(g, rbox(0.18, 0.14, 0.02, 0.03, accent, { r: 0.8 }), -0.25, 0.32, 0.15, 0, 0, 0.05, 0.015);
+    put(g, rbox(0.18, 0.14, 0.02, 0.03, accent, { r: 0.8 }), 0.25, 0.32, 0.15, 0, 0, -0.05, 0.015);
+    for (let i = 0; i < 4; i++) put(g, sphere(0.022, 0x27282a, { r: 0.4, m: 0.3 }), 0, 0.66 - i * 0.14, 0.163, 0, 0, 0, 0.01);
+    return g;
+  }
+  function cap(color = 0x7a3f3d, accent = 0xe2d7c1) {
+    const g = G();
+    put(g, lathe([[0, 0], [0.34, 0], [0.36, 0.1], [0.32, 0.24], [0.2, 0.34], [0, 0.37]], color, 22, { r: 0.72, m: 0.03, side: THREE.DoubleSide }), 0, 0.04, 0, 0, 0, 0, 0.015);
+    put(g, rbox(0.56, 0.035, 0.34, 0.15, color, { r: 0.8, m: 0.04, bevel: 0.01 }), 0, 0.06, 0.32, 0.1, 0, 0, 0.02);
+    put(g, sphere(0.04, accent, { r: 0.5, m: 0.1 }), 0, 0.42, 0, 0, 0, 0, 0.02);
+    for (let i = 0; i < 5; i++) put(g, box(0.01, 0.004, 0.3, 0x262626, { r: 0.8 }), -0.02 + i * 0.01, 0.39 - i * 0.02, -0.05 - i * 0.02, 0, 0, 0, 0.01);
+    return g;
+  }
+  function car(color = 0x597061, accent = 0xe0c276) {
+    const g = G();
+    put(g, rbox(0.95, 0.28, 1.8, 0.24, color, { r: 0.42, m: 0.35, bevel: 0.04 }), 0, 0.36, 0, 0, 0, 0, 0.012);
+    put(g, rbox(0.8, 0.32, 1.0, 0.22, color, { r: 0.38, m: 0.35, bevel: 0.04 }), 0, 0.64, -0.12, 0, 0, 0, 0.012);
+    put(g, rbox(0.66, 0.24, 0.02, 0.06, 0x162127, { r: 0.18, m: 0.2 }), 0, 0.67, 0.4, 0.08, 0, 0, 0.012);
+    put(g, rbox(0.66, 0.22, 0.02, 0.06, 0x162127, { r: 0.18, m: 0.2 }), 0, 0.67, -0.64, -0.08, 0, 0, 0.012);
+    for (const x of [-0.5, 0.5]) put(g, rbox(0.012, 0.2, 0.72, 0.04, 0x1b272d, { r: 0.2, m: 0.2 }), x, 0.66, -0.12, 0, 0, 0, 0.01);
+    for (const x of [-0.53, 0.53]) for (const z of [-0.55, 0.55]) {
+      put(g, cyl(0.2, 0.2, 0.13, 18, 0x1d1e20, { r: 0.75, m: 0.15 }), x, 0.2, z, 0, 0, Math.PI / 2, 0.02);
+      put(g, cyl(0.1, 0.1, 0.15, 14, 0x8f9396, { r: 0.35, m: 0.7 }), x, 0.2, z, 0, 0, Math.PI / 2, 0.02);
+    }
+    for (const x of [-0.28, 0.28]) put(g, rbox(0.18, 0.08, 0.02, 0.03, accent, { r: 0.35, m: 0.5, e: 0xd4b260, ei: 0.6 }), x, 0.38, 0.905, 0, 0, 0, 0.015);
+    put(g, rbox(0.62, 0.05, 0.04, 0.02, 0x2c2e31, { r: 0.4, m: 0.45 }), 0, 0.25, 0.9, 0, 0, 0, 0.01);
+    for (const x of [-0.26, 0.26]) put(g, box(0.03, 0.03, 0.9, 0x2f3236, { r: 0.5, m: 0.5 }), x, 0.84, -0.12, 0, 0, 0, 0.015);
+    return g;
+  }
+  function bike() {
+    const g = G();
+    for (const z of [-0.55, 0.55]) {
+      put(g, torus(0.3, 0.035, 0x1f2226, { r: 0.8, m: 0.05 }), 0, 0.33, z, 0, 0, 0, 0.02);
+      put(g, torus(0.26, 0.008, 0x9ba1a6, { r: 0.3, m: 0.8 }), 0, 0.33, z, 0, 0, 0, 0.01);
+      for (let i = 0; i < 6; i++) put(g, box(0.008, 0.5, 0.008, 0xa4a9ad, { r: 0.3, m: 0.8 }), 0, 0.33, z, i * Math.PI / 6, 0, 0, 0.01);
+    }
+    const pts = [[0, 0.33, -0.55], [0, 0.48, -0.25], [0, 0.62, -0.02], [0, 0.42, 0.28], [0, 0.33, 0.55], [0, 0.62, -0.02], [0, 0.68, 0.28], [0, 0.86, 0.3]];
+    put(g, tube(pts.slice(0, 5), 0.028, 0xb04b3b, { r: 0.4, m: 0.45 }), 0, 0, 0, 0, 0, 0, 0.02);
+    put(g, tube([pts[1], pts[2], pts[4]], 0.024, 0xb04b3b, { r: 0.4, m: 0.45 }), 0, 0, 0, 0, 0, 0, 0.02);
+    put(g, tube([pts[2], pts[5], pts[6]], 0.024, 0xb04b3b, { r: 0.4, m: 0.45 }), 0, 0, 0, 0, 0, 0, 0.02);
+    put(g, tube([pts[4], pts[5]], 0.02, 0xb04b3b, { r: 0.4, m: 0.45 }), 0, 0, 0, 0, 0, 0, 0.02);
+    put(g, rbox(0.11, 0.05, 0.26, 0.04, 0x27282b, { r: 0.65, m: 0.05 }), 0, 0.72, -0.04, 0, 0, 0, 0.015);
+    put(g, cyl(0.022, 0.022, 0.42, 10, 0x2f3236, { r: 0.45, m: 0.5 }), 0, 0.88, 0.32, 0, 0, Math.PI / 2, 0.02);
+    put(g, cyl(0.085, 0.085, 0.03, 14, 0x9da2a6, { r: 0.35, m: 0.7 }), 0.05, 0.38, -0.05, 0, 0, Math.PI / 2, 0.02);
+    return g;
+  }
+  function kayak(color = 0xcc7b37, accent = 0x394a55) {
+    const g = G();
+    const hull = sphere(0.5, color, { r: 0.42, m: 0.08 }, 18); hull.scale.set(1.15, 0.38, 0.48); put(g, hull, 0, 0.26, 0, 0, 0, 0, 0.015);
+    put(g, torus(0.19, 0.04, accent, { r: 0.55, m: 0.1 }), 0, 0.42, 0, Math.PI / 2, 0, 0, 0.02).scale.set(1.25, 1, 0.6);
+    put(g, cyl(0.02, 0.02, 1.35, 10, 0x2f3033, { r: 0.55, m: 0.2 }), 0.48, 0.4, 0, 0, 0, 0.15, 0.02);
+    for (const s of [-1, 1]) put(g, rbox(0.18, 0.02, 0.42, 0.05, 0xe2d8c5, { r: 0.6, m: 0.05 }), 0.48 + s * 0.52, 0.42 + s * 0.02, 0, 0, 0, 0.15, 0.02);
+    return g;
+  }
+  function cameraProp() {
+    const g = G();
+    put(g, rbox(0.76, 0.46, 0.32, 0.09, 0x24262a, { r: 0.55, m: 0.25, bevel: 0.025 }), 0, 0.29, 0, 0, 0, 0, 0.012);
+    put(g, rbox(0.28, 0.42, 0.25, 0.06, 0x27292d, { r: 0.58, m: 0.2 }), -0.32, 0.29, 0.02, 0, 0, 0.03, 0.012);
+    put(g, cyl(0.17, 0.2, 0.28, 22, 0x1b1d20, { r: 0.5, m: 0.35 }), 0.12, 0.29, 0.28, Math.PI / 2, 0, 0, 0.012);
+    put(g, cyl(0.14, 0.14, 0.025, 22, 0x6f8fa4, { r: 0.15, m: 0.5, t: true, o: 0.65 }), 0.12, 0.29, 0.43, Math.PI / 2, 0, 0, 0.01);
+    put(g, torus(0.176, 0.018, 0x9ca3a9, { r: 0.35, m: 0.75 }), 0.12, 0.29, 0.39, 0, 0, 0, 0.015);
+    put(g, rbox(0.2, 0.11, 0.04, 0.03, 0x2e3136, { r: 0.5, m: 0.3 }), 0.12, 0.65, 0, 0, 0, 0, 0.015);
+    put(g, cyl(0.075, 0.075, 0.03, 14, 0x5c6166, { r: 0.4, m: 0.6 }), 0.26, 0.535, 0.02, 0, 0, 0, 0.015);
+    put(g, cyl(0.055, 0.055, 0.03, 14, 0x5c6166, { r: 0.4, m: 0.6 }), -0.12, 0.535, 0.02, 0, 0, 0, 0.015);
+    put(g, rbox(0.16, 0.07, 0.02, 0.02, 0xd9e3ea, { r: 0.2, m: 0.3, e: 0xd8e7ef, ei: 0.25 }), -0.2, 0.38, 0.17, 0, 0, 0, 0.012);
+    return g;
+  }
+  function speaker() {
+    const g = G();
+    put(g, rbox(0.68, 1.02, 0.56, 0.07, 0x2b2320, { r: 0.56, m: 0.08, bevel: 0.035 }), 0, 0.53, 0, 0, 0, 0, 0.012);
+    put(g, rbox(0.58, 0.88, 0.02, 0.03, 0x171719, { r: 0.75, m: 0.05 }), 0, 0.55, 0.286, 0, 0, 0, 0.01);
+    put(g, cyl(0.21, 0.21, 0.05, 24, 0x1b1c1f, { r: 0.55, m: 0.15 }), 0, 0.4, 0.31, Math.PI / 2, 0, 0, 0.015);
+    put(g, torus(0.22, 0.025, 0x73614f, { r: 0.45, m: 0.25 }), 0, 0.4, 0.33, 0, 0, 0, 0.02);
+    put(g, sphere(0.085, 0x1e1e20, { r: 0.6, m: 0.1 }), 0, 0.4, 0.35, 0, 0, 0, 0.02);
+    put(g, cyl(0.075, 0.075, 0.04, 18, 0x1b1c1f, { r: 0.5, m: 0.2 }), 0, 0.83, 0.31, Math.PI / 2, 0, 0, 0.015);
+    put(g, cyl(0.03, 0.03, 0.02, 12, 0xb89552, { r: 0.35, m: 0.65 }), 0.23, 0.9, 0.3, Math.PI / 2, 0, 0, 0.015);
+    put(g, rbox(0.72, 0.06, 0.5, 0.04, 0x3a2f29, { r: 0.6, m: 0.08 }), 0, 0.03, 0, 0, 0, 0, 0.01);
+    return g;
+  }
+  function guitar() {
+    const g = G();
+    const bodyShape = new THREE.Shape();
+    bodyShape.moveTo(0, -0.48); bodyShape.bezierCurveTo(0.46, -0.4, 0.46, 0.04, 0.3, 0.14); bodyShape.bezierCurveTo(0.2, 0.2, 0.28, 0.42, 0.06, 0.46); bodyShape.bezierCurveTo(-0.06, 0.46, -0.28, 0.42, -0.3, 0.14); bodyShape.bezierCurveTo(-0.46, 0.04, -0.46, -0.4, 0, -0.48);
+    put(g, extrude(bodyShape, 0.14, 0xc18a4e, { r: 0.4, m: 0.12, bevel: 0.025 }), 0, 0.3, 0, 0, 0, 0.08, 0.015);
+    put(g, cyl(0.095, 0.095, 0.16, 18, 0x1a1511, { r: 0.6, m: 0.05 }), 0, 0.3, 0.11, Math.PI / 2, 0, 0.08, 0.015);
+    put(g, rbox(0.07, 0.72, 0.075, 0.02, 0x4a2d1c, { r: 0.5, m: 0.08 }), 0, 0.95, 0, 0, 0, 0.08, 0.015);
+    put(g, rbox(0.16, 0.22, 0.06, 0.03, 0x2b1b12, { r: 0.55, m: 0.08 }), 0, 1.36, 0, 0, 0, 0.08, 0.015);
+    for (let i = 0; i < 4; i++) put(g, box(0.007, 1.05, 0.006, 0xd7cbb4, { r: 0.35, m: 0.5 }), -0.024 + i * 0.016, 0.75, 0.085, 0, 0, 0.08, 0.01);
+    put(g, rbox(0.11, 0.035, 0.025, 0.015, 0x1e1814, { r: 0.4, m: 0.25 }), 0, 0.66, 0.08, 0, 0, 0.08, 0.015);
+    return g;
+  }
+  function bread() {
+    const g = G();
+    const body = sphere(0.45, 0xb97a3d, { r: 0.78, m: 0.02, flat: false }, 18);
+    body.scale.set(1.05, 0.58, 0.52); put(g, body, 0, 0.34, 0, 0, 0, 0, 0.015);
+    for (let i = 0; i < 4; i++) put(g, box(0.03, 0.012, 0.34, 0xe1b578, { r: 0.9, m: 0 }), -0.28 + i * 0.18, 0.545, -0.02, 0, 0.35, 0.1, 0.02);
+    for (let i = 0; i < 7; i++) put(g, sphere(0.018, 0xf0e1c2, { r: 0.95, m: 0 }), -0.35 + RND() * 0.7, 0.57 + RND() * 0.03, -0.18 + RND() * 0.36, 0, 0, 0, 0.02);
+    return g;
+  }
+  function soap() {
+    const g = G();
+    put(g, rbox(0.78, 0.19, 0.46, 0.12, 0xe7dcc5, { r: 0.5, m: 0.02, bevel: 0.025 }), 0, 0.14, 0, 0, 0, 0.02, 0.012);
+    put(g, labelSquare('SOAP', 0.22, { bg: '#d8c7a8', fg: '#6b5238', border: '#9c825c', font: 44 }), 0, 0.242, 0, -Math.PI / 2, 0.02, 0, 0.012);
+    for (let i = 0; i < 5; i++) { const b = sphere(0.06 + RND() * 0.06, 0xe7eef0, { r: 0.15, m: 0.1, t: true, o: 0.5 }, 12); put(g, b, 0.35 + RND() * 0.25, 0.12 + RND() * 0.2, 0.18 + RND() * 0.2, 0, 0, 0, 0.03); }
+    return g;
+  }
+  function toothbrush() {
+    const g = G();
+    put(g, rbox(0.09, 0.075, 0.95, 0.035, 0x3a6c8c, { r: 0.45, m: 0.05 }), 0, 0.08, 0, 0, 0, 0, 0.015);
+    put(g, rbox(0.17, 0.07, 0.3, 0.035, 0xe6e1d6, { r: 0.55, m: 0.03 }), 0, 0.08, -0.47, 0, 0, 0, 0.012);
+    for (let i = 0; i < 4; i++) for (let k = 0; k < 4; k++) put(g, cyl(0.012, 0.012, 0.075, 6, 0xeef0ed, { r: 0.8, m: 0 }), -0.045 + i * 0.03, 0.145, -0.55 + k * 0.045, 0, 0, 0, 0.01);
+    return g;
+  }
+  function sofa(color = 0x5f7080, accent = 0xd7b36a) {
+    const g = G();
+    put(g, rbox(1.3, 0.32, 0.72, 0.13, color, { r: 0.72, m: 0.02, bevel: 0.035 }), 0, 0.3, 0, 0, 0, 0, 0.012);
+    put(g, rbox(1.12, 0.26, 0.6, 0.1, color, { r: 0.72, m: 0.02, bevel: 0.035 }), -0.03, 0.58, -0.02, 0, 0, 0.01, 0.012);
+    put(g, rbox(0.46, 0.56, 0.8, 0.12, color, { r: 0.7, m: 0.02, bevel: 0.035 }), -0.72, 0.56, 0, 0.02, 0, 0.02, 0.012);
+    put(g, rbox(0.46, 0.56, 0.8, 0.12, color, { r: 0.7, m: 0.02, bevel: 0.035 }), 0.72, 0.55, 0, 0.02, 0, -0.02, 0.015);
+    for (const x of [-0.4, 0.3]) put(g, rbox(0.46, 0.15, 0.45, 0.09, accent, { r: 0.78, m: 0.02, bevel: 0.025 }), x, 0.53, 0.03, 0.02, 0.12, 0.02, 0.02);
+    for (const x of [-0.55, 0.55]) for (const z of [-0.28, 0.28]) put(g, cyl(0.045, 0.035, 0.14, 10, 0x302a25, { r: 0.55, m: 0.1 }), x, 0.07, z, 0, 0, 0, 0.015);
+    return g;
+  }
+  function lamp() {
+    const g = G();
+    put(g, cyl(0.25, 0.28, 0.06, 22, 0x2a2c30, { r: 0.4, m: 0.45 }), 0, 0.04, 0, 0, 0, 0, 0.015);
+    put(g, tube([[0, 0.06, 0], [0.03, 0.45, 0.02], [-0.02, 0.85, 0], [0.02, 1.06, 0]], 0.025, 0xb39456, { r: 0.35, m: 0.7 }), 0, 0, 0, 0, 0, 0, 0.02);
+    put(g, cyl(0.18, 0.38, 0.4, 22, 0xd8c7a1, { r: 0.8, m: 0.02, open: true, side: THREE.DoubleSide, t: true, o: 0.86 }), 0, 1.0, 0, 0, 0, 0, 0.02);
+    put(g, sphere(0.105, 0xfff1c8, { r: 0.2, m: 0, e: 0xffe3a0, ei: 1.8 }), 0, 0.92, 0, 0, 0, 0, 0.01);
+    return g;
+  }
+  function appliance() {
+    const g = G();
+    put(g, rbox(0.76, 1.12, 0.62, 0.1, 0xd8d6cf, { r: 0.42, m: 0.3, bevel: 0.035 }), 0, 0.58, 0, 0, 0, 0, 0.012);
+    put(g, rbox(0.71, 0.57, 0.02, 0.04, 0xcac8c1, { r: 0.45, m: 0.28 }), 0, 0.77, 0.32, 0, 0, 0, 0.01);
+    put(g, rbox(0.71, 0.45, 0.02, 0.04, 0xcac8c1, { r: 0.45, m: 0.28 }), 0, 0.26, 0.32, 0, 0, 0, 0.01);
+    put(g, tube([[0.27, 0.62, 0.35], [0.29, 0.82, 0.36]], 0.03, 0x9c9fa1, { r: 0.3, m: 0.7 }), 0, 0, 0, 0, 0, 0, 0.02);
+    put(g, rbox(0.46, 0.14, 0.02, 0.02, 0x2c3034, { r: 0.4, m: 0.3 }), 0, 1.2, 0.3, -0.12, 0, 0, 0.015);
+    for (let i = 0; i < 3; i++) put(g, cyl(0.025, 0.025, 0.02, 10, i === 0 ? 0xd05a43 : 0x7d858d, { m: 0.35, r: 0.35 }), -0.12 + i * 0.08, 1.2, 0.315, Math.PI / 2, 0, 0, 0.01);
+    for (const x of [-0.28, 0.28]) put(g, cyl(0.04, 0.03, 0.08, 10, 0x3a3b3e, { r: 0.5, m: 0.1 }), x, 0.02, 0.2, 0, 0, 0, 0.01);
+    return g;
+  }
+  function suitcase(color = 0x466575, accent = 0xc9aa68) {
+    const g = G();
+    put(g, rbox(0.74, 0.98, 0.34, 0.12, color, { r: 0.5, m: 0.16, bevel: 0.035 }), 0, 0.55, 0, 0, 0, 0, 0.012);
+    for (let i = 0; i < 5; i++) put(g, rbox(0.035, 0.8, 0.025, 0.012, accent, { r: 0.48, m: 0.35 }), -0.24 + i * 0.12, 0.55, 0.18, 0, 0, 0, 0.008);
+    put(g, tube([[-0.16, 1.04, 0.02], [-0.12, 1.25, 0.02], [0.12, 1.25, 0.02], [0.16, 1.04, 0.02]], 0.028, 0x26282b, { r: 0.5, m: 0.25 }), 0, 0, 0, 0, 0, 0, 0.02);
+    for (const x of [-0.27, 0.27]) put(g, cyl(0.07, 0.07, 0.08, 12, 0x1c1d20, { r: 0.7, m: 0.1 }), x, 0.07, 0.16, 0, 0, Math.PI / 2, 0.015);
+    put(g, rbox(0.15, 0.05, 0.04, 0.02, accent, { r: 0.35, m: 0.6 }), 0, 0.86, 0.2, 0, 0, 0.06, 0.015);
+    return g;
+  }
+  function teddy() {
+    const g = G();
+    const c = 0xa87954, c2 = 0xd8b28a;
+    put(g, sphere(0.36, c, { r: 0.86, m: 0.02 }, 16), 0, 0.38, 0, 0, 0, 0, 0.02).scale.set(1, 1.05, 0.9);
+    put(g, sphere(0.28, c, { r: 0.86, m: 0.02 }, 16), 0, 0.87, 0, 0, 0, 0, 0.02);
+    for (const s of [-1, 1]) put(g, sphere(0.105, c, { r: 0.86, m: 0.02 }, 12), s * 0.2, 1.08, -0.01, 0, 0, 0, 0.02);
+    put(g, sphere(0.115, c2, { r: 0.86, m: 0.02 }, 12), 0, 0.82, 0.24, 0, 0, 0, 0.02);
+    put(g, sphere(0.04, 0x2c211b, { r: 0.4, m: 0.1 }, 10), 0, 0.86, 0.345, 0, 0, 0, 0.02);
+    for (const s of [-1, 1]) {
+      put(g, sphere(0.036, 0x201b18, { r: 0.25, m: 0.1 }, 10), s * 0.105, 0.95, 0.245, 0, 0, 0, 0.02);
+      put(g, sphere(0.13, c, { r: 0.86, m: 0.02 }, 12), s * 0.36, 0.5, 0.02, 0, 0, s * 0.5, 0.02).scale.set(1.5, 0.8, 0.8);
+      put(g, sphere(0.15, c, { r: 0.86, m: 0.02 }, 12), s * 0.2, 0.13, 0.06, 0, 0, s * 0.2, 0.02).scale.set(0.9, 1.1, 1.5);
+    }
+    return g;
+  }
+  function blocks() {
+    const g = G();
+    const cols = [0xc55a4a, 0x4f7fa3, 0xd3a84c, 0x5d8c69];
+    const pos = [[0, 0, 0], [0.5, 0, 0.08], [0.12, 0.48, -0.04], [-0.35, 0, 0.2]];
+    pos.forEach((p, i) => {
+      put(g, rbox(0.46, 0.46, 0.46, 0.05, cols[i], { r: 0.62, m: 0.04, bevel: 0.03 }), p[0], p[1] + 0.25, p[2], 0, i * 0.2, 0.03 * i, 0.02);
+      const l = labelSquare('ABC'[i], 0.27, { bg: '#efe6d2', fg: cols[i], border: '#efe6d2', font: 92 }); put(g, l, p[0], p[1] + 0.25, p[2] + 0.235, 0, i * 0.2, 0.03 * i, 0.015);
+    });
+    return g;
+  }
+  function babyBottle() {
+    const g = bottle(0xe8e2d6, 0x8bb4c6, '', 0.68, 0.2);
+    put(g, lathe([[0, 0], [0.11, 0], [0.12, 0.05], [0.1, 0.1], [0.05, 0.17], [0, 0.19]], 0xd8b18d, 18, { r: 0.66, m: 0.02 }), 0, 0.72, 0, 0, 0, 0, 0.015);
+    for (let i = 0; i < 4; i++) put(g, box(0.13, 0.012, 0.01, 0x5d7f8e, { r: 0.6 }), 0.09, 0.18 + i * 0.1, 0.185, 0, 0, 0, 0.008);
+    return g;
+  }
+  function petBowl(color = 0xb95a48) {
+    const g = G();
+    put(g, lathe([[0, 0], [0.34, 0], [0.42, 0.05], [0.46, 0.24], [0.42, 0.28], [0.37, 0.08], [0.25, 0.05], [0, 0.05]], color, 22, { r: 0.45, m: 0.05, side: THREE.DoubleSide }), 0, 0.03, 0, 0, 0, 0, 0.015);
+    for (let i = 0; i < 9; i++) put(g, sphere(0.045, 0x8c6135, { r: 0.85, m: 0.02, flat: true }, 8), -0.18 + RND() * 0.36, 0.11 + RND() * 0.035, -0.16 + RND() * 0.32, 0, 0, 0, 0.03);
+    put(g, rbox(0.22, 0.055, 0.1, 0.05, 0xeadfc3, { r: 0.7, m: 0.02 }), 0.58, 0.15, 0.1, 0, 0.3, 0.15, 0.02);
+    for (const s of [-1, 1]) put(g, sphere(0.055, 0xeadfc3, { r: 0.7, m: 0.02 }, 10), 0.58 + s * 0.085, 0.175 + s * 0.012, 0.1 + s * 0.038, 0, 0, 0, 0.015);
+    return g;
+  }
+  function notebook(color = 0x4e6b58, accent = 0xd5c49f) {
+    const g = G();
+    put(g, rbox(0.72, 0.08, 0.96, 0.04, color, { r: 0.55, m: 0.05, bevel: 0.02 }), 0, 0.08, 0, 0, 0.04, 0, 0.012);
+    put(g, rbox(0.66, 0.035, 0.88, 0.02, 0xefe8d8, { r: 0.85, m: 0 }), 0, 0.045, 0.01, 0, 0.04, 0, 0.01);
+    for (let i = 0; i < 12; i++) put(g, torus(0.035, 0.011, 0xb7b9bb, { r: 0.35, m: 0.75, arc: Math.PI * 1.4 }), -0.36, 0.1, -0.4 + i * 0.07, 0, Math.PI / 2, 0, 0.02);
+    put(g, labelSquare('NOTE', 0.3, { bg: '#e8dfcc', fg: '#34465a', border: '#7d8fa1', font: 46 }), -0.12, 0.13, 0.12, -Math.PI / 2, 0.04, 0, 0.01);
+    put(g, cyl(0.035, 0.035, 0.66, 12, accent, { r: 0.38, m: 0.3 }), 0.12, 0.16, 0.02, Math.PI / 2, 0, 0.02, 0.01);
+    return g;
+  }
+  function pen() {
+    const g = G();
+    put(g, cyl(0.045, 0.045, 0.82, 12, 0x232b34, { r: 0.38, m: 0.35 }), 0, 0.46, 0, Math.PI / 2, 0, 0.06, 0.012);
+    put(g, cyl(0.048, 0.048, 0.16, 12, 0xbca05d, { r: 0.32, m: 0.7 }), 0, 0.52, 0.42, Math.PI / 2, 0, 0.06, 0.012);
+    put(g, cone(0.035, 0.12, 0x9da2a7, { r: 0.3, m: 0.8 }), 0, 0.46, -0.42, -Math.PI / 2, 0, 0.06, 0.01);
+    put(g, box(0.025, 0.025, 0.18, 0xbca05d, { r: 0.35, m: 0.65 }), 0.055, 0.52, 0.28, 0, 0, 0, 0.01);
+    return g;
+  }
+  function stapler() {
+    const g = G();
+    put(g, rbox(0.75, 0.12, 0.3, 0.06, 0x3d434a, { r: 0.45, m: 0.4, bevel: 0.02 }), 0, 0.08, 0, 0, 0, 0, 0.01);
+    put(g, rbox(0.74, 0.1, 0.25, 0.05, 0x4d555d, { r: 0.42, m: 0.4, bevel: 0.02 }), 0, 0.29, 0, 0, 0, 0.12, 0.02);
+    put(g, cyl(0.09, 0.09, 0.3, 14, 0x70777d, { r: 0.35, m: 0.6 }), -0.38, 0.18, 0, 0, 0, Math.PI / 2, 0.015);
+    put(g, rbox(0.36, 0.035, 0.2, 0.015, 0xa8afb4, { r: 0.35, m: 0.75 }), 0.16, 0.145, 0, 0, 0, 0, 0.01);
+    return g;
+  }
+  function tire() {
+    const g = G();
+    put(g, torus(0.4, 0.18, 0x1d1e20, { r: 0.88, m: 0.05, radial: 12, seg: 32 }), 0, 0.5, 0, 0, 0, 0, 0.02);
+    for (let i = 0; i < 24; i++) {
+      const a = i * TAU / 24;
+      put(g, box(0.11, 0.022, 0.16, 0x282a2c, { r: 0.92, m: 0.03 }), Math.cos(a) * 0.56, 0.5 + Math.sin(a) * 0.56, 0, 0, 0, a, 0.008);
+    }
+    put(g, cyl(0.22, 0.22, 0.2, 20, 0x9ca0a4, { r: 0.4, m: 0.7 }), 0, 0.5, 0, Math.PI / 2, 0, 0, 0.015);
+    for (let i = 0; i < 5; i++) { const a = i * TAU / 5; put(g, cyl(0.025, 0.025, 0.025, 8, 0x55595d, { r: 0.4, m: 0.6 }), Math.cos(a) * 0.1, 0.5 + Math.sin(a) * 0.1, 0.11, Math.PI / 2, 0, 0, 0.01); }
+    return g;
+  }
+  function engine() {
+    const g = G();
+    put(g, rbox(0.92, 0.42, 0.56, 0.08, 0x5e6469, { r: 0.42, m: 0.6, bevel: 0.02 }), 0, 0.4, 0, 0, 0, 0, 0.012);
+    for (let i = 0; i < 4; i++) put(g, cyl(0.12, 0.12, 0.3, 12, 0x757c82, { r: 0.4, m: 0.62 }), -0.3 + i * 0.2, 0.72, 0, 0, 0, 0, 0.02);
+    put(g, rbox(0.64, 0.06, 0.2, 0.04, 0x9a6446, { r: 0.5, m: 0.45 }), 0, 0.92, 0.02, 0, 0, 0, 0.015);
+    put(g, tube([[-0.3, 0.56, 0.3], [-0.1, 0.68, 0.34], [0.2, 0.57, 0.33], [0.34, 0.38, 0.3]], 0.035, 0x4f555a, { r: 0.5, m: 0.55 }), 0, 0, 0, 0, 0, 0, 0.02);
+    put(g, torus(0.16, 0.035, 0x1e2023, { r: 0.75, m: 0.05 }), -0.46, 0.46, 0.24, 0, 0, 0, 0.02);
+    put(g, cyl(0.075, 0.075, 0.04, 14, 0x7d8388, { r: 0.4, m: 0.65 }), -0.46, 0.46, 0.27, 0, 0, 0, 0.02);
+    return g;
+  }
+  function brickStack() {
+    const g = G();
+    const cols = [0xa8513f, 0x9d4c3a, 0xb35b47];
+    for (let r = 0; r < 3; r++) for (let i = 0; i < 3 - (r % 2); i++) {
+      const x = -0.38 + i * 0.42 + (r % 2) * 0.18;
+      put(g, rbox(0.4, 0.2, 0.24, 0.03, cols[(i + r) % 3], { r: 0.84, m: 0.02, bevel: 0.022 }), x, 0.13 + r * 0.215, 0, 0, (r % 2 ? 0.02 : -0.02), 0.02, 0.015);
+    }
+    for (let i = 0; i < 4; i++) put(g, sphere(0.018, 0x6f5e50, { r: 0.9, m: 0 }), -0.5 + RND() * 1.0, 0.045, 0.2 + RND() * 0.1, 0, 0, 0, 0.02);
+    return g;
+  }
+  function pipe() {
+    const g = G();
+    put(g, tube([[-0.45, 0.24, 0], [-0.45, 0.24, 0.05], [0.35, 0.24, 0.05], [0.42, 0.24, 0.2], [0.42, 0.24, 0.5]], 0.09, 0x6f8d9a, { r: 0.4, m: 0.55 }), 0, 0, 0, 0, 0, 0, 0.015);
+    for (const x of [-0.45, 0.42]) {
+      const z = x === -0.45 ? 0 : 0.5;
+      put(g, cyl(0.16, 0.16, 0.045, 18, 0x889ba3, { r: 0.36, m: 0.62 }), x, 0.24, z, x === -0.45 ? Math.PI / 2 : 0, 0, 0, 0.015);
+      for (let i = 0; i < 4; i++) { const a = i * TAU / 4 + 0.4; put(g, cyl(0.021, 0.021, 0.02, 8, 0x484d50, { r: 0.4, m: 0.6 }), x + (x === -0.45 ? 0 : Math.cos(a) * 0.12), 0.24 + (x === -0.45 ? Math.cos(a) * 0.12 : 0), z + (x === -0.45 ? 0 : Math.sin(a) * 0.12), 0, 0, 0, 0.01); }
+    }
+    return g;
+  }
+  function faucet() {
+    const g = G();
+    put(g, cyl(0.18, 0.22, 0.1, 18, 0xa8adb0, { r: 0.3, m: 0.82 }), 0, 0.07, 0, 0, 0, 0, 0.015);
+    put(g, tube([[0, 0.1, 0], [0, 0.4, 0], [0, 0.72, 0.06], [0, 0.86, 0.26], [0, 0.78, 0.4]], 0.045, 0xb4b9bc, { r: 0.26, m: 0.85 }), 0, 0, 0, 0, 0, 0, 0.015);
+    put(g, cyl(0.065, 0.075, 0.1, 14, 0xaeb3b6, { r: 0.28, m: 0.82 }), 0, 0.73, 0.42, 0, 0, 0, 0.015);
+    for (const s of [-1, 1]) {
+      put(g, cyl(0.045, 0.05, 0.12, 12, 0x9da2a6, { r: 0.3, m: 0.8 }), s * 0.26, 0.14, 0, 0, 0, 0, 0.02);
+      put(g, rbox(0.22, 0.035, 0.05, 0.02, 0xbfc3c6, { r: 0.35, m: 0.8 }), s * 0.26, 0.22, 0, 0, 0, s * 0.25, 0.02);
+    }
+    return g;
+  }
+  function wateringCan(color = 0x5d8b72, accent = 0xcfae72) {
+    const g = G();
+    put(g, cyl(0.28, 0.34, 0.58, 20, color, { r: 0.45, m: 0.35 }), 0, 0.34, 0, 0, 0, 0, 0.015);
+    put(g, tube([[0.26, 0.22, 0], [0.55, 0.36, 0], [0.8, 0.62, 0]], 0.07, color, { r: 0.45, m: 0.35 }), 0, 0, 0, 0, 0, 0, 0.02);
+    put(g, cone(0.16, 0.16, accent, { r: 0.35, m: 0.55 }), 0.85, 0.66, 0, 0, 0, -0.95, 0.02);
+    for (let i = 0; i < 7; i++) { const a = i * TAU / 7; put(g, cyl(0.012, 0.012, 0.02, 6, 0x303336, {}), 0.92 + Math.cos(a) * 0.05, 0.72 + Math.sin(a) * 0.05, 0, 0, 0, 0, 0.01); }
+    put(g, torus(0.2, 0.03, accent, { r: 0.38, m: 0.65, arc: Math.PI }), -0.34, 0.55, 0, 0, 0, 0.25, 0.02);
+    return g;
+  }
+  function tent() {
+    const g = G();
+    const shape = polyShape([[-0.65, 0], [0, 0.92], [0.65, 0]]);
+    put(g, extrude(shape, 1.2, 0xb46f45, { r: 0.78, m: 0.03, bevel: 0.025 }), 0, 0.05, 0, 0, 0, 0, 0.015);
+    const door = polyShape([[-0.26, 0], [0, 0.58], [0.26, 0]]);
+    put(g, extrude(door, 0.02, 0x4d5a5f, { r: 0.6, m: 0.05 }), 0, 0.08, 0.615, 0, 0, 0, 0.01);
+    for (const z of [-0.62, 0.62]) put(g, cyl(0.012, 0.012, 1.9, 8, 0x4c4e52, { r: 0.5, m: 0.5 }), 0, 0.88, z, 0, 0, Math.PI / 2, 0.015);
+    for (const z of [-0.35, 0.35]) put(g, tube([[0, 0.05, z], [0, 0.9, z]], 0.012, 0x3c3f42, { r: 0.7, m: 0.3 }), 0, 0, 0, 0, 0, 0, 0.01);
+    return g;
+  }
+  function dumbbell() {
+    const g = G();
+    put(g, cyl(0.055, 0.055, 1.0, 14, 0x8b9094, { r: 0.3, m: 0.85 }), 0, 0.28, 0, 0, 0, Math.PI / 2, 0.015);
+    for (const s of [-1, 1]) {
+      put(g, cyl(0.24, 0.24, 0.12, 22, 0x2a2d32, { r: 0.58, m: 0.18 }), s * 0.43, 0.28, 0, 0, 0, Math.PI / 2, 0.02);
+      put(g, cyl(0.17, 0.17, 0.08, 18, 0x4c5055, { r: 0.45, m: 0.35 }), s * 0.52, 0.28, 0, 0, 0, Math.PI / 2, 0.02);
+      put(g, cyl(0.08, 0.08, 0.055, 12, 0xb6a06a, { r: 0.35, m: 0.65 }), s * 0.6, 0.28, 0, 0, 0, Math.PI / 2, 0.02);
+    }
+    return g;
+  }
+  function ball(color = 0xb6643e) {
+    const g = G();
+    put(g, sphere(0.34, color, { r: 0.7, m: 0.03 }, 20), 0, 0.4, 0, 0, 0, 0, 0.015);
+    for (const r of [Math.PI / 2, 0.55]) put(g, torus(0.325, 0.012, 0x262628, { r: 0.65, m: 0.05 }), 0, 0.4, 0, r, 0, 0.3, 0.02);
+    return g;
+  }
+  function helmet(color = 0xd0a642) {
+    const g = G();
+    put(g, lathe([[0, 0], [0.38, 0], [0.42, 0.08], [0.4, 0.24], [0.3, 0.42], [0.15, 0.5], [0, 0.52]], color, 20, { r: 0.48, m: 0.15, side: THREE.DoubleSide }), 0, 0.04, 0, 0, 0, 0, 0.02);
+    put(g, rbox(0.78, 0.04, 0.3, 0.12, color, { r: 0.62, m: 0.12 }), 0, 0.06, 0.25, 0.08, 0, 0, 0.025);
+    for (const x of [-0.2, 0, 0.2]) put(g, tube([[x, 0.55, -0.1 + Math.abs(x) * 0.3], [x, 0.5, 0.04]], 0.016, 0x3c3f42, { r: 0.75, m: 0.1 }), 0, 0, 0, 0, 0, 0, 0.02);
+    put(g, cyl(0.065, 0.09, 0.12, 14, 0x2f3236, { r: 0.45, m: 0.35 }), 0, 0.42, 0.38, Math.PI / 2, 0, 0, 0.02);
+    put(g, cyl(0.05, 0.05, 0.02, 14, 0xf3df9d, { r: 0.15, m: 0.1, e: 0xf0d98b, ei: 1.0 }), 0, 0.42, 0.45, Math.PI / 2, 0, 0, 0.015);
+    return g;
+  }
+  function extinguisher(color = 0xb5453b) {
+    const g = G();
+    put(g, cyl(0.22, 0.22, 0.85, 20, color, { r: 0.42, m: 0.28 }), 0, 0.46, 0, 0, 0, 0, 0.015);
+    put(g, lathe([[0, 0], [0.22, 0], [0.25, 0.08], [0.2, 0.2], [0.08, 0.3], [0.06, 0.38], [0, 0.38]], color, 18, { r: 0.42, m: 0.28 }), 0, 0.88, 0, 0, 0, 0, 0.015);
+    put(g, cyl(0.07, 0.07, 0.13, 14, 0x2c2f33, { r: 0.4, m: 0.45 }), 0, 1.31, 0, 0, 0, 0, 0.015);
+    put(g, rbox(0.32, 0.05, 0.05, 0.02, 0x25282b, { r: 0.4, m: 0.4 }), 0.13, 1.39, 0, 0, 0, -0.15, 0.02);
+    put(g, tube([[0.06, 1.28, 0], [0.3, 1.16, 0.03], [0.34, 0.85, 0.06], [0.28, 0.55, 0.08]], 0.035, 0x25282b, { r: 0.55, m: 0.18 }), 0, 0, 0, 0, 0, 0, 0.02);
+    put(g, cyl(0.06, 0.06, 0.03, 14, 0xa9afb2, { r: 0.35, m: 0.65 }), 0, 1.19, 0.23, 0, 0, 0, 0.015);
+    put(g, labelSquare('FIRE', 0.27, { bg: '#eadfc5', fg: '#922f27', border: '#922f27', font: 48 }), 0, 0.48, 0.223, 0, 0, jit(0.06), 0.008);
+    return g;
+  }
+  function firstAid(color = 0xe9e3d7, accent = 0xc84b40) {
+    const g = G();
+    put(g, rbox(0.72, 0.5, 0.32, 0.08, color, { r: 0.5, m: 0.08, bevel: 0.025 }), 0, 0.3, 0, 0, 0, 0, 0.012);
+    put(g, box(0.3, 0.09, 0.02, accent, { r: 0.5, m: 0.05 }), 0, 0.34, 0.17, 0, 0, 0.02, 0.015);
+    put(g, box(0.09, 0.3, 0.02, accent, { r: 0.5, m: 0.05 }), 0, 0.34, 0.172, 0, 0, 0.02, 0.015);
+    put(g, tube([[-0.18, 0.56, 0], [-0.14, 0.7, 0], [0.14, 0.7, 0], [0.18, 0.56, 0]], 0.025, 0x35393d, { r: 0.55, m: 0.2 }), 0, 0, 0, 0, 0, 0, 0.02);
+    for (const s of [-1, 1]) put(g, rbox(0.055, 0.12, 0.02, 0.015, 0x9da1a5, { r: 0.4, m: 0.6 }), s * 0.28, 0.52, 0.17, 0, 0, 0, 0.015);
+    return g;
+  }
+  function brace() {
+    const g = G();
+    put(g, cyl(0.23, 0.25, 0.52, 16, 0x3d4953, { r: 0.6, m: 0.08, open: true, side: THREE.DoubleSide }), 0, 0.48, 0, 0, 0, 0.04, 0.02);
+    for (const x of [-0.2, 0.2]) put(g, cyl(0.045, 0.045, 0.05, 12, 0xb7a16a, { r: 0.35, m: 0.65 }), x, 0.48, 0.02, 0, 0, Math.PI / 2, 0.02);
+    for (const y of [0.35, 0.6]) put(g, torus(0.225, 0.02, 0x24272a, { r: 0.7, m: 0.1 }), 0, y, 0, Math.PI / 2, 0, 0.04, 0.02);
+    return g;
+  }
+  function thermometer() {
+    const g = G();
+    put(g, rbox(0.18, 0.055, 0.68, 0.04, 0xe8e4da, { r: 0.45, m: 0.08, bevel: 0.015 }), 0, 0.12, 0, 0, 0.08, 0.03, 0.012);
+    put(g, rbox(0.12, 0.02, 0.2, 0.02, 0x9fb9c2, { r: 0.2, m: 0.1, e: 0x7ab6c8, ei: 0.35 }), 0, 0.145, -0.16, 0, 0.08, 0.03, 0.012);
+    put(g, cyl(0.02, 0.02, 0.08, 8, 0x8a8e91, { r: 0.35, m: 0.6 }), 0, 0.12, 0.39, Math.PI / 2, 0, 0.03, 0.015);
+    return g;
+  }
+  function book(color = 0x7c4a3c, accent = 0xd5bd84) {
+    const g = G();
+    put(g, rbox(0.66, 0.13, 0.88, 0.03, color, { r: 0.58, m: 0.06, bevel: 0.018 }), 0, 0.11, 0, 0, 0, 0, 0.012);
+    put(g, rbox(0.6, 0.09, 0.82, 0.015, 0xede5d4, { r: 0.85, m: 0 }), 0.025, 0.11, 0, 0, 0, 0, 0.008);
+    put(g, rbox(0.04, 0.135, 0.88, 0.015, 0x4d2d27, { r: 0.8, m: 0.05 }), -0.33, 0.11, 0, 0, 0, 0, 0.008);
+    put(g, labelSquare('BOOK', 0.28, { bg: '#e4d4ae', fg: '#3d3024', border: '#a48d5d', font: 50 }), 0.04, 0.178, -0.06, -Math.PI / 2, 0, 0.03, 0.01);
+    return g;
+  }
+  function vinyl() {
+    const g = G();
+    put(g, rbox(0.85, 0.035, 0.85, 0.025, 0x2f3f52, { r: 0.55, m: 0.12, bevel: 0.01 }), 0, 0.06, 0, 0, 0, 0, 0.012);
+    const art = canvasTex(256, 256, (x, w, h) => { x.fillStyle = '#2d4059'; x.fillRect(0, 0, w, h); x.fillStyle = '#e6b95e'; x.beginPath(); x.arc(128, 128, 78, 0, TAU); x.fill(); x.fillStyle = '#1b2636'; x.font = '700 30px sans-serif'; x.textAlign = 'center'; x.fillText('SOUND', 128, 226); });
+    const plane = new THREE.Mesh(new THREE.PlaneGeometry(0.78, 0.78), new THREE.MeshBasicMaterial({ map: art })); put(g, plane, 0, 0.08, 0, -Math.PI / 2, 0, 0, 0.008);
+    put(g, cyl(0.42, 0.42, 0.025, 40, 0x161719, { r: 0.55, m: 0.1 }), 0.09, 0.09, 0.06, 0, 0, 0.02, 0.012);
+    put(g, cyl(0.19, 0.19, 0.028, 30, 0xc9a35a, { r: 0.45, m: 0.18 }), 0.09, 0.095, 0.06, 0, 0, 0.02, 0.01);
+    put(g, cyl(0.022, 0.022, 0.03, 10, 0x111, {}), 0.09, 0.1, 0.06, 0, 0, 0, 0.01);
+    return g;
+  }
+  function dvd() {
+    const g = G();
+    put(g, rbox(0.62, 0.08, 0.86, 0.03, 0x26343f, { r: 0.45, m: 0.15, bevel: 0.015 }), 0, 0.07, 0, 0, 0.05, 0, 0.012);
+    put(g, cyl(0.24, 0.24, 0.018, 34, 0xbfc8d0, { r: 0.18, m: 0.6 }), 0.18, 0.12, 0.1, 0, 0, 0, 0.012);
+    put(g, cyl(0.065, 0.065, 0.022, 20, 0x25282c, { r: 0.45, m: 0.3 }), 0.18, 0.125, 0.1, 0, 0, 0, 0.01);
+    put(g, labelSquare('DVD', 0.3, { bg: '#e6dfcf', fg: '#263c4c', border: '#8f9caa', font: 50 }), -0.1, 0.118, 0.18, -Math.PI / 2, 0.05, 0, 0.01);
+    return g;
+  }
+  function wafer() {
+    const g = G();
+    put(g, cyl(0.48, 0.48, 0.035, 42, 0x7d8c98, { r: 0.18, m: 0.72 }), 0, 0.1, 0, 0, 0, 0, 0.01);
+    for (let i = -4; i <= 4; i++) { put(g, box(0.006, 0.006, 0.84 - Math.abs(i) * 0.04, 0xd4b36a, { r: 0.25, m: 0.7 }), i * 0.08, 0.12, 0, 0, 0, 0, 0.005); put(g, box(0.84 - Math.abs(i) * 0.04, 0.006, 0.006, 0xd4b36a, { r: 0.25, m: 0.7 }), 0, 0.121, i * 0.08, 0, 0, 0, 0.005); }
+    put(g, torus(0.47, 0.012, 0xb9c1c8, { r: 0.25, m: 0.75 }), 0, 0.122, 0, Math.PI / 2, 0, 0, 0.015);
+    put(g, cyl(0.045, 0.045, 0.025, 10, 0x2a2d31, { r: 0.5, m: 0.2 }), 0.45, 0.11, 0, 0, 0, 0, 0.02);
+    return g;
+  }
+  function robotArm(color = 0xd8a53c) {
+    const g = G();
+    put(g, cyl(0.24, 0.32, 0.16, 18, 0x353a40, { r: 0.45, m: 0.45 }), 0, 0.09, 0, 0, 0, 0, 0.015);
+    put(g, rbox(0.36, 0.24, 0.36, 0.07, color, { r: 0.48, m: 0.3, bevel: 0.02 }), 0, 0.3, 0, 0, 0.12, 0, 0.015);
+    put(g, cyl(0.13, 0.13, 0.3, 16, 0x252a2e, { r: 0.42, m: 0.4 }), 0, 0.45, 0, 0, 0, Math.PI / 2, 0.015);
+    put(g, rbox(0.22, 0.68, 0.22, 0.05, color, { r: 0.48, m: 0.3, bevel: 0.02 }), 0.12, 0.78, 0, 0, 0.3, -0.28, 0.02);
+    put(g, cyl(0.11, 0.11, 0.26, 16, 0x252a2e, { r: 0.42, m: 0.4 }), 0.24, 1.13, 0, 0, 0.3, Math.PI / 2, 0.015);
+    put(g, rbox(0.18, 0.52, 0.18, 0.045, color, { r: 0.48, m: 0.3, bevel: 0.02 }), 0.46, 1.3, 0.02, 0, 0.3, -0.72, 0.02);
+    put(g, cyl(0.085, 0.085, 0.2, 14, 0x2e3338, { r: 0.4, m: 0.45 }), 0.63, 1.46, 0.04, 0, 0.3, 0.1, 0.015);
+    for (const s of [-1, 1]) put(g, rbox(0.055, 0.22, 0.045, 0.02, 0x4b5055, { r: 0.45, m: 0.55 }), 0.66 + s * 0.07, 1.57, 0.04, 0, 0.3, s * 0.18, 0.015);
+    return g;
+  }
+  function carbonSheet() {
+    const g = G();
+    const t = carbonTex();
+    const m = new THREE.MeshStandardMaterial({ map: t, color: 0x8c9198, roughness: 0.42, metalness: 0.45 });
+    const plate = new THREE.Mesh(new THREE.BoxGeometry(0.95, 0.035, 0.68, 2, 1, 2), m); rough(plate.geometry, 0.003); put(g, plate, 0, 0.12, 0, 0, 0.04, 0, 0.015);
+    put(g, rbox(0.82, 0.05, 0.55, 0.02, 0x343a40, { r: 0.42, m: 0.25 }), 0, 0.06, 0, 0, 0.04, 0, 0.01);
+    for (let i = 0; i < 4; i++) put(g, rbox(0.7, 0.016, 0.42, 0.01, 0x2b3036, { r: 0.5, m: 0.2 }), -0.06 + i * 0.04, 0.18 + i * 0.012, 0, 0, 0.04, 0.03, 0.008);
+    for (let i = 0; i < 6; i++) put(g, hexHole(), -0.36 + (i % 3) * 0.24, 0.15, -0.16 + Math.floor(i / 3) * 0.28, 0, 0.04, 0, 0.01);
+    return g;
+  }
+  function hexHole() {
+    const geo = new THREE.CylinderGeometry(0.055, 0.055, 0.012, 6); rough(geo, 0.002);
+    return new THREE.Mesh(geo, mat(0x1c2024, { r: 0.5, m: 0.3 }));
+  }
+  function blade() {
+    const g = G();
+    const shape = polyShape([[0, 0], [0.12, 0.06], [0.22, 0.42], [0.18, 0.9], [0.07, 1.16], [-0.02, 0.98], [-0.06, 0.5], [-0.03, 0.12]]);
+    const geo = new THREE.ExtrudeGeometry(shape, { depth: 0.07, bevelEnabled: true, bevelSize: 0.02, bevelThickness: 0.02, bevelSegments: 2, curveSegments: 6 }); geo.translate(0, 0, -0.035); rough(geo, 0.007);
+    put(g, new THREE.Mesh(geo, mat(0xa9b2ba, { r: 0.28, m: 0.75 })), 0, 0.15, 0, 0.18, 0.45, -0.12, 0.015);
+    put(g, rbox(0.32, 0.22, 0.26, 0.04, 0x58616b, { r: 0.38, m: 0.65 }), 0.02, 0.14, 0, 0, 0.2, 0.04, 0.015);
+    put(g, cyl(0.08, 0.08, 0.3, 14, 0x8f989f, { r: 0.35, m: 0.7 }), 0, 0.2, 0, 0, 0, 0.45, 0.015);
+    for (let i = 0; i < 4; i++) put(g, rbox(0.03, 0.42 - i * 0.07, 0.02, 0.008, 0x7f8992, { r: 0.4, m: 0.7 }), 0.06 + i * 0.03, 0.55 + i * 0.16, 0.045, 0, 0, 0.24, 0.02);
+    return g;
+  }
+  function rocket() {
+    const g = G();
+    put(g, cyl(0.2, 0.2, 1.1, 20, 0xe7e5df, { r: 0.42, m: 0.25 }), 0, 0.75, 0, 0, 0, 0, 0.012);
+    put(g, cone(0.2, 0.38, 0xd9d6cd, { r: 0.45, m: 0.2 }, 20), 0, 1.49, 0, 0, 0, 0, 0.015);
+    put(g, torus(0.2, 0.018, 0x27292c, { r: 0.6, m: 0.3 }), 0, 1.22, 0, Math.PI / 2, 0, 0, 0.015);
+    put(g, torus(0.2, 0.018, 0xb24b3b, { r: 0.6, m: 0.3 }), 0, 0.54, 0, Math.PI / 2, 0, 0, 0.015);
+    for (let i = 0; i < 4; i++) {
+      const a = i * TAU / 4 + Math.PI / 4;
+      const fin = rbox(0.34, 0.5, 0.035, 0.04, 0xb34e3e, { r: 0.55, m: 0.25 });
+      fin.position.set(Math.cos(a) * 0.3, 0.28, Math.sin(a) * 0.3); fin.rotation.y = -a + Math.PI / 2; fin.rotation.x = 0.1; fin.castShadow = true; g.add(fin);
+    }
+    for (const s of [-1, 1]) {
+      put(g, cyl(0.08, 0.08, 0.6, 14, 0xd8d5cc, { r: 0.45, m: 0.25 }), s * 0.35, 0.46, 0, 0, 0, 0, 0.02);
+      put(g, cone(0.08, 0.2, 0xb24b3b, { r: 0.5, m: 0.2 }), s * 0.35, 0.82, 0, 0, 0, 0, 0.02);
+      put(g, cyl(0.11, 0.15, 0.15, 14, 0x2c2f33, { r: 0.55, m: 0.45 }), s * 0.35, 0.13, 0, 0, 0, 0, 0.02);
+    }
+    put(g, cyl(0.12, 0.17, 0.18, 16, 0x2b2d30, { r: 0.52, m: 0.5 }), 0, 0.13, 0, 0, 0, 0, 0.015);
+    return g;
+  }
+  function satellite() {
+    const g = G();
+    put(g, rbox(0.42, 0.5, 0.42, 0.05, 0xb89d5d, { r: 0.5, m: 0.45 }), 0, 0.64, 0, 0, 0.1, 0, 0.015);
+    for (const s of [-1, 1]) {
+      put(g, rbox(0.7, 0.025, 0.42, 0.02, 0x2f4f74, { r: 0.25, m: 0.3 }), s * 0.72, 0.68, 0, 0, 0, s * 0.06, 0.02);
+      for (let i = 0; i < 4; i++) put(g, box(0.008, 0.018, 0.36, 0x7da3c8, { r: 0.3, m: 0.4 }), s * 0.42 + s * i * 0.18, 0.7, 0, 0, 0, s * 0.06, 0.008);
+      put(g, box(0.66, 0.018, 0.008, 0x7da3c8, { r: 0.3, m: 0.4 }), s * 0.72, 0.7, 0, 0, 0, s * 0.06, 0.008);
+      put(g, box(0.12, 0.04, 0.04, 0x55595d, { r: 0.4, m: 0.6 }), s * 0.3, 0.68, 0, 0, 0, 0, 0.01);
+    }
+    put(g, lathe([[0, 0], [0.06, 0.01], [0.18, 0.08], [0.26, 0.22], [0.24, 0.24], [0.05, 0.09], [0, 0.08]], 0xd8d4c9, 18, { r: 0.35, m: 0.5, side: THREE.DoubleSide }), 0.22, 0.9, 0.1, 0.4, 0, -0.3, 0.02);
+    put(g, cyl(0.015, 0.015, 0.5, 8, 0xb4bbc0, { r: 0.4, m: 0.7 }), -0.18, 1.0, -0.1, 0.2, 0, 0.2, 0.02);
+    put(g, sphere(0.045, 0xd6b25f, { r: 0.35, m: 0.6 }, 10), -0.18, 1.25, -0.15, 0, 0, 0, 0.02);
+    put(g, cyl(0.06, 0.09, 0.12, 12, 0x3c3f43, { r: 0.5, m: 0.45 }), 0, 0.34, 0, 0, 0, 0, 0.02);
+    return g;
+  }
+  function plane() {
+    const g = G();
+    const body = sphere(0.24, 0xe4e5e3, { r: 0.34, m: 0.55 }, 18); body.scale.set(1.1, 1.0, 4.0); put(g, body, 0, 0.68, 0, 0, 0, 0, 0.012);
+    put(g, rbox(1.8, 0.07, 0.36, 0.14, 0xd6d8d8, { r: 0.35, m: 0.52, bevel: 0.02 }), 0, 0.68, -0.08, 0, 0, 0.02, 0.015);
+    put(g, rbox(0.72, 0.06, 0.24, 0.1, 0xc6c9cb, { r: 0.38, m: 0.5 }), 0, 0.84, 0.76, 0, 0, 0, 0.015);
+    put(g, rbox(0.08, 0.36, 0.24, 0.05, 0xc6c9cb, { r: 0.4, m: 0.5 }), 0, 0.92, 0.76, 0, 0, 0, 0.015);
+    for (const s of [-1, 1]) {
+      put(g, cyl(0.11, 0.13, 0.36, 14, 0x7f858b, { r: 0.4, m: 0.62 }), s * 0.55, 0.52, 0.05, 0, 0, Math.PI / 2, 0.015);
+      put(g, cyl(0.075, 0.075, 0.02, 16, 0x2a2d31, { r: 0.4, m: 0.5 }), s * 0.55, 0.52, -0.16, Math.PI / 2, 0, 0, 0.01);
+    }
+    for (let i = 0; i < 6; i++) put(g, sphere(0.022, 0x25384a, { r: 0.25, m: 0.2, e: 0x385e78, ei: 0.4 }, 8), 0, 0.79, -0.3 + i * 0.3, 0, 0, 0, 0.015);
+    return g;
+  }
+  function solarPanel() {
+    const g = G();
+    put(g, rbox(1.12, 0.055, 0.72, 0.03, 0x4d5660, { r: 0.4, m: 0.45 }), 0, 0.45, 0, -0.5, 0, 0, 0.015);
+    for (let i = 0; i < 4; i++) for (let k = 0; k < 3; k++) put(g, rbox(0.24, 0.018, 0.2, 0.012, 0x24486d, { r: 0.22, m: 0.35 }), -0.39 + i * 0.26, 0.48 - 0.5 * 0.0 + k * 0.015, -0.23 + k * 0.23, -0.5, 0, 0, 0.008);
+    for (let i = 0; i < 4; i++) { put(g, box(0.008, 0.02, 0.65, 0x7aa2ca, { r: 0.3, m: 0.4 }), -0.52 + i * 0.26, 0.84, 0, 0, 0, 0, 0.008); put(g, box(1.06, 0.02, 0.008, 0x7aa2ca, { r: 0.3, m: 0.4 }), 0, 0.84, -0.24 + i * 0.16, 0, 0, 0, 0.008); }
+    for (const s of [-1, 1]) put(g, cyl(0.035, 0.035, 0.5, 10, 0x92999f, { r: 0.4, m: 0.6 }), s * 0.32, 0.3, 0.12, 0.25, 0, 0, 0.02);
+    put(g, rbox(0.75, 0.08, 0.26, 0.05, 0x343a40, { r: 0.6, m: 0.35 }), 0, 0.06, 0, 0, 0, 0, 0.015);
+    return g;
+  }
+  function battery() {
+    const g = G();
+    put(g, rbox(0.85, 0.48, 0.42, 0.08, 0x2b343b, { r: 0.46, m: 0.35, bevel: 0.025 }), 0, 0.3, 0, 0, 0, 0, 0.012);
+    for (let i = 0; i < 5; i++) put(g, cyl(0.075, 0.075, 0.12, 14, 0x527a66, { r: 0.42, m: 0.35 }), -0.28 + i * 0.14, 0.59, 0, 0, 0, 0, 0.015);
+    for (const s of [-1, 1]) put(g, rbox(0.12, 0.035, 0.08, 0.02, s < 0 ? 0xb44f3f : 0xb8bcc0, { r: 0.3, m: 0.6 }), s * 0.27, 0.65, 0, 0, 0, 0, 0.015);
+    put(g, labelSquare('48V', 0.24, { bg: '#e6dfcd', fg: '#28423a', border: '#28423a', font: 48 }), 0, 0.3, 0.216, 0, 0, 0.03, 0.008);
+    for (let i = 0; i < 4; i++) put(g, box(0.02, 0.4, 0.02, 0x515a62, { r: 0.5, m: 0.5 }), -0.3 + i * 0.2, 0.3, -0.22, 0, 0, 0, 0.01);
+    return g;
+  }
+  function windTurbine() {
+    const g = G();
+    put(g, cyl(0.09, 0.14, 1.05, 16, 0xd7d5cd, { r: 0.48, m: 0.22 }), 0, 0.56, 0, 0, 0, 0, 0.012);
+    put(g, rbox(0.32, 0.16, 0.18, 0.06, 0xdad8d1, { r: 0.45, m: 0.25 }), 0, 1.13, 0.04, 0, 0, 0, 0.02);
+    put(g, cyl(0.075, 0.075, 0.14, 16, 0x8f9aa3, { r: 0.4, m: 0.55 }), 0, 1.13, 0.18, Math.PI / 2, 0, 0, 0.02);
+    for (let i = 0; i < 3; i++) {
+      const a = i * TAU / 3;
+      const b = rbox(0.095, 0.62, 0.04, 0.04, 0xe5e3dc, { r: 0.42, m: 0.2 });
+      b.position.set(Math.cos(a) * 0.32, 1.13 + Math.sin(a) * 0.32, 0.22); b.rotation.z = a - Math.PI / 2; b.rotation.x = 0.1; b.castShadow = true; g.add(b);
+    }
+    put(g, cone(0.28, 0.16, 0x727980, { r: 0.5, m: 0.25 }), 0, 0.08, 0, 0, 0, 0, 0.015);
+    return g;
+  }
+  function robot() {
+    const g = G();
+    const c = 0xb9c3cc, dark = 0x2d343c;
+    put(g, rbox(0.38, 0.34, 0.26, 0.07, c, { r: 0.4, m: 0.4, bevel: 0.02 }), 0, 0.46, 0, 0, 0, 0, 0.015);
+    put(g, rbox(0.3, 0.27, 0.26, 0.07, c, { r: 0.4, m: 0.4, bevel: 0.02 }), 0, 0.92, 0, 0, 0, 0.02, 0.015);
+    put(g, rbox(0.22, 0.08, 0.02, 0.03, dark, { r: 0.25, m: 0.2 }), 0, 0.92, 0.135, 0, 0, 0.02, 0.01);
+    for (const s of [-1, 1]) {
+      put(g, sphere(0.03, 0x6bd0d2, { r: 0.2, m: 0.1, e: 0x56c6c9, ei: 1.1 }, 10), s * 0.07, 0.94, 0.15, 0, 0, 0, 0.015);
+      put(g, cyl(0.05, 0.05, 0.12, 12, dark, { r: 0.5, m: 0.4 }), s * 0.26, 0.44, 0, 0, 0, Math.PI / 2, 0.02);
+      put(g, rbox(0.1, 0.32, 0.11, 0.04, c, { r: 0.45, m: 0.35 }), s * 0.3, 0.66, 0, 0, 0, s * 0.08, 0.02);
+      put(g, cyl(0.045, 0.055, 0.28, 12, dark, { r: 0.45, m: 0.4 }), s * 0.12, 0.18, 0, 0, 0, 0, 0.02);
+      put(g, rbox(0.14, 0.08, 0.22, 0.035, c, { r: 0.45, m: 0.35 }), s * 0.12, 0.04, 0.04, 0, 0, 0, 0.02);
+    }
+    put(g, cyl(0.014, 0.014, 0.2, 8, 0x8f969d, { r: 0.4, m: 0.6 }), 0.08, 1.16, 0, 0, 0, -0.18, 0.02);
+    put(g, sphere(0.035, 0xd0a64d, { r: 0.35, m: 0.5 }, 10), 0.1, 1.27, 0, 0, 0, 0, 0.02);
+    return g;
+  }
+  function cryostat() {
+    const g = G();
+    for (let i = 0; i < 4; i++) put(g, cyl(0.44 - i * 0.04, 0.44 - i * 0.04, 0.065, 28, 0xd2ab52, { r: 0.3, m: 0.82 }), 0, 0.15 + i * 0.3, 0, 0, 0, 0, 0.02);
+    for (let i = 0; i < 6; i++) { const a = i * TAU / 6; put(g, cyl(0.018, 0.018, 1.0, 8, 0xc4c9ce, { r: 0.3, m: 0.8 }), Math.cos(a) * 0.4, 0.56, Math.sin(a) * 0.4, 0, 0, 0, 0.015); }
+    put(g, cyl(0.16, 0.16, 0.32, 18, 0x9ba2a8, { r: 0.35, m: 0.75 }), 0, 0.14, 0, 0, 0, 0, 0.015);
+    for (const s of [-1, 1]) put(g, tube([[s * 0.2, 0.1, 0.2], [s * 0.55, 0.4, 0.3], [s * 0.35, 0.85, 0.28]], 0.025, 0x2d3136, { r: 0.5, m: 0.2 }), 0, 0, 0, 0, 0, 0, 0.02);
+    put(g, tube([[0.18, 1.05, 0], [0.32, 1.25, 0.06], [0.1, 1.45, 0], [-0.15, 1.28, 0]], 0.03, 0xb99a57, { r: 0.45, m: 0.6 }), 0, 0, 0, 0, 0, 0, 0.02);
+    put(g, labelSquare('mK', 0.18, { bg: '#e8dfcc', fg: '#473b26', border: '#a58b55', font: 48 }), 0.22, 0.36, 0.42, 0, 0, 0.1, 0.015);
+    return g;
+  }
+  function serverRack() {
+    const g = G();
+    put(g, rbox(0.62, 1.15, 0.5, 0.05, 0x252a30, { r: 0.42, m: 0.35, bevel: 0.02 }), 0, 0.61, 0, 0, 0, 0, 0.012);
+    for (let i = 0; i < 7; i++) {
+      put(g, rbox(0.54, 0.115, 0.03, 0.015, 0x333a42, { r: 0.45, m: 0.3 }), 0, 0.14 + i * 0.14, 0.262, 0, 0, 0, 0.01);
+      put(g, sphere(0.012, i % 3 === 0 ? 0x6cc0a0 : 0x6d8fa8, { r: 0.2, m: 0.1, e: i % 3 === 0 ? 0x3c9e7a : 0x3c6480, ei: 1.0 }, 8), -0.22, 0.14 + i * 0.14, 0.285, 0, 0, 0, 0.01);
+      for (let k = 0; k < 4; k++) put(g, box(0.02, 0.012, 0.012, 0x7f8a94, { r: 0.5, m: 0.2 }), -0.1 + k * 0.055, 0.14 + i * 0.14, 0.283, 0, 0, 0, 0.008);
+    }
+    put(g, box(0.012, 1.0, 0.02, 0x7a6544, { r: 0.5, m: 0.3 }), 0.25, 0.6, 0.268, 0, 0, 0.02, 0.01);
+    for (const x of [-0.25, 0.25]) put(g, cyl(0.035, 0.035, 0.02, 10, 0x2a2e33, { r: 0.6, m: 0.2 }), x, 0.06, 0.19, Math.PI / 2, 0, 0, 0.01);
+    return g;
+  }
+  function bioreactor() {
+    const g = G();
+    put(g, cyl(0.4, 0.4, 0.85, 26, 0xcfd5d8, { r: 0.25, m: 0.78 }), 0, 0.58, 0, 0, 0, 0, 0.012);
+    put(g, lathe([[0, 0], [0.4, 0], [0.42, 0.08], [0.3, 0.24], [0.12, 0.31], [0.1, 0.4], [0, 0.4]], 0xc7cdd0, 24, { r: 0.25, m: 0.78 }), 0, 1.0, 0, 0, 0, 0, 0.012);
+    put(g, cyl(0.14, 0.14, 0.24, 18, 0x7e878e, { r: 0.35, m: 0.6 }), 0, 1.5, 0, 0, 0, 0, 0.012);
+    put(g, rbox(0.22, 0.2, 0.22, 0.05, 0x525a62, { r: 0.45, m: 0.5 }), 0, 1.7, 0, 0, 0.3, 0, 0.015);
+    put(g, tube([[0.12, 1.22, 0.2], [0.55, 1.12, 0.35], [0.8, 0.88, 0.28]], 0.038, 0x8e979e, { r: 0.35, m: 0.75 }), 0, 0, 0, 0, 0, 0, 0.02);
+    put(g, tube([[-0.14, 0.92, 0.34], [-0.56, 0.76, 0.4], [-0.68, 0.42, 0.3]], 0.032, 0x989fa4, { r: 0.35, m: 0.72 }), 0, 0, 0, 0, 0, 0, 0.02);
+    for (const a of [0.4, 2.4, 4.4]) put(g, cyl(0.045, 0.055, 0.5, 10, 0x555b60, { r: 0.45, m: 0.5 }), Math.cos(a) * 0.32, 0.25, Math.sin(a) * 0.32, 0, 0, 0, 0.015);
+    put(g, cyl(0.085, 0.085, 0.03, 18, 0xe7e3d8, { r: 0.35, m: 0.2 }), 0.38, 0.78, 0.2, Math.PI / 2, 0.4, 0, 0.015);
+    put(g, cyl(0.068, 0.068, 0.034, 18, 0xd9e6ea, { r: 0.2, m: 0.1 }), 0.38, 0.78, 0.22, Math.PI / 2, 0.4, 0, 0.01);
+    return g;
+  }
+  function cellModel() {
+    const g = G();
+    put(g, sphere(0.38, 0xd6a3a3, { r: 0.25, m: 0.05, t: true, o: 0.34 }, 22), 0, 0.55, 0, 0, 0, 0, 0.015);
+    put(g, sphere(0.18, 0x8a5b7e, { r: 0.55, m: 0.05 }, 18), -0.06, 0.57, 0.02, 0, 0, 0.2, 0.02);
+    put(g, sphere(0.065, 0x5b3a60, { r: 0.5, m: 0.05 }, 12), -0.04, 0.59, 0.08, 0, 0, 0, 0.02);
+    for (let i = 0; i < 8; i++) { const a = i * TAU / 8 + RND(); put(g, cyl(0.025, 0.04, 0.15, 10, 0xc58686, { r: 0.5, m: 0.05 }), Math.cos(a) * 0.24, 0.55 + Math.sin(a * 2) * 0.18, -0.14 + RND() * 0.26, 0.3, a, 0.4, 0.02); }
+    for (let i = 0; i < 12; i++) put(g, sphere(0.02 + RND() * 0.015, 0x7ba7a4, { r: 0.55, m: 0.05 }, 8), -0.28 + RND() * 0.56, 0.25 + RND() * 0.6, -0.25 + RND() * 0.5, 0, 0, 0, 0.02);
+    return g;
+  }
+  function submersible() {
+    const g = G();
+    const hull = sphere(0.34, 0xe5b84c, { r: 0.45, m: 0.28 }, 22); hull.scale.set(1.1, 0.78, 2.1); put(g, hull, 0, 0.5, 0, 0, 0, 0, 0.02);
+    for (const x of [-0.15, 0.15]) put(g, sphere(0.11, 0x263f4d, { r: 0.1, m: 0.55, e: 0x315c70, ei: 0.35 }, 16), x, 0.58, 0.67, 0, 0, 0, 0.015);
+    put(g, torus(0.13, 0.035, 0x4e565c, { r: 0.4, m: 0.6 }), 0, 0.58, 0.69, 0, 0, 0, 0.02);
+    put(g, rbox(0.74, 0.14, 0.28, 0.05, 0x4c555c, { r: 0.5, m: 0.45 }), 0, 0.67, -0.2, 0, 0, 0, 0.015);
+    for (const x of [-0.28, 0.28]) for (const z of [-0.45, 0.35]) put(g, tube([[x, 0.17, z], [x, 0.3, z]], 0.025, 0x3e4449, { r: 0.5, m: 0.3 }), 0, 0, 0, 0, 0, 0, 0.02);
+    for (const s of [-1, 1]) put(g, cyl(0.11, 0.11, 0.2, 16, 0x3c4247, { r: 0.45, m: 0.45 }), s * 0.43, 0.48, -0.42, 0, 0, 0, 0.015);
+    put(g, tube([[0, 0.34, 0.62], [0.3, 0.22, 0.76], [0.5, 0.32, 0.83]], 0.035, 0x70787e, { r: 0.4, m: 0.6 }), 0, 0, 0, 0, 0, 0, 0.02);
+    put(g, rbox(0.14, 0.06, 0.14, 0.02, 0x3d454b, { r: 0.45, m: 0.5 }), 0.55, 0.34, 0.85, 0, 0.4, 0.3, 0.02);
+    put(g, cyl(0.015, 0.015, 0.35, 8, 0x8a9196, { r: 0.4, m: 0.6 }), 0.0, 0.88, -0.25, 0, 0, 0, 0.015);
+    return g;
+  }
+  function sonar() {
+    const g = G();
+    put(g, cyl(0.28, 0.32, 0.55, 22, 0x4c5862, { r: 0.42, m: 0.4 }), 0, 0.4, 0, 0, 0, 0, 0.015);
+    put(g, lathe([[0, 0], [0.3, 0], [0.34, 0.12], [0.24, 0.3], [0, 0.36]], 0x87919a, 20, { r: 0.32, m: 0.55 }), 0, 0.67, 0, 0, 0, 0, 0.015);
+    put(g, torus(0.27, 0.025, 0x2d3338, { r: 0.45, m: 0.4 }), 0, 0.94, 0, Math.PI / 2, 0, 0, 0.015);
+    put(g, tube([[0.15, 0.86, 0.1], [0.5, 0.66, 0.2], [0.72, 0.35, 0.2]], 0.035, 0x252b30, { r: 0.6, m: 0.15 }), 0, 0, 0, 0, 0, 0, 0.02);
+    put(g, rbox(0.55, 0.36, 0.05, 0.04, 0x2e3842, { r: 0.42, m: 0.3 }), 0.3, 0.7, 0.22, -0.1, -0.2, 0, 0.02);
+    put(g, sphere(0.035, 0x72c9c0, { r: 0.2, e: 0x55b8b0, ei: 0.8 }, 10), 0.3, 0.7, 0.25, 0, 0, 0, 0.015);
+    return g;
+  }
+  function printer3d() {
+    const g = G();
+    for (const x of [-0.45, 0.45]) for (const z of [-0.36, 0.36]) put(g, cyl(0.035, 0.035, 1.0, 10, 0x3c4248, { r: 0.45, m: 0.45 }), x, 0.54, z, 0, 0, 0, 0.015);
+    for (const y of [0.08, 1.04]) put(g, rbox(1.0, 0.055, 0.82, 0.04, 0x2e343a, { r: 0.5, m: 0.35 }), 0, y, 0, 0, 0, 0, 0.015);
+    put(g, rbox(0.76, 0.035, 0.64, 0.03, 0x4d555d, { r: 0.42, m: 0.45 }), 0, 0.18, 0, 0, 0, 0, 0.012);
+    put(g, rbox(0.9, 0.045, 0.07, 0.025, 0x9aa2aa, { r: 0.45, m: 0.55 }), 0, 0.72, 0, 0, 0, 0, 0.015);
+    put(g, rbox(0.13, 0.17, 0.13, 0.03, 0x24282c, { r: 0.45, m: 0.35 }), 0.12, 0.63, 0, 0, 0, 0, 0.015);
+    put(g, cone(0.025, 0.08, 0xc28a46, { r: 0.35, m: 0.55 }), 0.12, 0.52, 0, Math.PI, 0, 0, 0.015);
+    put(g, cyl(0.15, 0.15, 0.12, 18, 0x4f5861, { r: 0.45, m: 0.35 }), -0.55, 0.94, 0.1, 0, 0, Math.PI / 2, 0.02);
+    put(g, cyl(0.11, 0.11, 0.13, 18, 0xe8dfcc, { r: 0.45, m: 0.05 }), -0.55, 0.94, 0.1, 0, 0, Math.PI / 2, 0.015);
+    put(g, rbox(0.2, 0.16, 0.18, 0.03, 0xb78a4f, { r: 0.55, m: 0.1 }), 0.1, 0.26, 0, 0, 0.3, 0, 0.015);
+    return g;
+  }
+  function laserCutter() {
+    const g = G();
+    put(g, rbox(1.2, 0.14, 0.78, 0.05, 0x30363c, { r: 0.45, m: 0.4 }), 0, 0.11, 0, 0, 0, 0, 0.015);
+    put(g, rbox(1.14, 0.025, 0.72, 0.02, 0x484b4f, { r: 0.5, m: 0.55 }), 0, 0.19, 0, 0, 0, 0, 0.01);
+    put(g, rbox(1.1, 0.05, 0.07, 0.025, 0x9aa1a8, { r: 0.42, m: 0.55 }), 0, 0.54, -0.18, 0, 0, 0, 0.015);
+    put(g, rbox(0.12, 0.22, 0.14, 0.03, 0x24282d, { r: 0.45, m: 0.4 }), 0.25, 0.46, -0.18, 0, 0, 0, 0.015);
+    put(g, cone(0.035, 0.1, 0xc6a15b, { r: 0.3, m: 0.65 }), 0.25, 0.31, -0.18, Math.PI, 0, 0, 0.015);
+    put(g, cyl(0.085, 0.085, 0.62, 16, 0x9aa3aa, { r: 0.35, m: 0.65 }), 0.25, 0.75, -0.18, 0, 0, Math.PI / 2, 0.02);
+    put(g, rbox(0.32, 0.34, 0.04, 0.04, 0x1d252d, { r: 0.35, m: 0.3 }), -0.42, 0.4, 0.39, 0, 0.05, 0, 0.015);
+    for (let i = 0; i < 3; i++) put(g, sphere(0.022, i === 0 ? 0xd56a4d : 0x7d9e8b, { r: 0.3, e: i === 0 ? 0x9d3c27 : 0x4b7660, ei: 0.8 }, 8), -0.5 + i * 0.08, 0.56, 0.405, 0, 0, 0, 0.01);
+    return g;
+  }
+  function smartSpeaker() {
+    const g = G();
+    put(g, cyl(0.32, 0.34, 0.62, 28, 0x3a4148, { r: 0.75, m: 0.18 }), 0, 0.35, 0, 0, 0, 0, 0.015);
+    put(g, cyl(0.3, 0.3, 0.02, 28, 0x22262a, { r: 0.6, m: 0.2 }), 0, 0.68, 0, 0, 0, 0, 0.01);
+    for (let i = 0; i < 14; i++) { const a = i * TAU / 14; put(g, box(0.012, 0.42, 0.012, 0x575f66, { r: 0.8, m: 0.2 }), Math.cos(a) * 0.33, 0.35, Math.sin(a) * 0.33, 0, -a, 0, 0.008); }
+    put(g, torus(0.31, 0.016, 0x7bc7c1, { r: 0.25, m: 0.1, e: 0x56b3ad, ei: 0.9 }), 0, 0.66, 0, Math.PI / 2, 0, 0, 0.015);
+    for (let i = 0; i < 4; i++) put(g, cyl(0.025, 0.025, 0.015, 10, 0x8f989f, { r: 0.5, m: 0.3 }), -0.1 + i * 0.07, 0.705, 0, 0, 0, 0, 0.01);
+    return g;
+  }
+  function sensor() {
+    const g = G();
+    put(g, rbox(0.4, 0.32, 0.16, 0.05, 0xdddfe1, { r: 0.52, m: 0.18, bevel: 0.02 }), 0, 0.32, 0, 0, 0.05, 0, 0.015);
+    put(g, cyl(0.09, 0.09, 0.05, 18, 0x282d33, { r: 0.4, m: 0.5 }), 0.1, 0.32, 0.1, Math.PI / 2, 0, 0, 0.015);
+    put(g, cyl(0.065, 0.065, 0.055, 16, 0x3d6b82, { r: 0.15, m: 0.6 }), 0.1, 0.32, 0.115, Math.PI / 2, 0, 0, 0.012);
+    put(g, sphere(0.028, 0xdc6a4d, { r: 0.25, e: 0xc0482a, ei: 1.0 }, 10), -0.1, 0.42, 0.1, 0, 0, 0, 0.012);
+    put(g, cyl(0.015, 0.015, 0.28, 8, 0x8e959a, { r: 0.4, m: 0.7 }), -0.13, 0.58, -0.02, 0, 0, -0.12, 0.015);
+    put(g, labelSquare('IOT', 0.16, { bg: '#e6dfce', fg: '#314351', border: '#8b98a2', font: 44 }), -0.06, 0.25, 0.086, 0, 0.05, 0, 0.008);
+    return g;
+  }
+  function pump() {
+    const g = G();
+    put(g, rbox(0.95, 0.13, 0.55, 0.05, 0x353b41, { r: 0.55, m: 0.4 }), 0, 0.1, 0, 0, 0, 0, 0.012);
+    put(g, cyl(0.29, 0.29, 0.2, 22, 0x5f7f8e, { r: 0.42, m: 0.55 }), -0.18, 0.45, 0, 0, 0, Math.PI / 2, 0.015);
+    put(g, torus(0.25, 0.06, 0x4e6f7f, { r: 0.42, m: 0.55 }), -0.18, 0.45, 0.16, 0, 0, 0, 0.02);
+    put(g, cyl(0.1, 0.1, 0.24, 16, 0x5c6871, { r: 0.45, m: 0.55 }), -0.18, 0.84, 0, 0, 0, 0, 0.015);
+    put(g, tube([[0.08, 0.45, 0], [0.4, 0.45, 0], [0.48, 0.52, 0.05]], 0.085, 0x8d999f, { r: 0.42, m: 0.58 }), 0, 0, 0, 0, 0, 0, 0.015);
+    put(g, cyl(0.23, 0.23, 0.48, 20, 0x5d666d, { r: 0.48, m: 0.45 }), 0.24, 0.43, -0.02, 0, 0, Math.PI / 2, 0.015);
+    put(g, cyl(0.13, 0.13, 0.06, 16, 0x33383c, { r: 0.5, m: 0.35 }), 0.24, 0.43, 0.25, 0, 0, 0, 0.015);
+    return g;
+  }
+  function compressor() {
+    const g = G();
+    put(g, cyl(0.31, 0.31, 0.92, 24, 0x5c7180, { r: 0.42, m: 0.5 }), 0, 0.48, 0, 0, 0, Math.PI / 2, 0.015);
+    for (const x of [-0.3, 0.3]) put(g, torus(0.32, 0.025, 0x3c4c58, { r: 0.45, m: 0.5 }), x, 0.48, 0, 0, 0, 0, 0.015);
+    put(g, cyl(0.23, 0.23, 0.4, 20, 0x4d5359, { r: 0.5, m: 0.45 }), 0.62, 0.4, 0, 0, 0, Math.PI / 2, 0.015);
+    put(g, rbox(0.65, 0.12, 0.46, 0.05, 0x33383d, { r: 0.55, m: 0.35 }), 0.22, 0.08, 0, 0, 0, 0, 0.012);
+    for (let i = 0; i < 3; i++) put(g, tube([[0.32 + i * 0.08, 0.78, 0.04], [0.36 + i * 0.08, 0.95, 0.06], [0.54 + i * 0.08, 0.94, 0.04]], 0.03, 0x8a9298, { r: 0.4, m: 0.6 }), 0, 0, 0, 0, 0, 0, 0.02);
+    put(g, cyl(0.085, 0.085, 0.035, 18, 0xd9d5ca, { r: 0.35, m: 0.2 }), -0.32, 0.78, 0.2, 0, 0, 0, 0.015);
+    put(g, cyl(0.065, 0.065, 0.038, 18, 0xd1dee1, { r: 0.2, m: 0.1 }), -0.32, 0.78, 0.22, 0, 0, 0, 0.01);
+    return g;
+  }
+  function bearing() {
+    const g = G();
+    put(g, torus(0.38, 0.09, 0x9be0e0, { r: 0.32, m: 0.7, radial: 10, seg: 36 }), 0, 0.42, 0, 0, 0, 0, 0.015);
+    put(g, torus(0.18, 0.085, 0x9be0e0, { r: 0.32, m: 0.7, radial: 10, seg: 28 }), 0, 0.42, 0, 0, 0, 0, 0.015);
+    for (let i = 0; i < 10; i++) { const a = i * TAU / 10; put(g, sphere(0.075, 0xb9c1c7, { r: 0.1, m: 0.85 }, 12), Math.cos(a) * 0.28, 0.42, Math.sin(a) * 0.28, 0, 0, 0, 0.01); }
+    for (let i = 0; i < 8; i++) { const a = i * TAU / 8 + 0.2; put(g, box(0.026, 0.06, 0.05, 0xb7a05d, { r: 0.45, m: 0.65 }), Math.cos(a) * 0.28, 0.42, Math.sin(a) * 0.28, 0, -a, 0, 0.015); }
+    put(g, cyl(0.09, 0.09, 0.18, 16, 0x707980, { r: 0.45, m: 0.5 }), 0, 0.42, 0, 0, 0, 0, 0.015);
+    return g;
+  }
+  function plc() {
+    const g = G();
+    put(g, rbox(1.0, 0.05, 0.2, 0.02, 0x6f757b, { r: 0.45, m: 0.55 }), 0, 0.06, 0, 0, 0, 0, 0.01);
+    const cols = [0x4e6d8a, 0x4f7a68, 0x8a6b4e, 0x5c5e86, 0x506f7e];
+    for (let i = 0; i < 5; i++) {
+      put(g, rbox(0.14, 0.55, 0.16, 0.02, cols[i], { r: 0.45, m: 0.25, bevel: 0.012 }), -0.36 + i * 0.17, 0.38, 0, 0, 0, 0, 0.012);
+      for (let k = 0; k < 5; k++) put(g, cyl(0.015, 0.015, 0.03, 6, 0xb9b79d, { r: 0.4, m: 0.5 }), -0.36 + i * 0.17, 0.16 + k * 0.09, 0.09, Math.PI / 2, 0, 0, 0.008);
+      put(g, sphere(0.018, k0(i) ? 0x76c27f : 0x58626b, { r: 0.25, e: k0(i) ? 0x3f9d51 : 0, ei: 0.9 }, 8), -0.36 + i * 0.17, 0.69, 0.085, 0, 0, 0, 0.01);
+    }
+    for (const x of [-0.5, 0.5]) put(g, rbox(0.07, 0.2, 0.2, 0.02, 0x3b4045, { r: 0.5, m: 0.4 }), x, 0.17, 0, 0, 0, 0, 0.01);
+    return g;
+  }
+  function k0(i) { return i === 0 || i === 2 || i === 4; }
+  function reactor() {
+    const g = G();
+    put(g, cyl(0.38, 0.38, 1.08, 28, 0x9aa6ae, { r: 0.35, m: 0.72 }), 0, 0.72, 0, 0, 0, 0, 0.012);
+    put(g, lathe([[0, 0], [0.38, 0], [0.42, 0.07], [0.32, 0.2], [0.12, 0.28], [0, 0.3]], 0x99a5ac, 26, { r: 0.35, m: 0.72 }), 0, 1.26, 0, 0, 0, 0, 0.012);
+    put(g, lathe([[0, 0], [0.12, 0.01], [0.32, 0.09], [0.42, 0.22], [0.38, 0.28], [0.38, 0.0], [0, 0.0]], 0x939fa6, 26, { r: 0.35, m: 0.7 }), 0, 0.32, 0, 0, 0, 0, 0.012);
+    for (const a of [0.3, 2.4, 4.5]) put(g, cyl(0.055, 0.065, 0.5, 12, 0x555d64, { r: 0.45, m: 0.5 }), Math.cos(a) * 0.32, 0.25, Math.sin(a) * 0.32, 0, 0, 0, 0.015);
+    put(g, tube([[0.2, 1.42, 0.1], [0.56, 1.28, 0.25], [0.72, 0.94, 0.2]], 0.045, 0x8a949b, { r: 0.38, m: 0.65 }), 0, 0, 0, 0, 0, 0, 0.02);
+    put(g, tube([[-0.22, 1.3, 0.14], [-0.54, 0.96, 0.28], [-0.5, 0.58, 0.2]], 0.04, 0x8a949b, { r: 0.38, m: 0.65 }), 0, 0, 0, 0, 0, 0, 0.02);
+    put(g, cyl(0.13, 0.13, 0.05, 18, 0x737d85, { r: 0.45, m: 0.55 }), 0, 0.64, 0.38, Math.PI / 2, 0, 0, 0.015);
+    for (let i = 0; i < 5; i++) put(g, cyl(0.012, 0.012, 0.24, 6, 0x8e969c, { r: 0.4, m: 0.6 }), -0.14 + i * 0.07, 0.64, 0.43, Math.PI / 2, 0, 0, 0.008);
+    return g;
+  }
+  function heatExchanger() {
+    const g = G();
+    put(g, cyl(0.3, 0.3, 1.02, 24, 0x9aa7ae, { r: 0.38, m: 0.68 }), 0, 0.52, 0, 0, 0, Math.PI / 2, 0.012);
+    for (const x of [-0.5, 0.5]) {
+      put(g, cyl(0.34, 0.34, 0.05, 22, 0x77838b, { r: 0.4, m: 0.62 }), x, 0.52, 0, 0, 0, Math.PI / 2, 0.015);
+      for (let i = 0; i < 8; i++) { const a = i * TAU / 8; put(g, cyl(0.025, 0.025, 0.03, 8, 0x4b5156, { r: 0.4, m: 0.5 }), x + (x < 0 ? -0.035 : 0.035), 0.52 + Math.sin(a) * 0.26, Math.cos(a) * 0.26, 0, 0, Math.PI / 2, 0.01); }
+    }
+    for (const x of [-0.3, 0.3]) put(g, rbox(0.16, 0.28, 0.42, 0.04, 0x4b5359, { r: 0.5, m: 0.4 }), x, 0.17, 0, 0, 0, 0, 0.012);
+    put(g, cyl(0.12, 0.12, 0.2, 16, 0x8c979e, { r: 0.4, m: 0.65 }), -0.2, 0.86, 0, 0, 0, 0, 0.015);
+    put(g, cyl(0.11, 0.11, 0.16, 16, 0x8c979e, { r: 0.4, m: 0.65 }), 0.24, 0.82, 0.1, 0, 0, 0.4, 0.015);
+    put(g, cyl(0.1, 0.1, 0.05, 16, 0x3f4448, { r: 0.45, m: 0.5 }), -0.2, 0.97, 0, 0, 0, 0, 0.012);
+    return g;
+  }
+  function conveyor() {
+    const g = G();
+    put(g, rbox(1.32, 0.08, 0.54, 0.04, 0x3e444a, { r: 0.55, m: 0.4 }), 0, 0.32, 0, 0, 0, 0, 0.012);
+    put(g, rbox(1.16, 0.035, 0.4, 0.03, 0x1c1e21, { r: 0.8, m: 0.1 }), 0, 0.405, 0, 0, 0, 0, 0.012);
+    for (const x of [-0.55, -0.18, 0.18, 0.55]) put(g, cyl(0.085, 0.085, 0.5, 16, 0x767e85, { r: 0.45, m: 0.55 }), x, 0.34, 0, Math.PI / 2, 0, 0, 0.015);
+    for (const x of [-0.6, 0.6]) for (const z of [-0.2, 0.2]) put(g, cyl(0.035, 0.045, 0.3, 10, 0x4d545a, { r: 0.5, m: 0.45 }), x, 0.15, z, 0, 0, 0, 0.012);
+    put(g, rbox(0.34, 0.28, 0.3, 0.04, 0xb58e53, { r: 0.7, m: 0.05 }), 0.2, 0.57, 0, 0, 0.08, 0.02, 0.015);
+    put(g, labelSquare('BOX', 0.14, { bg: '#e3d6bd', fg: '#4d3c29', border: '#8d7756', font: 40 }), 0.2, 0.57, 0.153, 0, 0.08, 0, 0.01);
+    return g;
+  }
+  function grindingWheel() {
+    const g = G();
+    put(g, cyl(0.44, 0.44, 0.1, 32, 0x5e5048, { r: 0.86, m: 0.05 }), 0, 0.46, 0, Math.PI / 2, 0, 0, 0.012);
+    put(g, torus(0.44, 0.04, 0x4a403a, { r: 0.9, m: 0.02 }), 0, 0.46, 0, 0, 0, 0, 0.02);
+    for (let i = 0; i < 20; i++) { const a = i * TAU / 20; put(g, box(0.025, 0.04, 0.02, 0x8d7b68, { r: 0.9, m: 0.02 }), Math.cos(a) * 0.44, 0.46 + Math.sin(a) * 0.44, 0.03, 0, 0, a, 0.015); }
+    put(g, cyl(0.14, 0.14, 0.16, 18, 0x9ba3a9, { r: 0.38, m: 0.65 }), 0, 0.46, 0, Math.PI / 2, 0, 0, 0.015);
+    put(g, cyl(0.055, 0.055, 0.35, 12, 0x777f86, { r: 0.4, m: 0.6 }), 0, 0.46, 0, Math.PI / 2, 0, 0, 0.015);
+    put(g, rbox(0.32, 0.06, 0.3, 0.03, 0x3c4248, { r: 0.5, m: 0.35 }), 0.3, 0.35, 0.1, 0, 0.2, 0.3, 0.015);
+    return g;
+  }
+  function weldRods() {
+    const g = G();
+    put(g, rbox(0.68, 0.13, 0.36, 0.04, 0x6a4c3c, { r: 0.55, m: 0.05 }), 0, 0.12, 0, 0, 0, 0, 0.012);
+    for (let i = 0; i < 12; i++) {
+      const x = -0.27 + (i % 6) * 0.105, z = -0.08 + Math.floor(i / 6) * 0.16;
+      put(g, cyl(0.018, 0.018, 0.76, 8, 0x8d969d, { r: 0.42, m: 0.65 }), x, 0.35, z, Math.PI / 2 + 0.02, 0.02, 0.02 * i, 0.015);
+      put(g, cyl(0.022, 0.022, 0.06, 8, 0xc4a561, { r: 0.35, m: 0.65 }), x, 0.35, -0.36, Math.PI / 2, 0, 0, 0.01);
+    }
+    return g;
+  }
+  function transformer() {
+    const g = G();
+    put(g, rbox(0.86, 0.68, 0.52, 0.05, 0x66747d, { r: 0.5, m: 0.5 }), 0, 0.44, 0, 0, 0, 0, 0.012);
+    for (let i = 0; i < 7; i++) {
+      put(g, rbox(0.035, 0.52, 0.62, 0.02, 0x586771, { r: 0.55, m: 0.45 }), -0.34 + i * 0.113, 0.43, 0, 0, 0, 0, 0.008);
+    }
+    for (let i = 0; i < 3; i++) {
+      put(g, cyl(0.065, 0.075, 0.26, 14, 0xd3cfc3, { r: 0.35, m: 0.15 }), -0.22 + i * 0.22, 0.9, 0, 0, 0, 0, 0.02);
+      for (let k = 0; k < 3; k++) put(g, cyl(0.07, 0.07, 0.02, 14, 0xd3cfc3, { r: 0.35, m: 0.15 }), -0.22 + i * 0.22, 0.8 + k * 0.075, 0, 0, 0, 0, 0.008);
+    }
+    put(g, cyl(0.16, 0.16, 0.55, 18, 0x7f8d96, { r: 0.45, m: 0.5 }), 0, 0.96, -0.26, 0, 0, Math.PI / 2, 0.015);
+    put(g, rbox(0.86, 0.05, 0.58, 0.03, 0x3c444a, { r: 0.55, m: 0.4 }), 0, 0.08, 0, 0, 0, 0, 0.012);
+    put(g, labelSquare('HV', 0.22, { bg: '#e5decc', fg: '#3d3026', border: '#9b8561', font: 58 }), 0, 0.46, 0.265, 0, 0, 0.02, 0.008);
+    return g;
+  }
+  function oilBarrel() {
+    const g = G();
+    put(g, cyl(0.34, 0.35, 0.86, 26, 0x3f4e5c, { r: 0.55, m: 0.42 }), 0, 0.46, 0, 0, 0, 0, 0.012);
+    for (const y of [0.14, 0.46, 0.78]) put(g, torus(0.345, 0.025, 0x34424f, { r: 0.55, m: 0.45 }), 0, y, 0, Math.PI / 2, 0, 0, 0.015);
+    put(g, cyl(0.34, 0.34, 0.03, 26, 0x333b42, { r: 0.55, m: 0.45 }), 0, 0.88, 0, 0, 0, 0, 0.01);
+    put(g, cyl(0.06, 0.06, 0.035, 12, 0x25282b, { r: 0.5, m: 0.4 }), 0.18, 0.9, 0.08, 0, 0, 0, 0.012);
+    put(g, labelSquare('OIL', 0.3, { bg: '#e6dcc3', fg: '#3d3024', border: '#9c7e4f', font: 58 }), 0, 0.46, 0.352, 0, 0, 0.04, 0.008);
+    return g;
+  }
+  function ore() {
+    const g = G();
+    const cols = [0x5d5a56, 0x6c6155, 0x515c62];
+    for (let i = 0; i < 6; i++) {
+      const m = ico(0.22 + RND() * 0.18, cols[i % 3], { r: 0.88, m: 0.05 }, 0);
+      m.scale.set(1 + RND() * 0.5, 0.7 + RND() * 0.4, 0.8 + RND() * 0.5);
+      put(g, m, -0.35 + RND() * 0.7, 0.16 + RND() * 0.12, -0.3 + RND() * 0.6, RND(), RND(), RND(), 0.03);
+    }
+    for (let i = 0; i < 9; i++) put(g, ico(0.045 + RND() * 0.035, 0x7d8fa1, { r: 0.3, m: 0.35, flat: true }, 0), -0.32 + RND() * 0.64, 0.1 + RND() * 0.25, -0.25 + RND() * 0.5, RND(), RND(), RND(), 0.03);
+    return g;
+  }
+  function gasCylinder() {
+    const g = G();
+    put(g, cyl(0.2, 0.2, 0.95, 20, 0x6f8892, { r: 0.42, m: 0.45 }), 0, 0.55, 0, 0, 0, 0, 0.015);
+    put(g, lathe([[0, 0], [0.2, 0], [0.22, 0.06], [0.16, 0.18], [0.075, 0.26], [0.06, 0.34], [0, 0.34]], 0x6f8892, 20, { r: 0.42, m: 0.45 }), 0, 1.02, 0, 0, 0, 0, 0.015);
+    put(g, cyl(0.065, 0.065, 0.12, 14, 0x8b8f8e, { r: 0.4, m: 0.55 }), 0, 1.42, 0, 0, 0, 0, 0.015);
+    put(g, torus(0.065, 0.012, 0xc5a55c, { r: 0.4, m: 0.6 }), 0, 1.37, 0, Math.PI / 2, 0, 0, 0.015);
+    put(g, rbox(0.18, 0.05, 0.055, 0.02, 0x2a2d30, { r: 0.4, m: 0.45 }), 0.13, 1.44, 0, 0, 0, -0.15, 0.015);
+    put(g, labelSquare('GAS', 0.24, { bg: '#e4dcc7', fg: '#303a42', border: '#7f99a5', font: 54 }), 0, 0.55, 0.204, 0, 0, 0.03, 0.008);
+    return g;
+  }
+  function phone() {
+    const g = G();
+    put(g, rbox(0.48, 0.06, 0.95, 0.07, 0x24282d, { r: 0.36, m: 0.55, bevel: 0.018 }), 0, 0.06, 0, 0, 0, 0, 0.012);
+    put(g, rbox(0.43, 0.012, 0.88, 0.05, 0x10232e, { r: 0.2, m: 0.2, e: 0x12495d, ei: 0.35 }), 0, 0.095, 0, 0, 0, 0, 0.008);
+    for (let i = 0; i < 3; i++) put(g, box(0.16, 0.006, 0.016, 0x4b8fa6, { r: 0.35, m: 0.2, e: 0x337b95, ei: 0.7 }), 0, 0.102, -0.24 + i * 0.1, 0, i * 0.4, 0, 0.008);
+    put(g, rbox(0.2, 0.025, 0.2, 0.04, 0x30363c, { r: 0.4, m: 0.5 }), -0.1, 0.09, 0.35, 0, 0, 0.02, 0.01);
+    for (const x of [-0.15, -0.1, -0.05]) put(g, cyl(0.032, 0.032, 0.015, 12, 0x0d1216, { r: 0.2, m: 0.4 }), x, 0.105, 0.35, 0, 0, 0, 0.01);
+    put(g, rbox(0.05, 0.02, 0.22, 0.02, 0x62686e, { r: 0.4, m: 0.6 }), 0.24, 0.06, 0.12, 0, 0, 0, 0.01);
+    return g;
+  }
+  function laptop() {
+    const g = G();
+    put(g, rbox(0.98, 0.055, 0.68, 0.035, 0x70777d, { r: 0.38, m: 0.58, bevel: 0.018 }), 0, 0.1, 0, 0, 0, 0, 0.012);
+    for (let r = 0; r < 4; r++) for (let c = 0; c < 10; c++) put(g, rbox(0.072, 0.016, 0.068, 0.012, 0x272b30, { r: 0.4, m: 0.25 }), -0.39 + c * 0.087, 0.132, -0.2 + r * 0.082, 0, 0, 0, 0.008);
+    put(g, rbox(0.25, 0.01, 0.17, 0.02, 0x8f989f, { r: 0.45, m: 0.35 }), 0, 0.13, 0.18, 0, 0, 0, 0.008);
+    put(g, rbox(0.98, 0.56, 0.035, 0.035, 0x676e74, { r: 0.42, m: 0.58, bevel: 0.015 }), 0, 0.4, -0.32, -1.15, 0, 0, 0.015);
+    put(g, rbox(0.88, 0.47, 0.015, 0.025, 0x172a34, { r: 0.3, m: 0.2, e: 0x1b5162, ei: 0.4 }), 0, 0.405, -0.295, -1.15, 0, 0, 0.01);
+    return g;
+  }
+  function seedBag() {
+    const g = G();
+    const body = lathe([[0, 0], [0.3, 0], [0.38, 0.09], [0.36, 0.42], [0.27, 0.62], [0.15, 0.7], [0.16, 0.78], [0.08, 0.82], [0, 0.82]], 0xc2a77a, 18, { r: 0.86, m: 0.02, side: THREE.DoubleSide }); put(g, body, 0, 0.02, 0, 0, 0, 0, 0.02);
+    put(g, torus(0.165, 0.025, 0x7b6241, { r: 0.8, m: 0.03 }), 0, 0.74, 0, Math.PI / 2, 0, 0, 0.02);
+    put(g, labelSquare('SEED', 0.32, { bg: '#e7d9b8', fg: '#38513c', border: '#38513c', font: 48 }), 0, 0.38, 0.33, 0, jit(0.08), jit(0.02), 0.008);
+    for (let i = 0; i < 5; i++) put(g, sphere(0.025, 0x6d5637, { r: 0.9, m: 0.02 }, 8), -0.25 + RND() * 0.5, 0.03, 0.26 + RND() * 0.1, 0, 0, 0, 0.02);
+    return g;
+  }
+  function wheat() {
+    const g = G();
+    for (let i = 0; i < 5; i++) {
+      const x = -0.24 + i * 0.12, z = -0.1 + (i % 2) * 0.12;
+      put(g, tube([[x, 0.02, z], [x + 0.03 * Math.sin(i), 0.45, z], [x - 0.02, 0.86, z + 0.02]], 0.016, 0xb69b5a, { r: 0.65, m: 0.05 }), 0, 0, 0, 0, 0, 0, 0.02);
+      for (let k = 0; k < 7; k++) {
+        put(g, sphere(0.045, 0xd1b25d, { r: 0.65, m: 0.05 }, 8), x - 0.04 + (k % 2) * 0.08, 0.74 + k * 0.055, z + 0.015, 0, 0, k % 2 ? 0.4 : -0.4, 0.025).scale.set(0.62, 1.5, 0.62);
+      }
+    }
+    return g;
+  }
+  function pottedPlant() {
+    const g = G();
+    put(g, lathe([[0, 0], [0.26, 0], [0.32, 0.08], [0.36, 0.38], [0.32, 0.42], [0.3, 0.42], [0.26, 0.08], [0, 0.06]], 0xa95f3d, 22, { r: 0.62, m: 0.08, side: THREE.DoubleSide }), 0, 0.03, 0, 0, 0, 0, 0.015);
+    put(g, cyl(0.29, 0.29, 0.035, 20, 0x3f352a, { r: 0.95, m: 0 }), 0, 0.4, 0, 0, 0, 0, 0.02);
+    for (let i = 0; i < 7; i++) {
+      const a = i * TAU / 7 + 0.4, len = 0.48 + (i % 3) * 0.14;
+      put(g, tube([[0, 0.43, 0], [Math.cos(a) * 0.16, 0.66, Math.sin(a) * 0.16], [Math.cos(a) * 0.32 * len / 0.5, 0.62 + len, Math.sin(a) * 0.32 * len / 0.5]], 0.022, 0x5f7f4d, { r: 0.7, m: 0.05 }), 0, 0, 0, 0, 0, 0, 0.02);
+      const leaf = sphere(0.13, 0x6f9558, { r: 0.7, m: 0.04, flat: false }, 10); leaf.scale.set(0.55, 1.5, 0.36); leaf.position.set(Math.cos(a) * 0.3 * len / 0.5, 0.66 + len, Math.sin(a) * 0.3 * len / 0.5); leaf.rotation.set(0.5, a, 0.4); leaf.castShadow = true; g.add(leaf);
+    }
+    return g;
+  }
+  function microscope() {
+    const g = G();
+    put(g, rbox(0.55, 0.09, 0.42, 0.06, 0x3c4248, { r: 0.5, m: 0.35 }), 0, 0.08, 0, 0, 0, 0, 0.012);
+    put(g, tube([[0.12, 0.12, -0.08], [0.18, 0.42, -0.12], [0.12, 0.7, -0.08]], 0.045, 0x6f777e, { r: 0.4, m: 0.55 }), 0, 0, 0, 0, 0, 0, 0.02);
+    put(g, rbox(0.36, 0.055, 0.28, 0.03, 0x7f878e, { r: 0.45, m: 0.45 }), 0.0, 0.3, 0.05, 0, 0, 0, 0.015);
+    put(g, cyl(0.06, 0.065, 0.26, 16, 0x8c949b, { r: 0.35, m: 0.55 }), 0.12, 0.52, 0.02, 0.1, 0, 0.1, 0.015);
+    put(g, cyl(0.07, 0.07, 0.035, 16, 0x262b30, { r: 0.4, m: 0.5 }), 0.12, 0.68, 0.02, 0.1, 0, 0.1, 0.015);
+    for (const s of [-1, 1]) put(g, cyl(0.038, 0.045, 0.1, 12, 0x91999f, { r: 0.3, m: 0.65 }), 0.12 + s * 0.042, 0.39, 0.02, 0.1, 0, 0.1, 0.015);
+    put(g, torus(0.08, 0.02, 0x90989e, { r: 0.35, m: 0.6 }), 0.16, 0.26, -0.04, 0, Math.PI / 2, 0, 0.02);
+    return g;
+  }
+  function dnaHelix() {
+    const g = G();
+    const p1 = [], p2 = [];
+    for (let i = 0; i <= 16; i++) { const y = 0.08 + i * 0.085, a = i * 0.55; p1.push([Math.cos(a) * 0.22, y, Math.sin(a) * 0.22]); p2.push([Math.cos(a + Math.PI) * 0.22, y, Math.sin(a + Math.PI) * 0.22]); }
+    put(g, tube(p1, 0.025, 0x5b8fb6, { r: 0.4, m: 0.15 }), 0, 0, 0, 0, 0, 0, 0.015);
+    put(g, tube(p2, 0.025, 0xb86b7c, { r: 0.4, m: 0.15 }), 0, 0, 0, 0, 0, 0, 0.015);
+    for (let i = 2; i <= 14; i += 2) {
+      const y = 0.08 + i * 0.085, a = i * 0.55;
+      put(g, cyl(0.018, 0.018, 0.44, 8, 0xbcb6a6, { r: 0.55, m: 0.15 }), 0, y, 0, 0, -a, Math.PI / 2, 0.02);
+    }
+    put(g, cyl(0.32, 0.34, 0.06, 20, 0x3b4046, { r: 0.45, m: 0.35 }), 0, 0.03, 0, 0, 0, 0, 0.015);
+    return g;
+  }
+  function petri() {
+    const g = G();
+    put(g, lathe([[0, 0], [0.4, 0], [0.44, 0.06], [0.44, 0.13], [0.4, 0.14], [0.37, 0.1], [0.3, 0.08], [0, 0.08]], 0xbfd0d6, 24, { r: 0.15, m: 0.1, t: true, o: 0.48, side: THREE.DoubleSide }), 0, 0.02, 0, 0, 0, 0, 0.015);
+    put(g, cyl(0.35, 0.35, 0.025, 24, 0xc9b98e, { r: 0.35, m: 0.05 }), 0, 0.13, 0, 0, 0, 0, 0.012);
+    for (let i = 0; i < 10; i++) put(g, sphere(0.02 + RND() * 0.025, i % 2 ? 0xd77b6b : 0x79b8a5, { r: 0.5, m: 0.05 }, 8), -0.26 + RND() * 0.52, 0.15, -0.26 + RND() * 0.52, 0, 0, 0, 0.02);
+    put(g, torus(0.42, 0.02, 0xbed0d6, { r: 0.2, m: 0.1, t: true, o: 0.45 }), 0, 0.16, 0, Math.PI / 2, 0, 0, 0.015);
+    return g;
+  }
+  function machine() {
+    const g = G();
+    put(g, rbox(1.35, 0.16, 0.56, 0.05, 0x3e454c, { r: 0.55, m: 0.4 }), 0, 0.13, 0, 0, 0, 0, 0.012);
+    put(g, rbox(0.5, 0.5, 0.42, 0.06, 0x5e707c, { r: 0.48, m: 0.45, bevel: 0.025 }), -0.36, 0.45, 0, 0, 0, 0, 0.015);
+    put(g, cyl(0.16, 0.16, 0.22, 18, 0x828b92, { r: 0.35, m: 0.6 }), -0.08, 0.46, 0, 0, 0, Math.PI / 2, 0.015);
+    put(g, cyl(0.07, 0.07, 0.3, 14, 0xaab3b9, { r: 0.35, m: 0.65 }), 0.05, 0.46, 0, 0, 0, Math.PI / 2, 0.015);
+    put(g, rbox(0.26, 0.3, 0.3, 0.04, 0x54646f, { r: 0.5, m: 0.45 }), 0.45, 0.38, 0, 0, 0, 0, 0.015);
+    put(g, torus(0.14, 0.025, 0x9ca5ac, { r: 0.35, m: 0.65 }), -0.36, 0.74, 0.15, Math.PI / 2, 0, 0, 0.02);
+    for (let i = 0; i < 6; i++) { const a = i * TAU / 6; put(g, box(0.02, 0.02, 0.12, 0xb8c0c6, { r: 0.4, m: 0.6 }), -0.36 + Math.cos(a) * 0.06, 0.74, 0.15 + Math.sin(a) * 0.06, 0, 0, a, 0.01); }
+    put(g, tube([[0.42, 0.52, 0.1], [0.62, 0.72, 0.12], [0.72, 0.58, 0.1]], 0.025, 0x9da5ab, { r: 0.4, m: 0.6 }), 0, 0, 0, 0, 0, 0, 0.02);
+    for (let i = 0; i < 5; i++) put(g, sphere(0.022, 0x9d845e, { r: 0.8, m: 0.2 }, 8), -0.3 + RND() * 0.9, 0.225, 0.18 + RND() * 0.14, 0, 0, 0, 0.02);
+    return g;
+  }
+  function place(parent, obj, x, z, ry = 0, s = 1, y = 0) {
+    if (s !== 1) obj.scale.setScalar(s);
+    return put(parent, obj, x, y, z, 0, ry, 0, 0.03);
+  }
+
+  const CATS = [
+    { cn: '医疗药品', en: 'Medical Pharmaceuticals', accent: 0xc85a4a, note: '药瓶、胶囊与泡罩包装；瓶颈微歪、瓶身有指捏痕、泡罩封边略翘。', build() { const g = G(); place(g, bottle(0x99583b, 0xe7e2d8, 'Rx', 0.95, 0.25), -0.62, -0.08, 0.2); place(g, capsule(0xd1a04a, 0xf0e7d7), 0.08, 0.28, 0.2); place(g, capsule(0x5b86a6, 0xf0e7d7), 0.3, 0.02, 1.2); place(g, blister(), 0.48, -0.25, -0.2); return g; } },
+    { cn: '医疗器械', en: 'Medical Devices', accent: 0x5b8fa8, note: '听诊器、注射器与监护仪；胶管走向略有手工弯曲，屏幕轻微倾斜，接口接缝错位。', build() { const g = G(); place(g, steth(), -0.45, -0.1, -0.1); place(g, syringe(), 0.18, 0.22, 0.25); const m = monitor(); place(g, m, 0.55, -0.28, -0.12, 0.78); return g; } },
+    { cn: '工业材料', en: 'Industrial Materials', accent: 0x7e8b93, note: '钢锭、铜锭与碳纤维板；铸造边缘有不对称倒角、锭面留捶痕、板层接缝不齐。', build() { const g = G(); place(g, ingot(0x8f989e, 0.88, 0.25, 0.42), -0.55, -0.12, 0.12); place(g, ingot(0xb06e44, 0.8, 0.22, 0.4), 0.15, 0.25, -0.18, 0.95); place(g, carbonSheet(), 0.35, -0.18, 0.1, 0.9); return g; } },
+    { cn: '工业器械', en: 'Industrial Machinery', accent: 0xb08a4e, note: '小型车床、大小齿轮；主轴与手轮轻微偏心，齿轮齿形有手工修整的误差。', build() { const g = G(); place(g, machine(), -0.05, -0.12, 0); put(g, gearMesh(0.32, 14, 0x9ba2a8, 0.1), -0.68, 0.4, 0.32, 0, 0.3, 0.05, 0.03); put(g, gearMesh(0.2, 10, 0xb08a4e, 0.09), 0.66, 0.67, 0.28, 0, 0.1, 0.12, 0.03); return g; } },
+    { cn: '电子设备与元件', en: 'Electronic Devices & Components', accent: 0x3f8b62, note: 'PCB 板、芯片封装与电容；焊点大小不一、走线微歪、芯片引脚有轻微不齐。', build() { const g = G(); place(g, pcb(1.02, 0.68), -0.12, -0.08, 0.05); place(g, chipPack(0.36, { label: 'IC' }), 0.68, 0.28, 0.2, 0.9); place(g, chipPack(0.3, { label: 'AI' }), 0.5, -0.34, -0.15, 0.85); put(g, cyl(0.08, 0.08, 0.2, 16, 0x2f3942, { r: 0.4, m: 0.35 }), -0.82, 0.12, 0.28, 0, 0, 0, 0.02); return g; } },
+    { cn: '农业', en: 'Agriculture', accent: 0x6f934f, note: '种子袋、麦穗与陶盆幼苗；袋口系绳歪斜、麦秆弯曲不一、盆沿有手工捏制痕迹。', build() { const g = G(); place(g, seedBag(), -0.62, -0.05, 0.15); place(g, wheat(), 0.06, 0.08, -0.1, 0.85); place(g, pottedPlant(), 0.62, -0.18, 0.15, 0.82); return g; } },
+    { cn: '生物科技', en: 'Biotechnology', accent: 0x5f8fa8, note: '显微镜、培养皿与 DNA 双螺旋；镜筒略歪、菌落分布不均、碱基对间距手工不等。', build() { const g = G(); place(g, microscope(), -0.55, -0.08, 0.1, 0.9); place(g, petri(), 0.12, 0.32, 0.2, 0.9); place(g, dnaHelix(), 0.55, -0.05, 0.1, 0.62); return g; } },
+    { cn: '贵重物品', en: 'Valuables', accent: 0xd4a843, note: '金锭、切工宝石与金币；锭角微不对称、宝石切面略偏、压印边缘有重影。', build() { const g = G(); place(g, ingot(0xd4a843, 0.78, 0.23, 0.4), -0.55, -0.12, 0.1); place(g, ingot(0xd4a843, 0.68, 0.2, 0.36), -0.2, 0.28, -0.2, 0.86); place(g, gem(0x9fd8ff, 0.3), 0.5, 0.02, 0.2, 0.95); place(g, coin(0xd4a843, 0.24), 0.25, -0.3, 0.2, 0.9); return g; } },
+    { cn: '收藏品', en: 'Collectibles', accent: 0xb35a45, note: '邮票、旧币与收藏卡；齿孔略毛、压痕不深、卡面覆膜有轻微气泡。', build() { const g = G(); place(g, stamp(), -0.55, -0.12, 0.08); place(g, coin(0xc5a35e, 0.25), 0.18, 0.28, 0.2, 0.85); place(g, card(), 0.55, -0.12, -0.1, 0.82); return g; } },
+    { cn: '古董', en: 'Antiquities', accent: 0x66806b, note: '青铜鼎、青花瓷瓶与玉璧；铜绿斑驳、瓶身开片细裂、玉璧穿孔略偏。', build() { const g = G(); place(g, ding(), -0.42, -0.08, 0.1, 0.72); place(g, vase(0xe6dfcd, 0x31527a), 0.55, -0.1, 0.1, 0.9); place(g, biDisk(0x719b80), 0.2, 0.34, 0.1, 0.95); return g; } },
+    { cn: '奢侈品品牌', en: 'Luxury Brands', accent: 0xc7a66a, note: '手袋、香水与腕表；缝线略歪、金属件微磨、表带扣位轻微偏移。', build() { const g = G(); place(g, handbag(0x593832, 0xd0ae65), -0.55, -0.02, 0.14, 0.9); place(g, perfume(0xd7b36a), 0.35, -0.16, -0.12, 0.92); place(g, watch(), 0.12, 0.34, 0.12, 0.9); return g; } },
+    { cn: '服装与道具品牌', en: 'Apparel & Gear Brands', accent: 0x526c83, note: '运动鞋、夹克与帽子；鞋带松紧不一、拉链微弯、帽檐手工压痕明显。', build() { const g = G(); place(g, sneaker(0xe4dfd3, 0x3a566f), -0.55, 0.02, 0.25, 0.9); place(g, jacket(0x41566c, 0xd7c5a1), 0.25, -0.15, 0.12, 0.8); place(g, cap(0x7b403c, 0xe0d5bc), 0.62, 0.28, -0.15, 0.86); return g; } },
+    { cn: '交通与户外运动', en: 'Transportation & Outdoor Sports', accent: 0x5d7a68, note: 'SUV、自行车与皮划艇；车身板缝略歪、车轮径向微偏、船体左右轻微不对称。', build() { const g = G(); const c = car(0x5a7264, 0xe0c276); place(g, c, 0.05, -0.12, -0.05, 0.7); place(g, bike(), -0.65, 0.28, 0.15, 0.68); place(g, kayak(0xc97936, 0x374b56), 0.62, 0.3, -0.1, 0.64); return g; } },
+    { cn: '影音数码与乐器品牌', en: 'Audio, Digital & Instruments', accent: 0x9b794e, note: '相机、音箱与吉他；镜头圈略偏、喇叭网罩微凹、琴颈轻微弯曲。', build() { const g = G(); place(g, cameraProp(), -0.58, -0.05, 0.15, 0.86); place(g, speaker(), 0.42, -0.12, -0.1, 0.78); place(g, guitar(), 0.12, 0.26, 0.05, 0.65); return g; } },
+    { cn: '食品与饮料', en: 'Food & Beverages', accent: 0xb87946, note: '面包、罐头与饮料瓶；割包深浅不一、罐身压痕、瓶标贴歪。', build() { const g = G(); place(g, bread(), -0.55, -0.06, 0.15, 0.9); place(g, can(0x7f9a86, 'FOOD'), 0.42, 0.22, 0.1, 0.9); place(g, bottle(0x8a4b32, 0xd7c9a7, 'MILK', 0.85, 0.22), 0.55, -0.18, -0.1, 0.9); return g; } },
+    { cn: '日化与个护', en: 'Personal Care & Household', accent: 0x6b9aa8, note: '洗发水瓶、香皂与牙刷；瓶身捏痕、皂面气泡不均、刷毛倒伏不齐。', build() { const g = G(); place(g, bottle(0x5e94ab, 0xe5dfd2, 'CARE', 0.88, 0.22), -0.55, -0.06, 0.1, 0.85); place(g, soap(), 0.28, 0.25, 0.1, 0.88); place(g, toothbrush(), 0.5, -0.2, 0.2, 0.86); return g; } },
+    { cn: '家居与家电', en: 'Home & Appliances', accent: 0x7f8b96, note: '沙发、台灯与冰箱；坐垫轻微塌陷、灯罩歪斜、门缝略微不平行。', build() { const g = G(); place(g, sofa(0x607486, 0xc9aa6c), -0.3, -0.12, 0.1, 0.68); place(g, lamp(), 0.67, 0.12, -0.1, 0.78); const a = appliance(); place(g, a, 0.28, -0.25, -0.08, 0.6); return g; } },
+    { cn: '服装鞋帽与箱包', en: 'Apparel, Footwear & Luggage', accent: 0x7b6651, note: '夹克、行李箱、运动鞋与帽子；拉链歪、箱体棱线不平、鞋带松紧不一。', build() { const g = G(); place(g, jacket(0x465a6d, 0xd4c3a0), -0.55, -0.05, 0.1, 0.76); place(g, suitcase(0x496977, 0xcaaa66), 0.5, -0.08, -0.12, 0.72); place(g, sneaker(0xe5e0d4, 0x4a6178), 0.2, 0.36, 0.25, 0.74); place(g, cap(0x6e3d38, 0xe4d9c0), -0.25, 0.32, 0.1, 0.68); return g; } },
+    { cn: '母婴与玩具', en: 'Mother & Baby / Toys', accent: 0xc98d6a, note: '泰迪熊、积木与奶瓶；缝线略歪、积木堆叠不齐、奶嘴轻微偏斜。', build() { const g = G(); place(g, teddy(), -0.5, -0.05, 0.15, 0.65); place(g, blocks(), 0.38, -0.12, 0.1, 0.82); place(g, babyBottle(), 0.58, 0.32, -0.1, 0.84); return g; } },
+    { cn: '宠物用品', en: 'Pet Supplies', accent: 0x9b6a4e, note: '食盆、粮粒与玩具球；盆沿手工捏制不匀、粮粒大小不一、球面缝线略歪。', build() { const g = G(); place(g, petBowl(0xb95a48), -0.35, 0.02, 0.15, 1.0); const b = ball(0x6d9a7d); place(g, b, 0.55, 0.22, 0.2, 0.7); return g; } },
+    { cn: '办公与文具', en: 'Office & Stationery', accent: 0x5f7f8e, note: '笔记本、钢笔与订书机；线圈松紧不一、笔夹略歪、订书机上盖偏斜。', build() { const g = G(); place(g, notebook(0x4d6b58, 0xd5c49f), -0.45, -0.08, 0.12, 0.88); place(g, pen(), 0.28, 0.26, 0.35, 1.0); place(g, stapler(), 0.35, -0.15, -0.1, 0.86); return g; } },
+    { cn: '汽车摩托与配件', en: 'Automotive & Motorcycle Parts', accent: 0x6c7f8c, note: '轮胎、发动机与汽车；胎纹块轻微错位、缸盖螺栓不齐、车身接缝略歪。', build() { const g = G(); place(g, tire(), -0.6, -0.08, 0.25, 0.76); place(g, engine(), 0.02, 0.05, 0.12, 0.72); const c = car(0x5e7180, 0xd9bb70); place(g, c, 0.55, 0.22, -0.15, 0.44); return g; } },
+    { cn: '建筑材料与五金', en: 'Building Materials & Hardware', accent: 0x9b6a52, note: '砖垛、弯管与水龙头；砖缝不匀、管口椭圆、龙头镀层微磨。', build() { const g = G(); place(g, brickStack(), -0.45, -0.08, 0.12, 0.86); place(g, pipe(), 0.48, 0.12, 0.1, 0.84); place(g, faucet(), 0.38, -0.28, -0.2, 0.74); return g; } },
+    { cn: '园艺与户外露营', en: 'Gardening & Camping', accent: 0x668b68, note: '洒水壶、盆栽与帐篷；壶嘴歪、叶形左右不一、帐篷布面起皱。', build() { const g = G(); place(g, wateringCan(0x5c8b72, 0xcfae72), -0.55, -0.08, 0.15, 0.76); place(g, pottedPlant(), 0.55, -0.14, -0.1, 0.84); const t = tent(); place(g, t, 0.05, 0.24, 0.05, 0.68); return g; } },
+    { cn: '运动健身', en: 'Sports & Fitness', accent: 0x5f7f9b, note: '哑铃、球与水壶；铃片同心度略偏、球面接缝微歪、水壶标签贴斜。', build() { const g = G(); place(g, dumbbell(), -0.55, -0.05, 0.1, 0.82); place(g, ball(0xb6643e), 0.45, 0.22, 0.1, 0.78); place(g, bottle(0x427c9a, 0xe0dbcf, 'H2O', 0.82, 0.2), 0.58, -0.22, -0.1, 0.74); return g; } },
+    { cn: '应急与防护', en: 'Emergency & Protection', accent: 0xc78a3c, note: '安全帽、灭火器与急救箱；帽壳轻微凹凸、压力表安装歪、箱扣对位略偏。', build() { const g = G(); place(g, helmet(0xd0a642), -0.55, -0.05, 0.12, 0.78); place(g, extinguisher(0xb5453b), 0.5, -0.1, -0.15, 0.7); place(g, firstAid(), 0.28, 0.28, 0.1, 0.8); return g; } },
+    { cn: '保健与家庭护理', en: 'Health Care & Home Nursing', accent: 0x7a9a8e, note: '保健品瓶、护具与电子体温计；瓶盖微歪、护带搭扣略斜、按键有压痕。', build() { const g = G(); place(g, bottle(0x6d8d7c, 0xe2dccb, 'VIT', 0.86, 0.22), -0.55, -0.06, 0.1, 0.84); place(g, brace(), 0.2, 0.22, 0.1, 0.8); place(g, thermometer(), 0.55, -0.2, 0.3, 0.9); return g; } },
+    { cn: '图书与音像', en: 'Books & Audiovisual', accent: 0x7d5a48, note: '精装书、黑胶唱片与 DVD；书脊胶线不齐、唱片微翘、盒盖转轴偏斜。', build() { const g = G(); place(g, book(0x7c4a3c, 0xd5bd84), -0.58, -0.08, 0.1, 0.9); const b2 = book(0x3f5d72, 0xd2c29d); b2.position.y = 0.12; place(g, b2, -0.25, 0.16, -0.15, 0.8, 0.16); place(g, vinyl(), 0.48, -0.08, -0.12, 0.76); place(g, dvd(), 0.36, 0.32, 0.1, 0.8); return g; } },
+    { cn: '高新科技与半导体', en: 'High Tech & Semiconductors', accent: 0x4f8fa8, note: '晶圆、芯片封装与机械臂；栅格线手绘误差、引脚微歪、机械臂关节略偏。', build() { const g = G(); place(g, wafer(), -0.52, -0.12, 0.15, 0.88); place(g, chipPack(0.36, { label: 'AI' }), 0.1, 0.28, 0.1, 0.9); const a = robotArm(0xd8a53c); place(g, a, 0.56, -0.12, -0.2, 0.62); return g; } },
+    { cn: '航空航天材料', en: 'Aerospace Materials', accent: 0x8c9aa6, note: '碳纤维板、涡轮叶片与钛锭；纤维纹理略乱、叶片扭转略不匀、锭面留修磨痕。', build() { const g = G(); place(g, carbonSheet(), -0.5, -0.1, 0.12, 0.9); place(g, blade(), 0.28, -0.13, 0.15, 0.8); place(g, ingot(0xaab3ba, 0.72, 0.2, 0.36), 0.56, 0.28, -0.2, 0.78); return g; } },
+    { cn: '航空航天产品与装备', en: 'Aerospace Products & Equipment', accent: 0x8b6e55, note: '火箭、卫星与客机；箭体环缝倾斜、帆板左右略不对称、机翼微翘。', build() { const g = G(); const r = rocket(); place(g, r, -0.55, -0.08, 0.12, 0.62); const s = satellite(); place(g, s, 0.35, 0.16, -0.1, 0.68); const p = plane(); place(g, p, 0.36, -0.3, 0.15, 0.55); return g; } },
+    { cn: '新能源与储能', en: 'New Energy & Storage', accent: 0x4f8a7c, note: '光伏板、风机与电池包；电池片边框微翘、叶片角度不匀、电池壳棱线略歪。', build() { const g = G(); const sp = solarPanel(); place(g, sp, -0.5, -0.15, 0.12, 0.76); place(g, windTurbine(), 0.56, -0.12, 0.05, 0.7); place(g, battery(), 0.25, 0.28, -0.1, 0.8); return g; } },
+    { cn: '机器人与智能装备', en: 'Robotics & Smart Equipment', accent: 0xe0a742, note: '机械臂、人形机器人与传感器；关节微偏、腿部不对称、传感器镜头轻微歪斜。', build() { const g = G(); const a = robotArm(0xd8a53c); place(g, a, -0.55, -0.1, 0.12, 0.7); place(g, robot(), 0.48, 0.05, -0.1, 0.6); place(g, sensor(), 0.32, -0.3, 0.2, 0.9); return g; } },
+    { cn: '量子与先进计算', en: 'Quantum & Advanced Computing', accent: 0xd2ad58, note: '稀释制冷机、服务器机柜与量子芯片；金色冷盘略有偏心、线缆手工弯曲、机箱面板微歪。', build() { const g = G(); place(g, cryostat(), -0.5, -0.08, 0.12, 0.68); place(g, serverRack(), 0.52, -0.1, -0.05, 0.62); place(g, chipPack(0.34, { label: 'Q' }), 0.08, 0.3, 0.15, 0.82); return g; } },
+    { cn: '生物科技前沿', en: 'Frontier Biotechnology', accent: 0x5f8aa0, note: '生物反应器、DNA 与细胞模型；罐体焊缝不匀、螺旋间距略变、细胞表面起伏。', build() { const g = G(); const b = bioreactor(); place(g, b, -0.48, -0.1, 0.1, 0.66); const d = dnaHelix(); place(g, d, 0.55, -0.12, 0.15, 0.62); place(g, cellModel(), 0.2, 0.32, 0.1, 0.74); return g; } },
+    { cn: '深海与极地装备', en: 'Deep Sea & Polar Equipment', accent: 0xd4a744, note: '潜水器与声呐；耐压壳轻微椭圆、观察窗装配偏斜、声呐导流罩手糊痕。', build() { const g = G(); const s = submersible(); place(g, s, -0.15, -0.08, 0.15, 0.82); place(g, sonar(), 0.58, -0.16, -0.2, 0.8); return g; } },
+    { cn: '先进制造装备', en: 'Advanced Manufacturing Equipment', accent: 0x6b8b9c, note: '3D 打印机、激光切割机与齿轮；框架立柱微歪、打印头偏位、齿轮齿距误差。', build() { const g = G(); const p = printer3d(); place(g, p, -0.48, -0.08, 0.12, 0.68); const l = laserCutter(); place(g, l, 0.38, 0.1, -0.12, 0.72); put(g, gearMesh(0.26, 11, 0x9ba2a8, 0.08), 0.66, 0.32, -0.3, 0, 0.2, 0.06, 0.03); return g; } },
+    { cn: '智能家居与消费科技', en: 'Smart Home & Consumer Tech', accent: 0x5f7f9b, note: '智能音箱、传感器与手机；织物网罩接缝微歪、镜头孔偏位、屏幕边缘有胶痕。', build() { const g = G(); place(g, smartSpeaker(), -0.55, -0.06, 0.15, 0.82); place(g, sensor(), 0.15, 0.25, 0.15, 0.9); const ph = phone(); place(g, ph, 0.54, -0.16, -0.2, 0.78); return g; } },
+    { cn: '工业装备', en: 'Industrial Equipment', accent: 0x6f8795, note: '离心泵、压缩机与齿轮；泵壳法兰偏心、皮带轮轻微歪斜、齿轮面留磨痕。', build() { const g = G(); place(g, pump(), -0.52, -0.08, 0.12, 0.76); place(g, compressor(), 0.32, 0.02, -0.1, 0.68); put(g, gearMesh(0.24, 12, 0xb08a4e, 0.08), 0.62, 0.35, -0.3, 0, 0.2, 0.1, 0.03); return g; } },
+    { cn: '工业零部件与自动化', en: 'Industrial Components & Automation', accent: 0x5c7f72, note: '轴承、PLC 模块与传感器；滚珠保持架略偏、模块导轨不齐、端子手工插歪。', build() { const g = G(); place(g, bearing(), -0.5, -0.08, 0.15, 0.78); place(g, plc(), 0.35, -0.13, -0.1, 0.72); place(g, sensor(), 0.35, 0.3, 0.15, 0.8); return g; } },
+    { cn: '过程装备与制造', en: 'Process Equipment & Manufacturing', accent: 0x73909c, note: '反应釜、换热器与输送带；罐体圆度略差、接管错位、输送带松边。', build() { const g = G(); place(g, reactor(), -0.45, -0.1, 0.1, 0.58); place(g, heatExchanger(), 0.42, -0.08, -0.1, 0.58); place(g, conveyor(), 0.22, 0.3, 0.1, 0.62); return g; } },
+    { cn: '工业耗材与防护', en: 'Industrial Consumables & Protection', accent: 0x8b6b52, note: '砂轮、焊条与安全帽；砂轮圆度偏差、焊条端头不齐、帽壳手糊波纹。', build() { const g = G(); place(g, grindingWheel(), -0.52, -0.08, 0.12, 0.76); place(g, weldRods(), 0.32, -0.15, -0.12, 0.8); place(g, helmet(0xd0a642), 0.35, 0.3, 0.1, 0.76); return g; } },
+    { cn: '电子与半导体', en: 'Electronics & Semiconductors', accent: 0x4f8b82, note: '晶圆、芯片与 PCB；晶圆切口略偏、封装引脚微斜、板面焊点大小不一。', build() { const g = G(); place(g, wafer(), -0.52, -0.12, 0.12, 0.82); place(g, chipPack(0.38, { label: 'IC' }), 0.12, 0.3, 0.1, 0.88); place(g, pcb(0.82, 0.55), 0.5, -0.18, -0.1, 0.68); return g; } },
+    { cn: '能源与电力', en: 'Energy & Power', accent: 0x6a8b84, note: '变压器、风机与电池；散热片间距不匀、叶片角度误差、电芯排列微歪。', build() { const g = G(); place(g, transformer(), -0.5, -0.08, 0.12, 0.68); place(g, windTurbine(), 0.55, -0.12, -0.05, 0.66); place(g, battery(), 0.25, 0.3, 0.1, 0.76); return g; } },
+    { cn: '航空航天与交通', en: 'Aerospace & Transportation', accent: 0x8a7a6a, note: '客机、火箭与卫星；机翼微翘、箭体环缝偏斜、帆板铰链略歪。', build() { const g = G(); const p = plane(); place(g, p, -0.15, -0.18, 0.15, 0.62); const r = rocket(); place(g, r, 0.62, 0.1, 0.1, 0.46); const s = satellite(); place(g, s, -0.58, 0.22, -0.1, 0.58); return g; } },
+    { cn: '医疗与生物科技', en: 'Medical & Biotechnology', accent: 0x5f8fa0, note: '胶囊、监护仪、显微镜与 DNA；胶囊接缝偏、屏幕歪、镜筒微倾、螺旋间距不匀。', build() { const g = G(); place(g, capsule(0xd1a04a, 0xf0e7d7), -0.62, 0.24, 0.25, 1.0); const m = monitor(); place(g, m, 0.5, -0.18, -0.12, 0.62); const mi = microscope(); place(g, mi, -0.55, -0.2, 0.1, 0.68); const d = dnaHelix(); place(g, d, 0.58, 0.24, 0.1, 0.48); return g; } },
+    { cn: '消费与奢侈品牌', en: 'Consumer & Luxury Brands', accent: 0xc7a66a, note: '手袋、香水、腕表与运动鞋；缝线略歪、金属件磨损、表带扣位偏移。', build() { const g = G(); place(g, handbag(0x5b3a35, 0xd2b16a), -0.55, -0.05, 0.12, 0.78); place(g, perfume(0xd7b36a), 0.26, -0.14, -0.1, 0.82); place(g, watch(), 0.24, 0.3, 0.1, 0.78); place(g, sneaker(0xe4dfd3, 0x3a566f), 0.62, -0.34, 0.25, 0.56); return g; } },
+    { cn: '石化与矿业原料', en: 'Petrochemicals & Mining Feedstock', accent: 0x6d7b86, note: '油桶、气瓶与矿石；桶身滚筋不匀、气瓶肩部微偏、矿块棱面手工敲打。', build() { const g = G(); place(g, oilBarrel(), -0.55, -0.06, 0.12, 0.78); place(g, gasCylinder(), 0.55, -0.14, -0.1, 0.72); place(g, ore(), 0.2, 0.28, 0.1, 0.82); return g; } },
+    { cn: '国际品牌消费品', en: 'International Consumer Brands', accent: 0x6f8a9a, note: '手机、运动鞋、罐头与香水；边框微歪、鞋带松、罐身压痕、瓶标贴斜。', build() { const g = G(); const ph = phone(); place(g, ph, -0.55, -0.1, 0.15, 0.74); place(g, sneaker(0xe4dfd3, 0x3a566f), 0.42, -0.16, 0.15, 0.64); place(g, can(0x7f9a86, 'SODA'), 0.26, 0.28, 0.1, 0.82); place(g, perfume(0xd7b36a), 0.62, 0.22, -0.1, 0.62); return g; } }
+  ];
+
+  // ---------- viewer ----------
+  const mainEl = document.getElementById('main');
+  const canvas = document.getElementById('gl');
+  const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true, preserveDrawingBuffer: true });
+  renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+  renderer.shadowMap.enabled = true;
+  renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+  renderer.toneMapping = THREE.ACESFilmicToneMapping;
+  renderer.toneMappingExposure = 1.04;
+  renderer.outputColorSpace = THREE.SRGBColorSpace;
+
+  const pmrem = new THREE.PMREMGenerator(renderer);
+  const ENV_MAIN = pmrem.fromScene(new THREE.RoomEnvironment(), 0.04).texture;
+  pmrem.dispose();
+
+  const camera = new THREE.PerspectiveCamera(30, 1, 0.1, 100);
+  const orbit = { theta: 0.72, phi: 1.16, radius: 4.8, target: new THREE.Vector3(0, 0.78, 0) };
+  let currentIdx = 0, currentScene = null, seedSalt = 0, autoRotate = true, wire = false, dragging = false;
+  const THUMBS = [];
+
+  function addLights(scene, thumb) {
+    scene.add(new THREE.HemisphereLight(0xfff2dd, 0x141821, 1.2));
+    const key = new THREE.DirectionalLight(0xffead0, 2.5);
+    key.position.set(3.8, 5.6, 4.2);
+    if (!thumb) {
+      key.castShadow = true; key.shadow.mapSize.set(1024, 1024);
+      key.shadow.camera.left = -4; key.shadow.camera.right = 4; key.shadow.camera.top = 4; key.shadow.camera.bottom = -4;
+      key.shadow.camera.near = 0.5; key.shadow.camera.far = 16; key.shadow.bias = -0.0005;
+    }
+    scene.add(key);
+    const rim = new THREE.DirectionalLight(0x83a8ff, 1.5); rim.position.set(-4, 3.2, -3.5); scene.add(rim);
+    const fill = new THREE.DirectionalLight(0xffffff, 0.55); fill.position.set(-2.5, 1.6, 4); scene.add(fill);
+  }
+
+  function makeScene(cat, seed, thumb) {
+    reseed(seed);
+    const scene = new THREE.Scene();
+    if (thumb) scene.background = new THREE.Color(0x111216);
+    addLights(scene, thumb);
+    const root = G();
+    root.add(basePlate(cat.cn, cat.accent));
+    const model = cat.build();
+    model.position.y = 0.035;
+    model.rotation.y = jit(0.12);
+    root.add(model);
+    root.updateMatrixWorld(true);
+    let box = new THREE.Box3().setFromObject(root);
+    const size = box.getSize(new THREE.Vector3());
+    const maxDim = Math.max(size.x, size.y, size.z) || 1;
+    const s = 2.35 / maxDim;
+    root.scale.setScalar(s);
+    root.updateMatrixWorld(true);
+    box = new THREE.Box3().setFromObject(root);
+    const c2 = box.getCenter(new THREE.Vector3());
+    root.position.x -= c2.x; root.position.z -= c2.z; root.position.y -= box.min.y;
+    scene.add(root);
+    if (!thumb) {
+      const ground = new THREE.Mesh(new THREE.CircleGeometry(4.8, 64), new THREE.ShadowMaterial({ opacity: 0.32 }));
+      ground.rotation.x = -Math.PI / 2; ground.position.y = 0.002; ground.receiveShadow = true; scene.add(ground);
+    }
+    return scene;
+  }
+
+  function disposeScene(scene) {
+    if (!scene) return;
+    scene.traverse(o => {
+      if (o.isMesh) {
+        if (o.geometry) o.geometry.dispose();
+        const mats = Array.isArray(o.material) ? o.material : [o.material];
+        mats.forEach(m => { if (!m) return; if (m.map) m.map.dispose(); m.dispose(); });
+      }
+    });
+    scene.clear();
+  }
+
+  function updateCamera() {
+    const sp = Math.sin(orbit.phi), cp = Math.cos(orbit.phi);
+    camera.position.set(orbit.target.x + orbit.radius * sp * Math.sin(orbit.theta), orbit.target.y + orbit.radius * cp, orbit.target.z + orbit.radius * sp * Math.cos(orbit.theta));
+    camera.lookAt(orbit.target);
+  }
+  function resize() {
+    const rect = mainEl.getBoundingClientRect();
+    const w = Math.max(1, Math.floor(rect.width)), h = Math.max(1, Math.floor(rect.height));
+    renderer.setSize(w, h, false); camera.aspect = w / h; camera.updateProjectionMatrix();
+  }
+
+  function setWireframe(v) {
+    wire = v;
+    if (!currentScene) return;
+    currentScene.traverse(o => { if (o.isMesh && o.material && !Array.isArray(o.material) && !o.material.map) o.material.wireframe = wire; });
+  }
+
+  function loadCategory(idx, reread = false) {
+    if (reread) seedSalt++;
+    currentIdx = idx;
+    if (currentScene) disposeScene(currentScene);
+    const cat = CATS[idx];
+    currentScene = makeScene(cat, (idx + 1) * 17 + seedSalt * 977, false);
+    currentScene.environment = ENV_MAIN;
+    setWireframe(wire);
+    document.getElementById('titleNum').textContent = String(idx + 1).padStart(2, '0');
+    document.getElementById('titleCn').textContent = cat.cn;
+    document.getElementById('titleEn').textContent = cat.en;
+    document.getElementById('noteText').textContent = cat.note;
+    document.querySelectorAll('.card').forEach((c, i) => c.classList.toggle('active', i === idx));
+  }
+
+  function buildGallery() {
+    const gal = document.getElementById('gallery');
+    gal.innerHTML = '';
+    CATS.forEach((cat, i) => {
+      const card = document.createElement('button');
+      card.className = 'card'; card.type = 'button';
+      card.innerHTML = `<img alt="${cat.cn}" src="${THUMBS[i] || ''}"><div class="name">${String(i + 1).padStart(2, '0')} · ${cat.cn}</div>`;
+      card.addEventListener('click', () => loadCategory(i));
+      gal.appendChild(card);
+    });
+  }
+
+  async function init() {
+    resize(); updateCamera();
+    const tr = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true });
+    tr.setPixelRatio(1); tr.setSize(320, 240, false);
+    tr.toneMapping = THREE.ACESFilmicToneMapping; tr.toneMappingExposure = 1.0; tr.outputColorSpace = THREE.SRGBColorSpace;
+    const pm2 = new THREE.PMREMGenerator(tr); const envT = pm2.fromScene(new THREE.RoomEnvironment(), 0.04).texture; pm2.dispose();
+    const tc = new THREE.PerspectiveCamera(28, 320 / 240, 0.1, 100);
+    tc.position.set(3.0, 2.35, 4.6); tc.lookAt(0, 0.78, 0);
+    const bar = document.getElementById('loadBar');
+    for (let i = 0; i < CATS.length; i++) {
+      const sc = makeScene(CATS[i], (i + 1) * 17, true);
+      sc.environment = envT;
+      tr.render(sc, tc);
+      THUMBS[i] = tr.domElement.toDataURL('image/png');
+      disposeScene(sc);
+      bar.style.width = `${Math.round((i + 1) / CATS.length * 100)}%`;
+      if (i % 4 === 3) await new Promise(r => setTimeout(r, 0));
+    }
+    tr.dispose(); envT.dispose();
+    buildGallery();
+    loadCategory(0);
+    document.getElementById('loading').style.display = 'none';
+    requestAnimationFrame(animate);
+  }
+
+  function animate() {
+    requestAnimationFrame(animate);
+    if (!currentScene) return;
+    if (autoRotate && !dragging) orbit.theta += 0.0032;
+    updateCamera();
+    renderer.render(currentScene, camera);
+  }
+
+  document.getElementById('btnRotate').classList.add('on');
+  document.getElementById('btnRotate').addEventListener('click', e => { autoRotate = !autoRotate; e.currentTarget.classList.toggle('on', autoRotate); });
+  document.getElementById('btnWire').addEventListener('click', e => { setWireframe(!wire); e.currentTarget.classList.toggle('on', wire); });
+  document.getElementById('btnReset').addEventListener('click', () => { orbit.theta = 0.72; orbit.phi = 1.16; orbit.radius = 4.8; });
+  document.getElementById('btnRebuild').addEventListener('click', () => loadCategory(currentIdx, true));
+  const handRange = document.getElementById('handRange'), handVal = document.getElementById('handVal');
+  handRange.addEventListener('input', () => { HAND.v = parseFloat(handRange.value); handVal.textContent = HAND.v.toFixed(1); });
+  handRange.addEventListener('change', () => { loadCategory(currentIdx, true); });
+
+  canvas.addEventListener('pointerdown', e => { dragging = true; canvas.setPointerCapture(e.pointerId); canvas._lx = e.clientX; canvas._ly = e.clientY; });
+  canvas.addEventListener('pointermove', e => {
+    if (!dragging) return;
+    const dx = e.clientX - canvas._lx, dy = e.clientY - canvas._ly; canvas._lx = e.clientX; canvas._ly = e.clientY;
+    orbit.theta -= dx * 0.006; orbit.phi = Math.max(0.32, Math.min(1.48, orbit.phi - dy * 0.005));
+  });
+  canvas.addEventListener('pointerup', e => { dragging = false; try { canvas.releasePointerCapture(e.pointerId); } catch (_) {} });
+  canvas.addEventListener('pointercancel', () => { dragging = false; });
+  canvas.addEventListener('wheel', e => { e.preventDefault(); orbit.radius = Math.max(2.4, Math.min(8.2, orbit.radius + e.deltaY * 0.0016)); }, { passive: false });
+  canvas.addEventListener('dblclick', () => { orbit.theta = 0.72; orbit.phi = 1.16; orbit.radius = 4.8; });
+  window.addEventListener('resize', resize);
+
+  init();
+})();
+
+</script>
+</body>
+</html>

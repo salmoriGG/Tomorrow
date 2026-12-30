@@ -1,0 +1,2401 @@
+﻿Source ID,Section,Category,Name (ZH),Name (EN),Source rows,Model tier,Source line
+0012,医疗药品,抗感染药,头孢他啶（原研药）,Ceftazidime (Originator),2,A,76
+0015,医疗药品,抗感染药,美罗培南（原研药）,Meropenem (Originator),2,A,94
+0024,医疗药品,抗感染药,替加环素（原研药）,Tigecycline (Originator),2,A,148
+0026,医疗药品,抗感染药,左氧氟沙星（原研药）,Levofloxacin (Originator),2,A,160
+0029,医疗药品,抗感染药,阿米卡星（原研药）,Amikacin (Originator),2,A,178
+0030,医疗药品,抗感染药,链霉素（原研药）,Streptomycin (Originator),2,A,184
+0031,医疗药品,抗感染药,万古霉素（原研药）,Vancomycin (Originator),2,A,190
+0037,医疗药品,抗感染药,复方磺胺甲噁唑（原研药）,Compound Sulfamethoxazole (Originator),3,A,226
+0038,医疗药品,抗感染药,呋喃妥因（原研药）,Nitrofurantoin (Originator),2,A,235
+0045,医疗药品,抗感染药,伊曲康唑（原研药）,Itraconazole (Originator),2,A,277
+0047,医疗药品,抗感染药,两性霉素B（原研药）,Amphotericin B (Originator),2,A,289
+0049,医疗药品,抗感染药,制霉菌素（原研药）,Nystatin (Originator),2,A,301
+0050,医疗药品,抗感染药,阿昔洛韦（原研药）,Aciclovir (Originator),2,A,307
+0052,医疗药品,抗感染药,奥司他韦（原研药）,Oseltamivir (Originator),2,A,319
+0056,医疗药品,抗感染药,替诺福韦（原研药）,Tenofovir (Originator),2,A,337
+0065,医疗药品,抗感染药,氯喹（原研药）,Chloroquine (Originator),2,A,391
+0070,医疗药品,镇痛麻醉与急救药,对乙酰氨基酚片,Paracetamol Tablets,2,A,423
+0073,医疗药品,镇痛麻醉与急救药,双氯芬酸钠（原研药）,Diclofenac Sodium (Originator),2,A,441
+0075,医疗药品,镇痛麻醉与急救药,塞来昔布（原研药）,Celecoxib (Originator),2,A,453
+0076,医疗药品,镇痛麻醉与急救药,酮咯酸（原研药）,Ketorolac (Originator),2,A,459
+0077,医疗药品,镇痛麻醉与急救药,曲马多（原研药）,Tramadol (Originator),2,A,465
+0081,医疗药品,镇痛麻醉与急救药,舒芬太尼（原研药）,Sufentanil (Originator),2,A,489
+0087,医疗药品,镇痛麻醉与急救药,纳曲酮（原研药）,Naltrexone (Originator),2,A,525
+0088,医疗药品,镇痛麻醉与急救药,利多卡因（原研药）,Lidocaine (Originator),2,A,531
+0093,医疗药品,镇痛麻醉与急救药,依托咪酯（原研药）,Etomidate (Originator),2,A,561
+0094,医疗药品,镇痛麻醉与急救药,咪达唑仑（原研药）,Midazolam (Originator),2,A,567
+0099,医疗药品,镇痛麻醉与急救药,丙戊酸钠（原研药）,Sodium Valproate (Originator),2,A,597
+0105,医疗药品,镇痛麻醉与急救药,新斯的明（原研药）,Neostigmine (Originator),2,A,633
+0107,医疗药品,镇痛麻醉与急救药,异氟烷（原研药）,Isoflurane (Originator),2,A,645
+0115,医疗药品,镇痛麻醉与急救药,硝酸甘油（原研药）,Nitroglycerin (Originator),2,A,687
+0116,医疗药品,镇痛麻醉与急救药,氨甲环酸（原研药）,Tranexamic Acid (Originator),2,A,693
+0130,医疗药品,镇痛麻醉与急救药,活性炭粉,Activated Charcoal Powder,2,A,747
+0137,医疗药品,慢性病与常用药,胰岛素笔芯,Insulin Pen Cartridge,3,A,782
+0140,医疗药品,慢性病与常用药,二甲双胍（原研药）,Metformin (Originator),2,A,803
+0141,医疗药品,慢性病与常用药,格列美脲（原研药）,Glimepiride (Originator),2,A,809
+0143,医疗药品,慢性病与常用药,西格列汀（原研药）,Sitagliptin (Originator),2,A,821
+0149,医疗药品,慢性病与常用药,依那普利（原研药）,Enalapril (Originator),2,A,854
+0159,医疗药品,慢性病与常用药,依诺肝素（原研药）,Enoxaparin (Originator),2,A,908
+0160,医疗药品,慢性病与常用药,氯吡格雷（原研药）,Clopidogrel (Originator),2,A,914
+0162,医疗药品,慢性病与常用药,地高辛（原研药）,Digoxin (Originator),2,A,926
+0163,医疗药品,慢性病与常用药,沙丁胺醇气雾剂（原研药）,Salbutamol Aerosol (Originator),2,A,932
+0172,医疗药品,慢性病与常用药,泼尼松（仿制药）,Prednisone (Generic),2,A,971
+0173,医疗药品,慢性病与常用药,氢化可的松（原研药）,Hydrocortisone (Originator),2,A,977
+0174,医疗药品,慢性病与常用药,甲泼尼龙（原研药）,Methylprednisolone (Originator),2,A,983
+0178,医疗药品,慢性病与常用药,奥美拉唑（原研药）,Omeprazole (Originator),2,A,1007
+0193,医疗药品,慢性病与常用药,舍曲林（原研药）,Sertraline (Originator),2,A,1088
+0194,医疗药品,慢性病与常用药,氟西汀（原研药）,Fluoxetine (Originator),2,A,1094
+0201,医疗药品,慢性病与常用药,维生素B1（原研药）,Vitamin B1 (Originator),2,A,1130
+0205,医疗药品,慢性病与常用药,葡萄糖注射液,Glucose Injection,2,A,1154
+0210,医疗药品,疫苗,卡介苗（原研药）,BCG Vaccine (Originator),1,A,1186
+0211,医疗药品,疫苗,乙肝疫苗（原研药）,Hepatitis B Vaccine (Originator),2,A,1189
+0212,医疗药品,疫苗,脊髓灰质炎灭活疫苗（原研药）,Inactivated Poliovirus Vaccine (Originator),1,A,1195
+0213,医疗药品,疫苗,百白破疫苗（原研药）,Diphtheria-Tetanus-Pertussis Vaccine (Originator),2,A,1198
+0214,医疗药品,疫苗,麻腮风疫苗（原研药）,MMR Vaccine (Originator),2,A,1204
+0230,医疗器械,急救耗材,CAT旋压止血带,CAT Tourniquet,1,B,1283
+0233,医疗器械,急救耗材,QuikClot战斗纱布,QuikClot Combat Gauze,1,B,1292
+0234,医疗器械,急救耗材,Celox止血颗粒,Celox Hemostatic Granules,1,B,1295
+0235,医疗器械,急救耗材,HyFin胸腔封闭贴,HyFin Vent Chest Seal,1,B,1298
+0236,医疗器械,急救耗材,以色列急救绷带,Israeli Emergency Bandage,1,B,1301
+0237,医疗器械,急救耗材,SAM夹板,SAM Splint,1,B,1304
+0238,医疗器械,急救耗材,骨盆固定带,Pelvic Binder,2,B,1307
+0239,医疗器械,急救耗材,牵引夹板,Traction Splint,2,B,1313
+0240,医疗器械,急救耗材,颈托,Cervical Collar,2,B,1319
+0241,医疗器械,急救耗材,脊柱固定板,Spine Board,2,B,1325
+0242,医疗器械,急救耗材,铲式担架,Scoop Stretcher,2,B,1331
+0243,医疗器械,急救耗材,SKED卷式担架,SKED Roll-Up Stretcher,1,A,1337
+0244,医疗器械,急救耗材,鼻咽通气道,Nasopharyngeal Airway,2,B,1340
+0245,医疗器械,急救耗材,口咽通气道,Oropharyngeal Airway,2,B,1346
+0247,医疗器械,急救耗材,气管插管,Endotracheal Tube,2,B,1355
+0248,医疗器械,急救耗材,喉镜,Laryngoscope,2,B,1361
+0249,医疗器械,急救耗材,简易呼吸器,Manual Resuscitator,2,B,1367
+0250,医疗器械,急救耗材,胸腔穿刺减压针,Chest Decompression Needle,2,B,1373
+0251,医疗器械,急救耗材,骨髓腔输液装置EZ-IO,EZ-IO Intraosseous Infusion Device,1,B,1379
+0252,医疗器械,急救耗材,静脉留置针,Peripheral IV Catheter,2,B,1382
+0253,医疗器械,急救耗材,输液器,Infusion Set,2,B,1388
+0254,医疗器械,急救耗材,输血器,Blood Transfusion Set,2,B,1394
+0255,医疗器械,急救耗材,一次性注射器,Disposable Syringe,2,B,1400
+0256,医疗器械,急救耗材,无菌纱布,Sterile Gauze,1,B,1406
+0257,医疗器械,急救耗材,弹力绷带,Elastic Bandage,1,B,1409
+0259,医疗器械,急救耗材,医用胶带,Medical Tape,2,A,1418
+0260,医疗器械,急救耗材,缝合线(丝线),Silk Suture,2,B,1424
+0261,医疗器械,急救耗材,可吸收缝合线,Absorbable Suture,2,B,1430
+0262,医疗器械,急救耗材,皮肤缝合器,Skin Stapler,2,B,1436
+0263,医疗器械,急救耗材,皮肤缝合钉拆除器,Skin Staple Remover,2,B,1442
+0264,医疗器械,急救耗材,免缝胶带,Steri-Strip Skin Closure Tape,1,A,1448
+0265,医疗器械,急救耗材,医用组织胶,Medical Tissue Adhesive,1,B,1451
+0266,医疗器械,急救耗材,碘伏,Povidone-Iodine,2,B,1454
+0267,医疗器械,急救耗材,75%医用酒精,75% Medical Alcohol,1,B,1460
+0268,医疗器械,急救耗材,氯己定消毒液,Chlorhexidine Disinfectant,2,B,1463
+0269,医疗器械,急救耗材,过氧化氢溶液,Hydrogen Peroxide Solution,1,B,1469
+0270,医疗器械,急救耗材,外科口罩,Surgical Mask,2,B,1472
+0271,医疗器械,急救耗材,N95口罩,N95 Respirator,3,B,1478
+0272,医疗器械,急救耗材,乳胶手套,Latex Gloves,2,B,1487
+0273,医疗器械,急救耗材,丁腈手套,Nitrile Gloves,2,B,1493
+0274,医疗器械,急救耗材,手术衣,Surgical Gown,2,B,1499
+0275,医疗器械,急救耗材,导尿管,Urinary Catheter,2,B,1505
+0276,医疗器械,急救耗材,胃管,Gastric Tube,2,B,1511
+0277,医疗器械,急救耗材,引流袋,Drainage Bag,2,B,1517
+0278,医疗器械,急救耗材,胸腔引流瓶,Chest Drainage Bottle,2,A,1523
+0279,医疗器械,急救耗材,保温急救毯,Emergency Thermal Blanket,2,B,1529
+0280,医疗器械,急救耗材,冰袋,Ice Pack,2,B,1535
+0281,医疗器械,手术器械,手术刀柄3号,Scalpel Handle No. 3,2,B,1543
+0282,医疗器械,手术器械,手术刀柄4号,Scalpel Handle No. 4,2,B,1549
+0283,医疗器械,手术器械,10号刀片,Scalpel Blade No. 10,2,B,1555
+0284,医疗器械,手术器械,11号刀片,Scalpel Blade No. 11,2,B,1561
+0285,医疗器械,手术器械,15号刀片,Scalpel Blade No. 15,2,B,1567
+0286,医疗器械,手术器械,梅奥剪,Mayo Scissors,2,B,1573
+0287,医疗器械,手术器械,梅岑鲍姆剪,Metzenbaum Scissors,2,B,1579
+0288,医疗器械,手术器械,绷带剪,Bandage Scissors,2,B,1585
+0289,医疗器械,手术器械,持针器,Needle Holder,2,B,1591
+0290,医疗器械,手术器械,组织镊,Tissue Forceps,2,B,1597
+0291,医疗器械,手术器械,无齿镊,Non-Toothed Forceps,2,B,1603
+0292,医疗器械,手术器械,蚊式止血钳,Mosquito Hemostatic Forceps,2,B,1609
+0293,医疗器械,手术器械,凯利钳,Kelly Hemostatic Forceps,2,B,1615
+0294,医疗器械,手术器械,科赫尔钳,Kocher Forceps,2,B,1621
+0295,医疗器械,手术器械,艾利斯钳,Allis Forceps,2,B,1627
+0296,医疗器械,手术器械,巾钳,Towel Clamp,2,B,1633
+0298,医疗器械,手术器械,甲状腺拉钩,Thyroid Retractor,2,B,1645
+0299,医疗器械,手术器械,陆军海军拉钩,Army-Navy Retractor,2,B,1651
+0300,医疗器械,手术器械,腹部自动牵开器,Abdominal Self-Retaining Retractor,2,B,1657
+0301,医疗器械,手术器械,肋骨撑开器,Rib Spreader,2,B,1663
+0302,医疗器械,手术器械,肋骨剪,Rib shears,2,B,1669
+0303,医疗器械,手术器械,咬骨钳,Bone rongeur,2,B,1675
+0304,医疗器械,手术器械,骨锯,Bone saw,2,B,1681
+0305,医疗器械,手术器械,线锯,Wire saw,2,B,1687
+0306,医疗器械,手术器械,骨凿,Bone chisel,2,B,1693
+0307,医疗器械,手术器械,骨锤,Bone mallet,2,B,1699
+0308,医疗器械,手术器械,刮匙,Curette,2,B,1705
+0309,医疗器械,手术器械,探针,Surgical probe,2,B,1711
+0310,医疗器械,手术器械,吸引头,Suction tip,2,B,1717
+0311,医疗器械,手术器械,高频电刀,Electrosurgical unit,2,B,1723
+0313,医疗器械,手术器械,腹腔镜,Laparoscope,2,B,1732
+0314,医疗器械,手术器械,气腹机,Insufflator,2,B,1738
+0315,医疗器械,手术器械,关节镜,Arthroscope,2,B,1744
+0316,医疗器械,手术器械,胃肠吻合器,Gastrointestinal stapler,2,B,1750
+0317,医疗器械,手术器械,血管夹,Vascular clamp,2,B,1756
+0319,医疗器械,手术器械,牙挺,Dental elevator,2,B,1768
+0320,医疗器械,手术器械,牙科手机,Dental handpiece,2,B,1774
+0321,医疗器械,诊断与监护设备,水银血压计,Mercury sphygmomanometer,2,B,1782
+0322,医疗器械,诊断与监护设备,电子血压计,Digital blood pressure monitor,2,B,1788
+0323,医疗器械,诊断与监护设备,3M Littmann听诊器,3M Littmann stethoscope,1,B,1794
+0324,医疗器械,诊断与监护设备,电子体温计,Digital thermometer,2,B,1797
+0325,医疗器械,诊断与监护设备,红外额温枪,Infrared forehead thermometer,2,B,1803
+0326,医疗器械,诊断与监护设备,指夹式血氧仪,Fingertip pulse oximeter,2,B,1809
+0327,医疗器械,诊断与监护设备,血糖仪,Blood glucose meter,2,B,1815
+0328,医疗器械,诊断与监护设备,血糖试纸,Blood glucose test strips,2,B,1821
+0329,医疗器械,诊断与监护设备,尿常规试纸,Urinalysis test strips,2,B,1827
+0331,医疗器械,诊断与监护设备,抗原检测试剂盒,Antigen test kit,2,B,1839
+0332,医疗器械,诊断与监护设备,血型定型试剂,Blood typing reagent,2,B,1845
+0333,医疗器械,诊断与监护设备,心电图机,Electrocardiograph,2,B,1851
+0334,医疗器械,诊断与监护设备,多参数监护仪,Multi-parameter patient monitor,2,B,1857
+0335,医疗器械,诊断与监护设备,Philips HeartStart除颤仪,Philips HeartStart defibrillator,1,B,1863
+0336,医疗器械,诊断与监护设备,Zoll AED Plus,Zoll AED Plus,1,B,1866
+0337,医疗器械,诊断与监护设备,呼吸机Dräger Oxylog 3000,Dräger Oxylog 3000 ventilator,1,B,1869
+0338,医疗器械,诊断与监护设备,呼吸机Hamilton-T1,Hamilton-T1 ventilator,1,B,1872
+0339,医疗器械,诊断与监护设备,麻醉机,Anesthesia machine,2,C,1875
+0340,医疗器械,诊断与监护设备,制氧机,Oxygen concentrator,2,B,1881
+0341,医疗器械,诊断与监护设备,医用氧气瓶,Medical oxygen cylinder,1,B,1887
+0342,医疗器械,诊断与监护设备,输液泵,Infusion Pump,4,C,1890
+0343,医疗器械,诊断与监护设备,微量注射泵,Syringe pump,2,C,1902
+0344,医疗器械,诊断与监护设备,负压吸引器,Suction unit,2,B,1908
+0345,医疗器械,诊断与监护设备,高压蒸汽灭菌器,Steam sterilizer,2,B,1914
+0346,医疗器械,诊断与监护设备,紫外线消毒灯,Ultraviolet disinfection lamp,2,B,1920
+0347,医疗器械,诊断与监护设备,便携式超声Butterfly iQ,Butterfly iQ portable ultrasound,1,B,1926
+0348,医疗器械,诊断与监护设备,GE Vscan超声,GE Vscan ultrasound,1,B,1929
+0349,医疗器械,诊断与监护设备,移动X光机,Mobile X-ray machine,2,C,1932
+0350,医疗器械,诊断与监护设备,CT扫描仪,CT Scanner,3,C,1938
+0351,医疗器械,诊断与监护设备,核磁共振仪,MRI scanner,3,C,1947
+0352,医疗器械,诊断与监护设备,血气分析仪i-STAT,Abbott i-STAT blood gas analyzer,1,C,1956
+0353,医疗器械,诊断与监护设备,全自动生化分析仪,Automated biochemistry analyzer,2,C,1959
+0357,医疗器械,诊断与监护设备,ECMO设备,ECMO system,2,B,1983
+0358,医疗器械,诊断与监护设备,纤维支气管镜,Fiberoptic bronchoscope,2,B,1989
+0359,医疗器械,诊断与监护设备,胃镜,Gastroscope,3,B,1995
+0360,医疗器械,诊断与监护设备,检眼镜,Ophthalmoscope,2,B,2004
+0361,医疗器械,诊断与监护设备,检耳镜,Otoscope,2,B,2010
+0362,医疗器械,诊断与监护设备,叩诊锤,Reflex hammer,2,B,2016
+0363,医疗器械,诊断与监护设备,无影灯,Surgical light,3,B,2022
+0364,医疗器械,诊断与监护设备,手术床,Operating table,3,B,2031
+0365,医疗器械,诊断与监护设备,婴儿培养箱,infant incubator,3,B,2040
+0366,医疗器械,诊断与监护设备,胎心多普勒仪,fetal Doppler monitor,2,B,2049
+0367,医疗器械,诊断与监护设备,轮椅,wheelchair,3,B,2055
+0368,医疗器械,诊断与监护设备,腋下拐杖,underarm crutches,3,B,2064
+0369,医疗器械,诊断与监护设备,前臂假肢,forearm prosthesis,2,B,2073
+0370,医疗器械,诊断与监护设备,助听器,hearing aid,5,B,2079
+0371,工业材料,钢材与有色金属,Q195钢,Q195 steel,3,A,2098
+0372,工业材料,钢材与有色金属,Q235钢,Q235 steel,3,A,2107
+0398,工业材料,钢材与有色金属,HT250灰铸铁,HT250 gray cast iron,3,A,2341
+0399,工业材料,钢材与有色金属,QT450球墨铸铁,QT450 ductile iron,3,A,2350
+0400,工业材料,钢材与有色金属,1060纯铝,1060 pure aluminum,3,A,2359
+0401,工业材料,钢材与有色金属,2024铝合金,2024 aluminum alloy,3,A,2368
+0402,工业材料,钢材与有色金属,5052铝合金,5052 aluminum alloy,3,A,2377
+0406,工业材料,钢材与有色金属,T2紫铜,T2 pure copper,3,A,2413
+0407,工业材料,钢材与有色金属,TU1无氧铜,TU1 oxygen-free copper,3,A,2422
+0408,工业材料,钢材与有色金属,H62黄铜,H62 brass,3,A,2431
+0409,工业材料,钢材与有色金属,H59黄铜,H59 brass,3,A,2440
+0410,工业材料,钢材与有色金属,QSn6.5-0.1锡青铜,QSn6.5-0.1 tin bronze,3,A,2449
+0411,工业材料,钢材与有色金属,QBe2铍青铜,QBe2 beryllium bronze,2,A,2458
+0412,工业材料,钢材与有色金属,TA2纯钛,TA2 pure titanium,3,A,2464
+0415,工业材料,钢材与有色金属,N6纯镍,N6 pure nickel,2,A,2488
+0416,工业材料,钢材与有色金属,Inconel 718,Inconel 718,1,A,2494
+0417,工业材料,钢材与有色金属,Inconel 625,Inconel 625,1,A,2497
+0418,工业材料,钢材与有色金属,Monel 400,Monel 400,1,A,2500
+0419,工业材料,钢材与有色金属,哈氏合金C276,Hastelloy C276,1,A,2503
+0420,工业材料,钢材与有色金属,YG8硬质合金,YG8 cemented carbide,2,A,2506
+0421,工业材料,钢材与有色金属,钨棒,tungsten rod,3,A,2512
+0422,工业材料,钢材与有色金属,钼片,molybdenum sheet,3,A,2521
+0423,工业材料,钢材与有色金属,锌锭,zinc ingot,3,A,2530
+0424,工业材料,钢材与有色金属,铅锭,lead ingot,3,A,2539
+0426,工业材料,钢材与有色金属,钕铁硼磁铁,NdFeB Magnet (Neodymium Iron Boron Magnet),3,A,2557
+0427,工业材料,高分子与复合材料,PE聚乙烯板,PE (Polyethylene) Sheet,3,A,2568
+0434,工业材料,高分子与复合材料,PA6尼龙棒,PA6 (Nylon 6) Rod,2,A,2631
+0435,工业材料,高分子与复合材料,PA66尼龙,PA66 (Nylon 66),3,A,2637
+0439,工业材料,高分子与复合材料,PI聚酰亚胺薄膜,PI (Polyimide) Film,3,A,2673
+0442,工业材料,高分子与复合材料,丁腈橡胶,NBR (Nitrile Butadiene Rubber),2,A,2697
+0443,工业材料,高分子与复合材料,氟橡胶O型圈,FKM (Fluoroelastomer) O-Ring,2,A,2703
+0444,工业材料,高分子与复合材料,三元乙丙橡胶,EPDM (Ethylene Propylene Diene Monomer) Rubber,2,A,2709
+0446,工业材料,高分子与复合材料,氯丁橡胶,CR (Chloroprene Rubber) / Neoprene,2,A,2721
+0448,工业材料,高分子与复合材料,环氧树脂E-44,Epoxy Resin E-44,2,A,2733
+0450,工业材料,高分子与复合材料,不饱和聚酯树脂,Unsaturated Polyester Resin,2,A,2745
+0452,工业材料,高分子与复合材料,T300碳纤维,T300 Carbon Fiber,1,A,2757
+0454,工业材料,高分子与复合材料,E玻璃纤维布,E-Glass Fiberglass Cloth,2,A,2763
+0457,工业材料,高分子与复合材料,陶瓷纤维毯,Ceramic Fiber Blanket,2,A,2775
+0458,工业材料,高分子与复合材料,岩棉,Rock Wool,2,A,2781
+0460,工业材料,高分子与复合材料,石墨板,Graphite Plate,2,A,2793
+0461,工业材料,高分子与复合材料,云母板,Mica Board,2,A,2799
+0462,工业材料,高分子与复合材料,氧化铝陶瓷,Alumina Ceramic,3,A,2805
+0465,工业材料,化学品与油料,硫酸,Sulfuric Acid,2,A,2828
+0472,工业材料,化学品与油料,氢氧化钠,Sodium Hydroxide,3,A,2870
+0474,工业材料,化学品与油料,氨水,Ammonia Water (Ammonia Solution),2,A,2885
+0475,工业材料,化学品与油料,碳酸钠,Sodium Carbonate (Soda Ash),2,A,2891
+0476,工业材料,化学品与油料,次氯酸钠,Sodium Hypochlorite,2,A,2897
+0480,工业材料,化学品与油料,甲醇,Methanol,2,A,2918
+0481,工业材料,化学品与油料,异丙醇,Isopropanol (IPA),2,A,2924
+0483,工业材料,化学品与油料,丁酮,Methyl Ethyl Ketone (MEK),2,A,2936
+0484,工业材料,化学品与油料,甲苯,Toluene,2,A,2942
+0485,工业材料,化学品与油料,二甲苯,Xylene,2,A,2948
+0487,工业材料,化学品与油料,乙二醇,Ethylene Glycol (MEG),2,A,2960
+0489,工业材料,化学品与油料,液氮,Liquid Nitrogen,3,A,2972
+0490,工业材料,化学品与油料,液氧,Liquid Oxygen,3,A,2981
+0491,工业材料,化学品与油料,氩气瓶,Argon Gas Cylinder,3,A,2990
+0496,工业材料,化学品与油料,硅胶干燥剂,Silica Gel Desiccant,2,A,3032
+0497,工业材料,化学品与油料,分子筛,Molecular Sieve,3,A,3038
+0498,工业材料,化学品与油料,活性炭,Activated Carbon,2,A,3047
+0499,工业材料,化学品与油料,离子交换树脂,Ion Exchange Resin,3,A,3053
+0500,工业材料,化学品与油料,反渗透膜,Reverse Osmosis Membrane,3,A,3062
+0501,工业材料,化学品与油料,L-HM46液压油,L-HM46 Hydraulic Oil,3,A,3071
+0505,工业材料,化学品与油料,DOT4制动液,DOT4 Brake Fluid,3,A,3101
+0506,工业材料,化学品与油料,2号锂基润滑脂,No.2 Lithium Base Grease,3,A,3110
+0512,工业材料,化学品与油料,704硅橡胶,704 Silicone Rubber Sealant,3,A,3146
+0515,工业材料,焊接与磨料,J422焊条,J422 Carbon Steel Covered Electrode,3,A,3169
+0521,工业材料,焊接与磨料,ER50-6焊丝,ER50-6 Welding Wire,2,A,3223
+0525,工业材料,焊接与磨料,HS201铜焊丝,HS201 Copper Alloy Welding Rod,2,A,3247
+0527,工业材料,焊接与磨料,铝热焊剂,Aluminothermic Welding Powder,2,A,3259
+0531,工业材料,焊接与磨料,砂轮切割片,Abrasive Cutting Disc,2,A,3277
+0533,工业材料,焊接与磨料,金刚石锯片,Diamond Saw Blade,2,A,3289
+0534,工业材料,焊接与磨料,碳化硅砂纸,Silicon Carbide Sandpaper,2,A,3295
+0536,工业材料,焊接与磨料,钢丝轮,Wire Wheel Brush,2,A,3304
+0538,工业材料,焊接与磨料,麻花钻头,Twist Drill Bit,2,C,3313
+0539,工业材料,焊接与磨料,丝锥板牙套装,Tap and Die Set,2,A,3319
+0540,工业材料,焊接与磨料,硬质合金铣刀,Carbide End Mill,2,A,3325
+0541,工业材料,焊接与磨料,车刀片CNMG120408,CNMG120408 Carbide Turning Insert,2,A,3331
+0542,工业材料,通用机械件,深沟球轴承,Deep Groove Ball Bearing,2,A,3339
+0546,工业材料,通用机械件,六角头螺栓,Hex Head Bolt,2,A,3363
+0548,工业材料,通用机械件,垫圈,Washer,2,A,3375
+0550,工业材料,通用机械件,球阀,Ball Valve,2,A,3387
+0555,工业材料,通用机械件,O型密封圈,O-ring,2,A,3414
+0556,工业材料,通用机械件,V带,V-belt,2,A,3420
+0558,工业材料,通用机械件,齿轮,Gear,2,A,3432
+0559,工业材料,通用机械件,联轴器,Coupling,2,A,3438
+0561,工业材料,通用机械件,直线导轨,Linear Guide,3,A,3450
+0562,工业器械,机床与加工设备,CA6140普通车床,CA6140 conventional lathe,2,C,3463
+0563,工业器械,机床与加工设备,C620车床,C620 lathe,2,C,3469
+0564,工业器械,机床与加工设备,X6132卧式铣床,X6132 horizontal milling machine,2,C,3475
+0565,工业器械,机床与加工设备,X5032立式铣床,X5032 vertical milling machine,2,C,3481
+0566,工业器械,机床与加工设备,M7130平面磨床,M7130 surface grinder,2,B,3487
+0567,工业器械,机床与加工设备,Z3050摇臂钻床,Z3050 radial drilling machine,2,C,3493
+0568,工业器械,机床与加工设备,Z516台钻,Z516 bench drilling machine,2,C,3499
+0569,工业器械,机床与加工设备,B6065牛头刨床,B6065 shaper,2,B,3505
+0570,工业器械,机床与加工设备,哈斯VF-2加工中心,Haas VF-2 machining center,1,B,3511
+0571,工业器械,机床与加工设备,FANUC 0i-MF数控系统,FANUC 0i-MF CNC system,1,B,3514
+0572,工业器械,机床与加工设备,西门子SINUMERIK 828D,Siemens SINUMERIK 828D CNC system,1,B,3517
+0573,工业器械,机床与加工设备,电火花线切割机,Wire EDM machine,3,C,3520
+0574,工业器械,机床与加工设备,电火花成型机,Die-sinking EDM machine,3,C,3529
+0575,工业器械,机床与加工设备,光纤激光切割机,Fiber laser cutting machine,3,C,3538
+0576,工业器械,机床与加工设备,等离子切割机,Plasma cutting machine,2,C,3547
+0577,工业器械,机床与加工设备,水刀切割机,Waterjet cutting machine,2,C,3553
+0578,工业器械,机床与加工设备,液压剪板机,Hydraulic shearing machine,2,C,3559
+0579,工业器械,机床与加工设备,数控折弯机,CNC press brake,3,B,3565
+0580,工业器械,机床与加工设备,卷板机,Plate rolling machine,2,C,3574
+0581,工业器械,机床与加工设备,弯管机,Tube bending machine,2,C,3580
+0582,工业器械,机床与加工设备,冲床J23-40,J23-40 punch press,2,B,3586
+0583,工业器械,机床与加工设备,液压压力机,Hydraulic press,2,B,3592
+0584,工业器械,机床与加工设备,空气锤,Pneumatic forging hammer,2,B,3598
+0585,工业器械,机床与加工设备,中频感应炉,Medium-frequency induction furnace,2,B,3604
+0586,工业器械,机床与加工设备,箱式电阻炉,Box-type resistance furnace,2,B,3610
+0587,工业器械,机床与加工设备,注塑机,Injection Molding Machine,5,C,3616
+0588,工业器械,机床与加工设备,单螺杆挤出机,Single-screw extruder,3,B,3631
+0589,工业器械,机床与加工设备,拉丝机,Wire drawing machine,2,C,3640
+0590,工业器械,机床与加工设备,滚丝机,Thread rolling machine,2,C,3646
+0591,工业器械,机床与加工设备,砂带机,Belt sander,2,B,3652
+0594,工业器械,机床与加工设备,拓竹X1C 3D打印机,Bambu Lab X1C 3D printer,2,C,3673
+0595,工业器械,机床与加工设备,Prusa MK4 3D打印机,Prusa MK4 3D printer,1,C,3679
+0596,工业器械,机床与加工设备,Formlabs Form 4光固化打印机,Formlabs Form 4 resin 3D printer,1,C,3682
+0597,工业器械,动力与起重运输,Y系列三相异步电机,Y series three-phase asynchronous motor,3,B,3687
+0598,工业器械,动力与起重运输,伺服电机,Servo Motor,4,B,3696
+0599,工业器械,动力与起重运输,步进电机,Stepper motor,2,B,3708
+0600,工业器械,动力与起重运输,蜗轮蜗杆减速机,Worm gear reducer,3,B,3714
+0601,工业器械,动力与起重运输,行星减速机,Planetary gearbox,2,B,3723
+0602,工业器械,动力与起重运输,变频器ABB ACS580,ABB ACS580 variable frequency drive,1,B,3729
+0603,工业器械,动力与起重运输,西门子S7-1200 PLC,Siemens S7-1200 PLC,1,B,3732
+0604,工业器械,动力与起重运输,三菱FX5U PLC,Mitsubishi FX5U PLC,1,B,3735
+0605,工业器械,动力与起重运输,活塞式空压机,Piston air compressor,2,C,3738
+0606,工业器械,动力与起重运输,阿特拉斯·科普柯螺杆空压机,Atlas Copco screw air compressor,1,C,3744
+0607,工业器械,动力与起重运输,离心水泵,Centrifugal water pump,2,C,3747
+0608,工业器械,动力与起重运输,潜水泵,Submersible pump,3,C,3753
+0611,工业器械,动力与起重运输,罗茨风机,Roots blower,2,B,3774
+0613,工业器械,动力与起重运输,本田EU2200i发电机,Honda EU2200i generator,1,C,3786
+0614,工业器械,动力与起重运输,康明斯柴油发电机组,Cummins diesel generator set,1,C,3789
+0615,工业器械,动力与起重运输,西门子燃气轮机,Siemens gas turbine,1,C,3792
+0616,工业器械,动力与起重运输,燃煤蒸汽锅炉,Coal-fired steam boiler,2,B,3795
+0617,工业器械,动力与起重运输,油浸式变压器,Oil-immersed transformer,2,A,3801
+0618,工业器械,动力与起重运输,电动葫芦,Electric chain hoist,2,B,3807
+0619,工业器械,动力与起重运输,手拉葫芦,Hand Chain Hoist (Chain Block),2,B,3813
+0620,工业器械,动力与起重运输,液压千斤顶,Hydraulic Jack,2,B,3819
+0621,工业器械,动力与起重运输,手动液压叉车,Manual Hydraulic Pallet Truck,2,C,3825
+0622,工业器械,动力与起重运输,丰田8FG叉车,Toyota 8FG Forklift,1,C,3831
+0623,工业器械,动力与起重运输,桥式起重机,Overhead Travelling Crane (Bridge Crane),2,C,3834
+0624,工业器械,动力与起重运输,卷扬机,Winch (Hoist),2,B,3840
+0625,工业器械,动力与起重运输,皮带输送机,Belt Conveyor,2,B,3846
+0626,工业器械,动力与起重运输,斗式提升机,Bucket Elevator,1,B,3852
+0627,工业器械,动力与起重运输,卡特彼勒320挖掘机,Caterpillar 320 Excavator,1,C,3855
+0628,工业器械,动力与起重运输,小松PC200挖掘机,Komatsu PC200 Excavator,1,C,3858
+0629,工业器械,动力与起重运输,装载机,Wheel Loader,2,C,3861
+0630,工业器械,动力与起重运输,推土机,Bulldozer,2,C,3867
+0631,工业器械,动力与起重运输,混凝土搅拌机,Concrete Mixer,2,B,3873
+0632,工业器械,动力与起重运输,柴油打桩机,Diesel Pile Driver,2,B,3879
+0633,工业器械,动力与起重运输,掘进机,Roadheader,2,B,3885
+0634,工业器械,动力与起重运输,凿岩机,Rock Drill,2,C,3891
+0635,工业器械,工具与检测仪器,博世GSB 13 RE冲击钻,Bosch GSB 13 RE Impact Drill,1,C,3899
+0636,工业器械,工具与检测仪器,牧田DHP486电钻,Makita DHP486 Cordless Hammer Drill Driver,1,C,3902
+0637,工业器械,工具与检测仪器,得伟DCD796电钻,DeWalt DCD796 Cordless Drill Driver,1,C,3905
+0638,工业器械,工具与检测仪器,喜利得TE 30电锤,Hilti TE 30 Rotary Hammer,1,B,3908
+0639,工业器械,工具与检测仪器,牧田GA5030角磨机,Makita GA5030 Angle Grinder,1,B,3911
+0640,工业器械,工具与检测仪器,STIHL MS 180油锯,STIHL MS 180 Chainsaw,1,C,3914
+0641,工业器械,工具与检测仪器,电圆锯,Circular Saw,3,B,3917
+0642,工业器械,工具与检测仪器,曲线锯,Jigsaw,2,B,3926
+0643,工业器械,工具与检测仪器,热风枪,Heat Gun,3,B,3932
+0644,工业器械,工具与检测仪器,热熔对接焊机,Butt Fusion Welding Machine,2,C,3941
+0645,工业器械,工具与检测仪器,瑞凌ZX7-250焊机,Riland ZX7-250 Welding Machine,2,C,3947
+0648,工业器械,工具与检测仪器,氧乙炔割炬,Oxy-Acetylene Cutting Torch,2,B,3965
+0649,工业器械,工具与检测仪器,世达套筒组套,SATA Socket Set,1,B,3971
+0650,工业器械,工具与检测仪器,活动扳手,Adjustable Wrench,2,B,3974
+0651,工业器械,工具与检测仪器,扭矩扳手,Torque Wrench,3,B,3980
+0652,工业器械,工具与检测仪器,内六角扳手,Hex Key (Allen Wrench),2,B,3989
+0653,工业器械,工具与检测仪器,管钳,Pipe Wrench,2,B,3995
+0654,工业器械,工具与检测仪器,大力钳,Locking Pliers (Vise-Grip),2,B,4001
+0655,工业器械,工具与检测仪器,液压钳,Hydraulic Crimping Tool,2,B,4007
+0656,工业器械,工具与检测仪器,台虎钳,Bench Vise,2,B,4013
+0657,工业器械,工具与检测仪器,铁砧,Anvil,1,B,4019
+0658,工业器械,工具与检测仪器,撬棍,Pry Bar (Crowbar),2,A,4022
+0659,工业器械,工具与检测仪器,游标卡尺,Vernier Caliper,1,B,4028
+0660,工业器械,工具与检测仪器,外径千分尺,Outside Micrometer,1,B,4031
+0661,工业器械,工具与检测仪器,百分表,Dial Indicator,1,B,4034
+0662,工业器械,工具与检测仪器,塞尺,Feeler Gauge,2,B,4037
+0663,工业器械,工具与检测仪器,量块,Gauge Block,1,B,4043
+0664,工业器械,工具与检测仪器,水平仪,Spirit Level,3,B,4046
+0665,工业器械,工具与检测仪器,徕卡DISTO激光测距仪,Leica DISTO Laser Distance Meter,1,B,4055
+0666,工业器械,工具与检测仪器,全站仪,Total Station,2,B,4058
+0667,工业器械,工具与检测仪器,水准仪,Optical Level,2,B,4064
+0668,工业器械,工具与检测仪器,经纬仪,Theodolite,2,B,4070
+0669,工业器械,工具与检测仪器,福禄克17B+万用表,Fluke 17B+ Multimeter,1,B,4076
+0670,工业器械,工具与检测仪器,福禄克376钳形表,Fluke 376 Clamp Meter,1,B,4079
+0671,工业器械,工具与检测仪器,兆欧表,Megohmmeter (Insulation Tester),1,B,4082
+0672,工业器械,工具与检测仪器,RIGOL DS1054Z示波器,RIGOL DS1054Z Oscilloscope,3,B,4085
+0673,工业器械,工具与检测仪器,FLIR E8热像仪,FLIR E8 Thermal Imager,1,B,4094
+0674,工业器械,工具与检测仪器,超声波测厚仪,Ultrasonic Thickness Gauge,1,B,4097
+0675,工业器械,工具与检测仪器,超声波探伤仪,Ultrasonic Flaw Detector,1,B,4100
+0676,工业器械,工具与检测仪器,里氏硬度计,Leeb Hardness Tester,1,B,4103
+0677,工业器械,工具与检测仪器,洛氏硬度计,Rockwell Hardness Tester,2,B,4106
+0678,工业器械,工具与检测仪器,四合一气体检测仪,Four-in-One Gas Detector,3,A,4112
+0679,工业器械,工具与检测仪器,盖革计数器,Geiger counter,1,B,4121
+0680,工业器械,工具与检测仪器,pH计,pH meter,2,B,4124
+0682,工业器械,工具与检测仪器,分析天平,Analytical balance,2,B,4136
+0683,工业器械,工具与检测仪器,台秤,Bench scale,1,B,4142
+0684,工业器械,工具与检测仪器,压力表,Pressure gauge,1,B,4145
+0685,工业器械,工具与检测仪器,热电偶,Thermocouple,2,B,4148
+0687,电子设备与元件,计算硬件,树莓派4B,Raspberry Pi 4B,1,B,4164
+0688,电子设备与元件,计算硬件,树莓派5,Raspberry Pi 5,1,B,4167
+0689,电子设备与元件,计算硬件,树莓派Zero 2 W,Raspberry Pi Zero 2 W,1,B,4170
+0690,电子设备与元件,计算硬件,Arduino Uno R3,Arduino Uno R3,1,B,4173
+0691,电子设备与元件,计算硬件,Arduino Mega 2560,Arduino Mega 2560,1,B,4176
+0692,电子设备与元件,计算硬件,ESP32-DevKitC,ESP32-DevKitC,1,B,4179
+0693,电子设备与元件,计算硬件,ESP8266 NodeMCU,ESP8266 NodeMCU,1,B,4182
+0694,电子设备与元件,计算硬件,STM32F103C8T6,STM32F103C8T6,1,B,4185
+0695,电子设备与元件,计算硬件,STM32F407VGT6,STM32F407VGT6,1,B,4188
+0696,电子设备与元件,计算硬件,ATmega328P,ATmega328P,1,B,4191
+0697,电子设备与元件,计算硬件,RP2040,RP2040,1,B,4194
+0698,电子设备与元件,计算硬件,NVIDIA Jetson Orin Nano,NVIDIA Jetson Orin Nano,1,B,4197
+0699,电子设备与元件,计算硬件,Jetson AGX Orin,Jetson AGX Orin,1,B,4200
+0700,电子设备与元件,计算硬件,Google Coral USB加速器,Google Coral USB Accelerator,1,B,4203
+0701,电子设备与元件,计算硬件,GTX 1080 Ti,GeForce GTX 1080 Ti,1,B,4206
+0702,电子设备与元件,计算硬件,GTX 1660 Super,GeForce GTX 1660 Super,1,B,4209
+0703,电子设备与元件,计算硬件,RTX 3060,GeForce RTX 3060,1,B,4212
+0704,电子设备与元件,计算硬件,RTX 3090,GeForce RTX 3090,1,B,4215
+0707,电子设备与元件,计算硬件,RX 6800 XT,Radeon RX 6800 XT,1,B,4224
+0708,电子设备与元件,计算硬件,RX 7900 XTX,Radeon RX 7900 XTX,1,B,4227
+0709,电子设备与元件,计算硬件,Tesla V100,Tesla V100,1,B,4230
+0710,电子设备与元件,计算硬件,A100,NVIDIA A100,1,B,4233
+0711,电子设备与元件,计算硬件,H100,NVIDIA H100,1,B,4236
+0712,电子设备与元件,计算硬件,L40S,NVIDIA L40S,1,B,4239
+0713,电子设备与元件,计算硬件,AMD Instinct MI300X,AMD Instinct MI300X,1,B,4242
+0714,电子设备与元件,计算硬件,i3-12100F,Intel Core i3-12100F,1,B,4245
+0715,电子设备与元件,计算硬件,i5-12400F,Intel Core i5-12400F,1,B,4248
+0716,电子设备与元件,计算硬件,i7-13700K,Intel Core i7-13700K,1,B,4251
+0717,电子设备与元件,计算硬件,i9-14900K,Intel Core i9-14900K,1,B,4254
+0718,电子设备与元件,计算硬件,锐龙5 5600,AMD Ryzen 5 5600,1,B,4257
+0719,电子设备与元件,计算硬件,锐龙7 7800X3D,AMD Ryzen 7 7800X3D,1,B,4260
+0720,电子设备与元件,计算硬件,锐龙9 7950X,AMD Ryzen 9 7950X,1,B,4263
+0721,电子设备与元件,计算硬件,EPYC 7763,AMD EPYC 7763,1,B,4266
+0722,电子设备与元件,计算硬件,EPYC 9654,AMD EPYC 9654,1,B,4269
+0723,电子设备与元件,计算硬件,至强Gold 6338,Intel Xeon Gold 6338,1,B,4272
+0724,电子设备与元件,计算硬件,至强Platinum 8480+,Intel Xeon Platinum 8480+,1,B,4275
+0725,电子设备与元件,计算硬件,苹果MacBook Air M2,Apple MacBook Air M2,1,B,4278
+0726,电子设备与元件,计算硬件,ThinkPad X1 Carbon,ThinkPad X1 Carbon,1,B,4281
+0727,电子设备与元件,计算硬件,松下Toughbook 40,Panasonic Toughbook 40,1,B,4284
+0729,电子设备与元件,计算硬件,HPE ProLiant DL380,HPE ProLiant DL380,1,B,4290
+0730,电子设备与元件,计算硬件,群晖DS923+,Synology DS923+,1,B,4293
+0731,电子设备与元件,计算硬件,金士顿DDR4内存,Kingston DDR4 memory,1,B,4296
+0732,电子设备与元件,计算硬件,三星DDR5内存,Samsung DDR5 memory,1,B,4299
+0733,电子设备与元件,计算硬件,三星990 PRO固态硬盘,Samsung 990 PRO SSD,1,B,4302
+0734,电子设备与元件,计算硬件,西部数据SN850X,WD_BLACK SN850X NVMe SSD,1,B,4305
+0735,电子设备与元件,计算硬件,希捷酷狼机械硬盘,Seagate IronWolf HDD,1,B,4308
+0737,电子设备与元件,计算硬件,LTO-9磁带,LTO-9 tape,3,A,4314
+0738,电子设备与元件,计算硬件,闪迪U盘,SanDisk USB flash drive,1,B,4323
+0739,电子设备与元件,计算硬件,海盗船RM850x电源,Corsair RM850x Power Supply,1,B,4326
+0740,电子设备与元件,计算硬件,APC UPS不间断电源,APC UPS Uninterruptible Power Supply,1,B,4329
+0741,电子设备与元件,通信、网络与传感,宝峰UV-5R对讲机,Baofeng UV-5R Two-Way Radio,1,B,4334
+0742,电子设备与元件,通信、网络与传感,摩托罗拉GP328D,Motorola GP328D Portable Radio,1,B,4337
+0743,电子设备与元件,通信、网络与传感,海能达PD780,Hytera PD780 Portable Radio,1,B,4340
+0744,电子设备与元件,通信、网络与传感,八重洲FT-891短波电台,Yaesu FT-891 HF Transceiver,1,B,4343
+0745,电子设备与元件,通信、网络与传感,艾可慕IC-7300,Icom IC-7300 HF Transceiver,1,B,4346
+0747,电子设备与元件,通信、网络与传感,RTL-SDR接收器,RTL-SDR Receiver,2,B,4352
+0748,电子设备与元件,通信、网络与传感,铱星9575卫星电话,Iridium 9575 Satellite Phone,1,C,4358
+0749,电子设备与元件,通信、网络与传感,Thuraya XT-LITE,Thuraya XT-LITE Satellite Phone,1,C,4361
+0750,电子设备与元件,通信、网络与传感,Starlink终端,Starlink Terminal,1,B,4364
+0751,电子设备与元件,通信、网络与传感,Garmin eTrex 32x,Garmin eTrex 32x Handheld GPS,1,B,4367
+0752,电子设备与元件,通信、网络与传感,Garmin inReach Mini 2,Garmin inReach Mini 2 Satellite Communicator,1,C,4370
+0753,电子设备与元件,通信、网络与传感,Meshtastic LoRa节点,Meshtastic LoRa Node,1,B,4373
+0754,电子设备与元件,通信、网络与传感,思科Catalyst 9200交换机,Cisco Catalyst 9200 Switch,1,B,4376
+0755,电子设备与元件,通信、网络与传感,华为S5735交换机,Huawei S5735 Switch,1,B,4379
+0756,电子设备与元件,通信、网络与传感,MikroTik hEX路由器,MikroTik hEX Router,1,B,4382
+0757,电子设备与元件,通信、网络与传感,Ubiquiti UniFi接入点,Ubiquiti UniFi Access Point,1,B,4385
+0758,电子设备与元件,通信、网络与传感,单模光纤跳线,Single-Mode Fiber Patch Cord,1,B,4388
+0759,电子设备与元件,通信、网络与传感,超六类网线,Cat6A Ethernet Cable,2,A,4391
+0760,电子设备与元件,通信、网络与传感,光纤熔接机,Optical Fiber Fusion Splicer,2,B,4397
+0761,电子设备与元件,通信、网络与传感,大疆Mavic 3E,DJI Mavic 3E Drone,1,C,4403
+0762,电子设备与元件,通信、网络与传感,大疆Matrice 350 RTK,DJI Matrice 350 RTK Drone,1,C,4406
+0763,电子设备与元件,通信、网络与传感,GoPro HERO12,GoPro HERO12 Action Camera,1,C,4409
+0764,电子设备与元件,通信、网络与传感,海康威视网络摄像机,Hikvision Network Camera,1,C,4412
+0765,电子设备与元件,通信、网络与传感,Reolink太阳能摄像头,Reolink Solar-Powered Camera,1,C,4415
+0766,电子设备与元件,通信、网络与传感,HC-SR501人体传感器,HC-SR501 PIR Motion Sensor,1,B,4418
+0767,电子设备与元件,通信、网络与传感,HC-SR04超声波模块,HC-SR04 Ultrasonic Sensor Module,1,B,4421
+0768,电子设备与元件,通信、网络与传感,DHT22温湿度传感器,DHT22 Temperature and Humidity Sensor,1,B,4424
+0769,电子设备与元件,通信、网络与传感,MPU6050陀螺仪,MPU6050 Gyroscope and Accelerometer,1,B,4427
+0770,电子设备与元件,通信、网络与传感,GPS模块NEO-6M,NEO-6M GPS Module,1,B,4430
+0771,电子设备与元件,通信、网络与传感,激光雷达RPLIDAR A1,RPLIDAR A1 Laser Scanner,1,C,4433
+0773,电子设备与元件,通信、网络与传感,Kindle电纸书,Amazon Kindle E-Reader,1,B,4439
+0774,电子设备与元件,电子元件与能源,1/4W金属膜电阻,1/4W Metal Film Resistor,2,A,4444
+0775,电子设备与元件,电子元件与能源,电解电容,Electrolytic Capacitor,3,B,4450
+0776,电子设备与元件,电子元件与能源,MLCC陶瓷电容,MLCC Ceramic Capacitor,3,B,4459
+0777,电子设备与元件,电子元件与能源,钽电容,Tantalum Capacitor,2,B,4468
+0778,电子设备与元件,电子元件与能源,工字电感,Axial Lead Inductor,2,B,4474
+0779,电子设备与元件,电子元件与能源,1N4007二极管,1N4007 Rectifier Diode,2,B,4480
+0780,电子设备与元件,电子元件与能源,1N5819肖特基二极管,1N5819 Schottky Diode,2,B,4486
+0781,电子设备与元件,电子元件与能源,2N2222三极管,2N2222 NPN Transistor,2,B,4492
+0782,电子设备与元件,电子元件与能源,S8050三极管,S8050 NPN Transistor,2,B,4498
+0783,电子设备与元件,电子元件与能源,IRF540N场效应管,IRF540N Power MOSFET,2,B,4504
+0784,电子设备与元件,电子元件与能源,IGBT模块,IGBT Module,3,B,4510
+0785,电子设备与元件,电子元件与能源,LM7805稳压器,LM7805 Voltage Regulator,2,B,4519
+0786,电子设备与元件,电子元件与能源,LM317稳压器,LM317 Adjustable Voltage Regulator,2,B,4525
+0787,电子设备与元件,电子元件与能源,NE555定时器,NE555 Timer IC,2,B,4531
+0788,电子设备与元件,电子元件与能源,LM358运放,LM358 Operational Amplifier,2,B,4537
+0789,电子设备与元件,电子元件与能源,74HC595芯片,74HC595 Shift Register,2,B,4543
+0790,电子设备与元件,电子元件与能源,继电器SRD-05VDC,SRD-05VDC Relay,2,B,4549
+0791,电子设备与元件,电子元件与能源,保险丝,Fuse,2,B,4555
+0792,电子设备与元件,电子元件与能源,空气开关,Miniature Circuit Breaker,2,B,4561
+0793,电子设备与元件,电子元件与能源,漏电保护器,Residual Current Device,2,B,4567
+0794,电子设备与元件,电子元件与能源,面包板,Breadboard,1,B,4573
+0795,电子设备与元件,电子元件与能源,洞洞板,Perfboard,1,B,4576
+0796,电子设备与元件,电子元件与能源,覆铜板,Copper-Clad Laminate,2,B,4579
+0797,电子设备与元件,电子元件与能源,三星30Q电芯,Samsung INR18650-30Q Battery Cell,1,B,4585
+0798,电子设备与元件,电子元件与能源,松下NCR18650B,Panasonic NCR18650B Battery Cell,1,B,4588
+0799,电子设备与元件,电子元件与能源,Molicel P45B,Molicel P45B Lithium-Ion Battery Cell,1,B,4591
+0801,电子设备与元件,电子元件与能源,12V铅酸蓄电池,12V Lead-Acid Battery,2,B,4597
+0802,电子设备与元件,电子元件与能源,爱乐普AA镍氢电池,Eneloop AA Ni-MH Rechargeable Battery,1,B,4603
+0803,电子设备与元件,电子元件与能源,南孚碱性电池,Nanfu Alkaline Battery,2,B,4606
+0806,电子设备与元件,电子元件与能源,单晶硅太阳能板,Monocrystalline Silicon Solar Panel,2,B,4624
+0807,电子设备与元件,电子元件与能源,MPPT太阳能控制器,MPPT Solar Charge Controller,2,B,4630
+0808,电子设备与元件,电子元件与能源,纯正弦波逆变器,Pure Sine Wave Inverter,2,B,4636
+0809,电子设备与元件,电子元件与能源,EcoFlow DELTA 2储能电源,EcoFlow DELTA 2 Portable Power Station,1,B,4642
+0810,电子设备与元件,电子元件与能源,18650充电器,18650 Battery Charger,1,B,4645
+0811,电子设备与元件,电子元件与能源,锂电保护板BMS,Lithium Battery Protection Board (BMS),2,B,4648
+0812,农业,粮食与经济作物种子,水稻种,Rice Seed,2,A,4658
+0813,农业,粮食与经济作物种子,冬小麦种,Winter Wheat Seed,2,A,4664
+0814,农业,粮食与经济作物种子,春小麦种,Spring Wheat Seed,2,A,4670
+0815,农业,粮食与经济作物种子,大麦种,Barley Seed,2,A,4676
+0816,农业,粮食与经济作物种子,青稞种,Highland Barley Seed,1,A,4682
+0817,农业,粮食与经济作物种子,燕麦种,Oat Seed,1,A,4685
+0818,农业,粮食与经济作物种子,黑麦种,Rye Seed,1,A,4688
+0819,农业,粮食与经济作物种子,荞麦种,Buckwheat Seed,1,A,4691
+0820,农业,粮食与经济作物种子,藜麦种,Quinoa Seed,1,A,4694
+0821,农业,粮食与经济作物种子,玉米种,Maize (Corn) Seed,3,A,4697
+0822,农业,粮食与经济作物种子,高粱种,Sorghum Seed,1,A,4706
+0823,农业,粮食与经济作物种子,谷子种,Foxtail Millet Seed,1,A,4709
+0824,农业,粮食与经济作物种子,黍子种,Proso Millet Seed,1,A,4712
+0825,农业,粮食与经济作物种子,大豆种,Soybean Seed,3,A,4715
+0826,农业,粮食与经济作物种子,绿豆种,Mung Bean Seed,1,A,4724
+0827,农业,粮食与经济作物种子,红豆种,Adzuki Bean Seed,1,A,4727
+0828,农业,粮食与经济作物种子,蚕豆种,Broad Bean (Faba Bean) Seed,1,A,4730
+0829,农业,粮食与经济作物种子,豌豆种,Pea Seed,2,A,4733
+0830,农业,粮食与经济作物种子,鹰嘴豆种,Chickpea Seed,1,A,4739
+0831,农业,粮食与经济作物种子,扁豆种,Lentil Seed,1,A,4742
+0832,农业,粮食与经济作物种子,花生种,Peanut Seed,1,A,4745
+0833,农业,粮食与经济作物种子,油菜种,Rapeseed Seed,2,A,4748
+0834,农业,粮食与经济作物种子,向日葵种,Sunflower Seed,2,A,4754
+0835,农业,粮食与经济作物种子,芝麻种,Sesame Seed,1,A,4760
+0836,农业,粮食与经济作物种子,胡麻种,Oil Flax Seed,1,A,4763
+0837,农业,粮食与经济作物种子,棉花种,Cotton Seed,2,A,4766
+0840,农业,粮食与经济作物种子,甘蔗种,Sugarcane Seed Cane,1,A,4778
+0846,农业,粮食与经济作物种子,马铃薯种薯种,Potato Seed Tuber,2,A,4808
+0847,农业,粮食与经济作物种子,甘薯种苗种,Sweet Potato Seedling,1,B,4814
+0854,农业,蔬果与药用植物,番茄,Tomato Seed,2,A,4849
+0859,农业,蔬果与药用植物,南瓜,Pumpkin,2,B,4879
+0860,农业,蔬果与药用植物,冬瓜,Wax Gourd,2,B,4885
+0861,农业,蔬果与药用植物,丝瓜,Luffa,2,B,4891
+0863,农业,蔬果与药用植物,西葫芦,Zucchini,2,B,4903
+0864,农业,蔬果与药用植物,西瓜,Watermelon,2,B,4909
+0865,农业,蔬果与药用植物,甜瓜,Melon,2,B,4915
+0866,农业,蔬果与药用植物,大白菜,Chinese Cabbage,2,B,4921
+0867,农业,蔬果与药用植物,小白菜,Pak Choi,2,B,4927
+0869,农业,蔬果与药用植物,花椰菜,Cauliflower,2,B,4939
+0870,农业,蔬果与药用植物,西兰花,Broccoli,2,B,4945
+0871,农业,蔬果与药用植物,菠菜,Spinach,2,B,4951
+0872,农业,蔬果与药用植物,生菜,Lettuce,2,B,4957
+0873,农业,蔬果与药用植物,芹菜,Celery,2,B,4963
+0874,农业,蔬果与药用植物,韭菜,Chinese Chives,2,B,4969
+0875,农业,蔬果与药用植物,大葱,Welsh Onion,2,B,4975
+0876,农业,蔬果与药用植物,洋葱,Onion,2,B,4981
+0877,农业,蔬果与药用植物,大蒜,Garlic,2,B,4987
+0878,农业,蔬果与药用植物,生姜,Ginger,1,B,4993
+0879,农业,蔬果与药用植物,白萝卜,Daikon Radish,2,B,4996
+0880,农业,蔬果与药用植物,胡萝卜,Carrot,2,B,5002
+0881,农业,蔬果与药用植物,芜菁,Turnip,1,B,5008
+0882,农业,蔬果与药用植物,四季豆,Snap Bean,1,B,5011
+0883,农业,蔬果与药用植物,豇豆,Cowpea,1,B,5014
+0884,农业,蔬果与药用植物,秋葵,Okra,1,B,5017
+0885,农业,蔬果与药用植物,莲藕,Lotus Root,1,B,5020
+0886,农业,蔬果与药用植物,香菇菌种,Shiitake Mushroom Spawn,1,B,5023
+0889,农业,蔬果与药用植物,草莓,Strawberry,1,B,5032
+0890,农业,蔬果与药用植物,苹果树苗,Apple Sapling,1,B,5035
+0896,农业,蔬果与药用植物,葡萄藤苗,Grapevine Seedling,1,B,5053
+0902,农业,蔬果与药用植物,人参,Ginseng,1,B,5071
+0903,农业,蔬果与药用植物,三七,Notoginseng,1,B,5074
+0904,农业,蔬果与药用植物,甘草,Licorice,1,B,5077
+0905,农业,蔬果与药用植物,黄芪,Astragalus,1,B,5080
+0906,农业,蔬果与药用植物,当归,Chinese Angelica,1,B,5083
+0908,农业,蔬果与药用植物,金银花,Honeysuckle,1,B,5089
+0909,农业,蔬果与药用植物,薄荷,Mint,1,B,5092
+0910,农业,蔬果与药用植物,芦荟,Aloe,1,B,5095
+0911,农业,蔬果与药用植物,青蒿,Sweet Wormwood,1,B,5098
+0912,农业,蔬果与药用植物,洋甘菊,Chamomile,1,B,5101
+0913,农业,蔬果与药用植物,紫锥菊,Echinacea,1,B,5104
+0914,农业,畜禽水产,荷斯坦奶牛,Holstein Dairy Cow,1,B,5109
+0915,农业,畜禽水产,西门塔尔牛,Simmental Cattle,1,B,5112
+0917,农业,畜禽水产,水牛,Water Buffalo,1,A,5118
+0918,农业,畜禽水产,杜洛克猪,Duroc Pig,1,B,5121
+0921,农业,畜禽水产,波尔山羊,Boer goat,1,B,5130
+0923,农业,畜禽水产,小尾寒羊,Small-tailed Han sheep,1,B,5136
+0925,农业,畜禽水产,蒙古马,Mongolian horse,1,B,5142
+0926,农业,畜禽水产,骡,Mule,1,B,5145
+0927,农业,畜禽水产,驴,Donkey,1,B,5148
+0928,农业,畜禽水产,新西兰白兔,New Zealand White rabbit,1,B,5151
+0929,农业,畜禽水产,来航鸡,Leghorn chicken,1,B,5154
+0930,农业,畜禽水产,洛岛红鸡,Rhode Island Red chicken,1,B,5157
+0932,农业,畜禽水产,北京鸭,Peking duck,1,B,5163
+0934,农业,畜禽水产,狮头鹅,Lion-head goose,1,B,5169
+0935,农业,畜禽水产,火鸡,Turkey,1,B,5172
+0936,农业,畜禽水产,鹌鹑,Quail,1,B,5175
+0937,农业,畜禽水产,肉鸽,Meat pigeon,1,B,5178
+0938,农业,畜禽水产,意大利蜜蜂,Italian honeybee,1,B,5181
+0939,农业,畜禽水产,中华蜜蜂,Chinese honeybee,1,B,5184
+0940,农业,畜禽水产,家蚕,Silkworm,1,B,5187
+0941,农业,畜禽水产,草鱼苗,Grass carp fry,1,B,5190
+0946,农业,畜禽水产,小龙虾,Red swamp crayfish,1,B,5205
+0947,农业,畜禽水产,德国牧羊犬,German Shepherd Dog,1,B,5208
+0948,农业,畜禽水产,边境牧羊犬,Border Collie,1,B,5211
+0949,农业,农资与农机,尿素,Urea,2,B,5216
+0950,农业,农资与农机,磷酸二铵,Diammonium phosphate (DAP),2,B,5222
+0951,农业,农资与农机,过磷酸钙,Calcium superphosphate,1,B,5228
+0952,农业,农资与农机,氯化钾肥,Potassium chloride fertilizer,2,B,5231
+0953,农业,农资与农机,硫酸钾,Potassium sulfate,2,B,5237
+0956,农业,农资与农机,腐熟堆肥,Composted manure,1,B,5255
+0957,农业,农资与农机,蚯蚓粪,Vermicompost,1,B,5258
+0958,农业,农资与农机,生石灰,Quicklime,2,B,5261
+0959,农业,农资与农机,硫磺粉,Sulfur powder,2,A,5267
+0960,农业,农资与农机,波尔多液,Bordeaux mixture,2,B,5273
+0961,农业,农资与农机,苏云金杆菌,Bacillus thuringiensis (Bt),1,B,5279
+0964,农业,农资与农机,多菌灵,Carbendazim,2,B,5288
+0966,农业,农资与农机,草甘膦,Glyphosate,1,B,5297
+0969,农业,农资与农机,农用地膜,Agricultural mulch film,1,A,5306
+0971,农业,农资与农机,滴灌带,Drip irrigation tape,1,A,5312
+0972,农业,农资与农机,喷灌头,Sprinkler head,1,B,5315
+0973,农业,农资与农机,背负式喷雾器,Knapsack sprayer,1,B,5318
+0974,农业,农资与农机,大疆T50植保无人机,DJI T50 agricultural drone,1,C,5321
+0975,农业,农资与农机,东方红拖拉机,Dongfanghong tractor,1,C,5324
+0977,农业,农资与农机,久保田收割机,Kubota harvester,1,C,5330
+0978,农业,农资与农机,插秧机,Rice transplanter,2,A,5333
+0980,农业,农资与农机,旋耕机,Rotary Tiller,1,B,5342
+0982,农业,农资与农机,脱粒机,Thresher,1,B,5348
+0983,农业,农资与农机,碾米机,Rice Milling Machine,1,C,5351
+0984,农业,农资与农机,磨面机,Flour Mill,1,A,5354
+0985,农业,农资与农机,榨油机,Oil Press,1,A,5357
+0987,农业,农资与农机,鸡蛋孵化器,Egg Incubator,1,B,5363
+0989,农业,农资与农机,锄头,Hoe,1,B,5369
+0990,农业,农资与农机,铁锹,Shovel,1,B,5372
+0991,农业,农资与农机,钉耙,Garden Rake,1,B,5375
+0993,农业,农资与农机,修枝剪,Pruning Shears,2,B,5381
+0994,农业,农资与农机,嫁接刀,Grafting Knife,1,B,5387
+0995,生物科技,实验仪器,光学显微镜,Optical Microscope,3,C,5394
+0996,生物科技,实验仪器,体视显微镜,Stereo Microscope,3,C,5403
+0997,生物科技,实验仪器,荧光显微镜,Fluorescence Microscope,3,C,5412
+0998,生物科技,实验仪器,透射电子显微镜,Transmission Electron Microscope (TEM),2,C,5421
+1000,生物科技,实验仪器,Eppendorf移液器,Eppendorf Pipette,1,B,5436
+1001,生物科技,实验仪器,Gilson Pipetman移液器,Gilson Pipetman Pipette,1,B,5439
+1002,生物科技,实验仪器,台式高速离心机,Benchtop High-Speed Centrifuge,2,C,5442
+1003,生物科技,实验仪器,超速离心机,Ultracentrifuge,2,B,5448
+1004,生物科技,实验仪器,Bio-Rad T100 PCR仪,Bio-Rad T100 Thermal Cycler,1,B,5454
+1005,生物科技,实验仪器,ABI 7500荧光定量PCR仪,ABI 7500 Real-Time PCR System,1,B,5457
+1006,生物科技,实验仪器,凝胶电泳仪,Gel Electrophoresis System,2,A,5460
+1007,生物科技,实验仪器,凝胶成像系统,Gel Imaging System,2,A,5466
+1008,生物科技,实验仪器,Illumina MiSeq测序仪,Illumina MiSeq Sequencer,1,B,5472
+1009,生物科技,实验仪器,Illumina NovaSeq X测序仪,Illumina NovaSeq X Sequencer,1,B,5475
+1010,生物科技,实验仪器,Oxford Nanopore MinION,Oxford Nanopore MinION,1,B,5478
+1011,生物科技,实验仪器,NanoDrop分光光度计,NanoDrop Spectrophotometer,1,B,5481
+1012,生物科技,实验仪器,酶标仪,Microplate Reader,3,B,5484
+1013,生物科技,实验仪器,流式细胞仪,Flow Cytometer,2,B,5493
+1014,生物科技,实验仪器,高效液相色谱仪,High-Performance Liquid Chromatograph (HPLC),3,B,5499
+1015,生物科技,实验仪器,气相色谱质谱联用仪,Gas Chromatography-Mass Spectrometer (GC-MS),3,A,5508
+1016,生物科技,实验仪器,MALDI-TOF质谱仪,MALDI-TOF Mass Spectrometer,2,B,5517
+1017,生物科技,实验仪器,二氧化碳培养箱,CO2 Incubator,2,B,5523
+1018,生物科技,实验仪器,恒温摇床,Constant-Temperature Shaker,2,B,5529
+1019,生物科技,实验仪器,生物安全柜A2型,Class II A2 Biosafety Cabinet,3,B,5535
+1020,生物科技,实验仪器,超净工作台,Clean Bench,2,B,5544
+1021,生物科技,实验仪器,高压灭菌锅,Autoclave,3,B,5550
+1022,生物科技,实验仪器,超低温冰箱-80℃,−80 °C Ultra-Low Temperature Freezer,3,B,5559
+1023,生物科技,实验仪器,液氮罐,Liquid Nitrogen Tank,3,B,5568
+1024,生物科技,实验仪器,冷冻干燥机,Freeze Dryer (Lyophilizer),2,B,5577
+1025,生物科技,实验仪器,生物反应器,Bioreactor,3,B,5583
+1026,生物科技,实验仪器,发酵罐,Fermenter / Bioreactor,3,B,5592
+1028,生物科技,实验仪器,超声破碎仪,Ultrasonic Homogenizer,2,B,5604
+1029,生物科技,实验仪器,磁力搅拌器,Magnetic Stirrer,2,B,5610
+1030,生物科技,实验仪器,涡旋振荡器,Vortex Mixer,2,B,5616
+1031,生物科技,实验仪器,恒温水浴锅,Water Bath,3,A,5622
+1032,生物科技,实验仪器,电子天平,Electronic Balance,2,B,5631
+1034,生物科技,实验仪器,DNA合成仪,DNA Synthesizer,2,B,5640
+1035,生物科技,试剂与耗材,Taq DNA聚合酶,Taq DNA Polymerase,2,B,5648
+1036,生物科技,试剂与耗材,逆转录酶,Reverse Transcriptase,2,B,5654
+1037,生物科技,试剂与耗材,T4 DNA连接酶,T4 DNA Ligase,2,B,5660
+1038,生物科技,试剂与耗材,EcoRI限制酶,EcoRI Restriction Enzyme,2,B,5666
+1039,生物科技,试剂与耗材,BamHI限制酶,BamHI Restriction Enzyme,2,B,5672
+1041,生物科技,试剂与耗材,CRISPR-Cas9蛋白,CRISPR-Cas9 Protein,3,B,5684
+1042,生物科技,试剂与耗材,引导RNA,Guide RNA (gRNA),2,B,5693
+1043,生物科技,试剂与耗材,引物,Primer,3,B,5699
+1044,生物科技,试剂与耗材,dNTP混合液,dNTP Mix,2,B,5708
+1045,生物科技,试剂与耗材,蛋白酶K,Proteinase K,2,B,5714
+1046,生物科技,试剂与耗材,胰蛋白酶,Trypsin,2,B,5720
+1047,生物科技,试剂与耗材,溶菌酶,Lysozyme,2,B,5726
+1048,生物科技,试剂与耗材,DNA提取试剂盒,DNA Extraction Kit,3,B,5732
+1049,生物科技,试剂与耗材,RNA提取试剂盒,RNA Extraction Kit,3,B,5741
+1050,生物科技,试剂与耗材,质粒pUC19,pUC19 Plasmid,2,B,5750
+1051,生物科技,试剂与耗材,质粒pBR322,pBR322 Plasmid,2,B,5756
+1052,生物科技,试剂与耗材,大肠杆菌DH5α,E. coli DH5α,3,B,5762
+1053,生物科技,试剂与耗材,大肠杆菌BL21,E. coli BL21,3,B,5771
+1054,生物科技,试剂与耗材,酿酒酵母,Saccharomyces cerevisiae,2,B,5780
+1055,生物科技,试剂与耗材,毕赤酵母,Pichia pastoris,2,B,5786
+1056,生物科技,试剂与耗材,HeLa细胞系,HeLa Cell Line,3,B,5792
+1057,生物科技,试剂与耗材,CHO细胞系,CHO Cell Line,3,B,5801
+1059,生物科技,试剂与耗材,DMEM培养基,DMEM Medium,2,B,5816
+1060,生物科技,试剂与耗材,RPMI 1640培养基,RPMI 1640 Medium,2,B,5822
+1061,生物科技,试剂与耗材,胎牛血清,Fetal Bovine Serum (FBS),3,B,5828
+1063,生物科技,试剂与耗材,琼脂糖,Agarose,3,B,5843
+1064,生物科技,试剂与耗材,琼脂粉,Agar Powder,3,A,5852
+1065,生物科技,试剂与耗材,PBS缓冲液,PBS Buffer,2,B,5861
+1066,生物科技,试剂与耗材,Tris碱,Tris Base,2,B,5867
+1067,生物科技,试剂与耗材,EDTA,EDTA,2,B,5873
+1068,生物科技,试剂与耗材,SDS,SDS,3,B,5879
+1069,生物科技,试剂与耗材,丙烯酰胺,Acrylamide,3,B,5888
+1070,生物科技,试剂与耗材,考马斯亮蓝,Coomassie Brilliant Blue,3,B,5897
+1071,生物科技,试剂与耗材,革兰染色液,Gram Stain Kit,3,B,5906
+1072,生物科技,试剂与耗材,培养皿,Petri Dish,2,B,5915
+1073,生物科技,试剂与耗材,离心管,Centrifuge Tube,2,C,5921
+1074,生物科技,试剂与耗材,移液枪头,Pipette Tip,3,B,5927
+1075,生物科技,试剂与耗材,96孔板,96-Well Plate,3,B,5936
+1076,生物科技,试剂与耗材,PCR八联管,PCR 8-Strip Tubes,2,B,5945
+1077,生物科技,试剂与耗材,冻存管,Cryovial,3,B,5951
+1078,生物科技,试剂与耗材,滤膜0.22μm,0.22 μm Filter Membrane,3,B,5960
+1079,生物科技,试剂与耗材,载玻片,Microscope Slide,3,C,5969
+1080,生物科技,试剂与耗材,盖玻片,Coverslip,3,B,5978
+1081,生物科技,试剂与耗材,锥形瓶,Conical Flask,3,B,5987
+1082,生物科技,试剂与耗材,量筒,Measuring Cylinder,2,B,5996
+1083,生物科技,试剂与耗材,烧杯,Beaker,3,B,6002
+1084,生物科技,试剂与耗材,单克隆抗体（原研药）,Monoclonal Antibody (Originator),4,B,6011
+1086,生物科技,试剂与耗材,胶体金试纸,Colloidal Gold Test Strip,2,B,6029
+1087,生物科技,试剂与耗材,益生菌冻干粉,Probiotic Freeze-Dried Powder,2,A,6035
+1088,生物科技,试剂与耗材,青霉菌菌种,Penicillium Culture,2,B,6041
+1089,生物科技,试剂与耗材,根瘤菌剂,Rhizobium Inoculant,2,B,6047
+1090,贵重物品,贵金属与宝石,投资金条,Investment Gold Bar,3,A,6057
+1091,贵重物品,贵金属与宝石,投资银锭,Investment Silver Ingot,2,A,6066
+1092,贵重物品,贵金属与宝石,熊猫金币,Panda Gold Coin,1,A,6072
+1096,贵重物品,贵金属与宝石,南非克鲁格金币,South African Krugerrand,1,A,6084
+1101,贵重物品,贵金属与宝石,铑粉,Rhodium powder,2,A,6105
+1102,贵重物品,贵金属与宝石,钻石,Diamond,2,A,6111
+1103,贵重物品,贵金属与宝石,红宝石,Ruby,1,A,6117
+1104,贵重物品,贵金属与宝石,蓝宝石,Sapphire,2,A,6120
+1105,贵重物品,贵金属与宝石,祖母绿,Emerald,1,A,6126
+1108,贵重物品,贵金属与宝石,帕拉伊巴碧玺,Paraiba tourmaline,1,A,6135
+1109,贵重物品,贵金属与宝石,沙弗莱石,Tsavorite,1,A,6138
+1110,贵重物品,贵金属与宝石,坦桑石,Tanzanite,1,A,6141
+1111,贵重物品,贵金属与宝石,尖晶石,Spinel,1,A,6144
+1112,贵重物品,贵金属与宝石,欧泊,Opal,1,A,6147
+1113,贵重物品,贵金属与宝石,海蓝宝石,Aquamarine,1,A,6150
+1119,贵重物品,贵金属与宝石,绿松石,Turquoise,1,A,6168
+1120,贵重物品,贵金属与宝石,青金石,Lapis lazuli,1,A,6171
+1121,贵重物品,贵金属与宝石,南红玛瑙,Southern Red Agate,1,A,6174
+1122,贵重物品,贵金属与宝石,蜜蜡,Beeswax amber,1,A,6177
+1125,贵重物品,贵金属与宝石,南洋珍珠,South Sea pearl,1,A,6186
+1127,贵重物品,贵金属与宝石,鸡血石,Chicken-blood stone,1,A,6192
+1130,贵重物品,腕表与奢侈品,劳力士潜航者型,Rolex Submariner,1,A,6203
+1132,贵重物品,腕表与奢侈品,劳力士日志型,Rolex Datejust,1,A,6209
+1134,贵重物品,腕表与奢侈品,百达翡丽Calatrava,Patek Philippe Calatrava,1,A,6215
+1136,贵重物品,腕表与奢侈品,江诗丹顿纵横四海,Vacheron Constantin Overseas,1,A,6221
+1137,贵重物品,腕表与奢侈品,积家Reverso,Jaeger-LeCoultre Reverso,1,A,6224
+1139,贵重物品,腕表与奢侈品,欧米茄海马,Omega Seamaster,1,A,6230
+1140,贵重物品,腕表与奢侈品,卡地亚Tank,Cartier Tank,1,A,6233
+1143,贵重物品,腕表与奢侈品,精工5号,Seiko 5,1,A,6242
+1144,贵重物品,腕表与奢侈品,卡西欧F-91W,Casio F-91W,1,A,6245
+1149,贵重物品,腕表与奢侈品,蒂芙尼六爪钻戒,Tiffany & Co. six-prong diamond ring,1,A,6260
+1150,贵重物品,腕表与奢侈品,爱马仕Birkin包,Hermès Birkin bag,1,A,6263
+1152,贵重物品,腕表与奢侈品,路易威登Speedy,Louis Vuitton Speedy,1,A,6269
+1153,贵重物品,腕表与奢侈品,Zippo打火机,Zippo lighter,1,A,6272
+1155,贵重物品,腕表与奢侈品,万宝龙149钢笔,Montblanc 149 fountain pen,1,A,6278
+1158,贵重物品,腕表与奢侈品,五粮液,Wuliangye,1,A,6287
+1159,贵重物品,腕表与奢侈品,麦卡伦18年威士忌,The Macallan 18 Year Old whisky,1,A,6290
+1161,贵重物品,腕表与奢侈品,高希霸雪茄,Cohiba Cigars,1,A,6296
+1163,贵重物品,腕表与奢侈品,长白山野山参,Changbai Mountain Wild Ginseng,1,A,6302
+1164,贵重物品,腕表与奢侈品,冬虫夏草,Cordyceps (Chinese Caterpillar Fungus),1,A,6305
+1166,贵重物品,腕表与奢侈品,天然麝香,Natural Musk,1,A,6311
+1169,贵重物品,腕表与奢侈品,黄花梨木料,Huanghuali Wood,1,A,6320
+1170,收藏品,邮票钱币,庚申年猴票,1980 Year of the Monkey Stamp (T46),1,B,6327
+1172,收藏品,邮票钱币,红印花小壹圆,Red Revenue Small One Dollar,1,B,6333
+1173,收藏品,邮票钱币,黑便士邮票,Penny Black,1,B,6336
+1174,收藏品,邮票钱币,祖国山河一片红,Motherland's Rivers and Mountains Are All Red,1,B,6339
+1175,收藏品,邮票钱币,全国山河一片红,The Whole Country Is Red,1,B,6342
+1176,收藏品,邮票钱币,梅兰芳舞台艺术小型张,Mei Lanfang Stage Art Souvenir Sheet,1,A,6345
+1178,收藏品,邮票钱币,袁大头三年银元,Yuan Shikai Silver Dollar (Year 3),1,B,6351
+1180,收藏品,邮票钱币,孙中山开国纪念币,Sun Yat-sen Founding of the Republic Commemorative Coin,1,A,6357
+1182,收藏品,邮票钱币,光绪元宝,Guangxu Yuanbao,1,B,6363
+1183,收藏品,邮票钱币,大清银币宣统三年,"Great Qing Silver Coin, Xuantong Year 3",1,A,6366
+1188,收藏品,邮票钱币,第一套人民币,First Series Renminbi,1,B,6381
+1189,收藏品,邮票钱币,第二套人民币大黑十,Second Series Renminbi 10 Yuan (Black Ten),1,B,6384
+1190,收藏品,邮票钱币,第三套人民币背绿一角,Third Series Renminbi 1 Jiao (Back Green),1,B,6387
+1192,收藏品,邮票钱币,建国钞,50th Anniversary of the Founding of the PRC Commemorative Note,1,B,6393
+1193,收藏品,邮票钱币,龙钞,Year 2000 Millennium Dragon Commemorative Note,1,B,6396
+1195,收藏品,邮票钱币,半两钱,Ban Liang Coin,1,A,6402
+1197,收藏品,邮票钱币,开元通宝,Kaiyuan Tongbao,1,B,6408
+1203,收藏品,邮票钱币,咸丰大钱,Xianfeng Large Cash Coins,1,B,6426
+1206,收藏品,现代收藏,1952年Topps米奇·曼托球星卡,1952 Topps Mickey Mantle Baseball Card,1,B,6437
+1208,收藏品,现代收藏,黑胶《Abbey Road》,"Vinyl LP ""Abbey Road""",1,B,6443
+1209,收藏品,现代收藏,黑胶《Thriller》,"Vinyl LP ""Thriller""",1,B,6446
+1211,收藏品,现代收藏,任天堂Game Boy初代,Nintendo Game Boy (Original),1,B,6452
+1212,收藏品,现代收藏,红白机Famicom,Nintendo Famicom (Family Computer),1,B,6455
+1213,收藏品,现代收藏,雅达利2600,Atari 2600,1,B,6458
+1215,收藏品,现代收藏,苹果Apple II,Apple II,1,B,6464
+1216,收藏品,现代收藏,初代Macintosh 128K,Original Macintosh 128K,1,B,6467
+1217,收藏品,现代收藏,第一代iPhone,First-Generation iPhone,1,B,6470
+1218,收藏品,现代收藏,IBM Model M键盘,IBM Model M Keyboard,1,B,6473
+1219,收藏品,现代收藏,徕卡M3相机,Leica M3 Camera,1,C,6476
+1221,收藏品,现代收藏,尼康F,Nikon F,1,B,6482
+1222,收藏品,现代收藏,宝丽来SX-70,Polaroid SX-70,1,B,6485
+1225,收藏品,现代收藏,打字机Olivetti Lettera 32,Olivetti Lettera 32 Typewriter,1,B,6494
+1226,收藏品,现代收藏,缝纫机胜家201K,Singer 201K Sewing Machine,1,C,6497
+1229,收藏品,现代收藏,红灯牌收音机,Red Lantern Radio,1,B,6506
+1230,收藏品,现代收藏,上海牌手表,Shanghai Watch,1,B,6509
+1234,收藏品,现代收藏,军用水壶,Military Canteen,1,B,6521
+1235,收藏品,现代收藏,粮票,Grain Coupon,1,A,6524
+1241,收藏品,现代收藏,Fender Stratocaster 1954,Fender Stratocaster 1954,1,B,6542
+1242,收藏品,现代收藏,施坦威D-274钢琴,Steinway D-274 Piano,1,B,6545
+1244,古董,中国器物,商周青铜鼎,Shang-Zhou Bronze Ding Cauldron,1,B,6555
+1245,古董,中国器物,青铜爵,Bronze Jue Wine Vessel,1,A,6558
+1248,古董,中国器物,青铜觚,Bronze Gu Goblet,1,B,6567
+1249,古董,中国器物,编钟,Bianzhong Chime Bells,1,B,6570
+1255,古董,中国器物,汉画像砖,Han Pictorial Brick,1,A,6588
+1258,古董,中国器物,越窑青瓷,Yue Kiln Celadon,1,B,6597
+1259,古董,中国器物,邢窑白瓷,Xing Kiln White Porcelain,1,B,6600
+1261,古董,中国器物,官窑瓶,Guan Kiln Vase,1,B,6606
+1268,古董,中国器物,磁州窑枕,Cizhou Kiln Pillow,1,B,6627
+1282,古董,中国器物,鼻烟壶,Snuff Bottle,1,A,6669
+1283,古董,中国器物,象棋残局谱,Xiangqi Endgame Manual,1,B,6672
+1284,古董,中国器物,端砚,Duan Inkstone,1,B,6675
+1288,古董,中国器物,徽墨,Huizhou Ink Stick,1,A,6687
+1289,古董,中国器物,湖笔,Huzhou Brush,1,B,6690
+1296,古董,中国器物,蜀锦,Shu Brocade,1,B,6711
+1297,古董,中国器物,缂丝,Kesi Silk Tapestry,1,B,6714
+1301,古董,中国器物,甲骨片,Oracle Bone Fragment,1,B,6726
+1304,古董,中国器物,线装《永乐大典》零册,Thread-bound Volume of the Yongle Dadian,1,B,6735
+1309,古董,书画名作与世界古物,《祭侄文稿》,Draft of a Memorial to My Nephew,1,B,6752
+1314,古董,书画名作与世界古物,《步辇图》,Emperor Taizong Receiving the Tibetan Envoy,1,B,6767
+1319,古董,书画名作与世界古物,张大千泼彩山水,Zhang Daqian's Splashed-color Landscape,1,B,6782
+1323,古董,书画名作与世界古物,《向日葵》,Sunflowers,1,B,6794
+1325,古董,书画名作与世界古物,《神奈川冲浪里》,The Great Wave off Kanagawa,1,B,6800
+1327,古董,书画名作与世界古物,纳芙蒂蒂胸像,Bust of Nefertiti,1,B,6806
+1328,古董,书画名作与世界古物,图坦卡蒙黄金面具,Mask of Tutankhamun,1,B,6809
+1329,古董,书画名作与世界古物,安提基特拉机械,Antikythera Mechanism,1,B,6812
+1332,古董,书画名作与世界古物,拜占庭索利都斯金币,Byzantine Solidus,1,B,6821
+1336,古董,书画名作与世界古物,威尼斯玻璃器,Venetian Glassware,1,B,6833
+1340,古董,书画名作与世界古物,路易十五式座钟,Louis XV-style Mantel Clock,1,B,6845
+1341,古董,书画名作与世界古物,航海六分仪,Marine Sextant,1,B,6848
+1351,古董,中国国宝级文物,四羊方尊,Four-Ram Square Zun,1,B,6880
+1358,古董,中国国宝级文物,吴王夫差矛,"Spear of Fuchai, King of Wu",1,B,6901
+1366,古董,中国国宝级文物,秦陵铜车马,Bronze Chariot and Horses of the Qin Mausoleum,1,B,6925
+1369,古董,中国国宝级文物,三星堆青铜神树,Sanxingdui Bronze Sacred Tree,1,B,6934
+1371,古董,中国国宝级文物,三星堆黄金权杖,Sanxingdui Gold Scepter,1,B,6940
+1374,古董,中国国宝级文物,鹰形陶鼎,Pottery Ding in the Shape of an Eagle,1,B,6949
+1375,古董,中国国宝级文物,鹳鱼石斧图彩陶缸,"Painted Pottery Jar with Stork, Fish and Stone Axe",1,B,6952
+1376,古董,中国国宝级文物,贾湖骨笛,Jiahu Bone Flute,1,B,6955
+1382,古董,中国国宝级文物,舞马衔杯纹银壶,Silver Flask with Dancing Horse Holding a Cup,1,B,6973
+1384,古董,中国国宝级文物,葡萄花鸟纹银香囊,Silver Perfume Pendant with Grape and Bird Design,1,B,6979
+1386,古董,中国国宝级文物,昭陵六骏石刻,Stone Reliefs of the Six Steeds of Zhaoling,1,B,6985
+1387,古董,中国国宝级文物,大秦景教流行中国碑,Nestorian Stele (Xi'an Stele),1,B,6988
+1388,古董,中国国宝级文物,石台孝经,Stone Terrace Classic of Filial Piety,1,B,6991
+1389,古董,中国国宝级文物,定窑孩儿枕,Ding Ware Boy Pillow,1,B,6994
+1390,古董,中国国宝级文物,汝窑天青无纹水仙盆,Ru Ware Sky-Blue Narcissus Basin,1,B,6997
+1391,古董,中国国宝级文物,元青花鬼谷子下山图罐,Yuan Blue-and-White Jar with Guiguzi Descending the Mountain,1,B,7000
+1395,古董,中国国宝级文物,肉形石,Meat-Shaped Stone,1,B,7012
+1396,古董,中国国宝级文物,圆明园马首,Horse Head of the Old Summer Palace,1,B,7015
+1403,古董,中国国宝级文物,杜虎符,Du Tiger Tally (Qin Dynasty Bronze Tiger Tally),1,B,7036
+1405,古董,中国国宝级文物,商鞅方升,Shang Yang Square Sheng (Qin Bronze Measure),1,B,7042
+1411,古董,中国传世书画,《平复帖》,Pingfu Tie (Letter by Lu Ji),1,B,7062
+1416,古董,中国传世书画,《蜀素帖》,Shu Su Tie (Poem on Silk) by Mi Fu,1,B,7077
+1418,古董,中国传世书画,《游春图》,Spring Outing (Youchun Tu) by Zhan Ziqian,1,B,7083
+1419,古董,中国传世书画,《五牛图》,Five Oxen (Wu Niu Tu) by Han Huang,1,B,7086
+1424,古董,中国传世书画,《溪山行旅图》,Travelers Among Mountains and Streams by Fan Kuan,1,B,7101
+1426,古董,中国传世书画,《万壑松风图》,Wind in Pines Among a Myriad Valleys by Li Tang,1,B,7107
+1428,古董,中国传世书画,《写生珍禽图》,Sketches of Rare Birds (Xiesheng Zhenqin Tu) by Huang Quan,1,B,7113
+1435,古董,中国传世书画,《姑苏繁华图》,Prosperous Suzhou (Gusu Fanhua Tu) by Xu Yang,1,B,7134
+1439,古董,世界文物与名作,吉尔伽美什史诗泥板,Epic of Gilgamesh Tablet,1,A,7148
+1449,古董,世界文物与名作,波特兰花瓶,Portland Vase,1,B,7178
+1453,古董,世界文物与名作,刘易斯棋子,Lewis Chessmen,1,B,7190
+1454,古董,世界文物与名作,阿伽门农黄金面具,Mask of Agamemnon,1,B,7193
+1455,古董,世界文物与名作,法老权杖与连枷,Crook and Flail of Tutankhamun,1,B,7196
+1456,古董,世界文物与名作,太阳石,Sun Stone (Aztec Calendar Stone),1,B,7199
+1457,古董,世界文物与名作,翡翠佛,Emerald Buddha,1,B,7202
+1458,古董,世界文物与名作,贝宁青铜器,Benin Bronzes,1,B,7205
+1459,古董,世界文物与名作,摩艾石像,Moai Statues,1,B,7208
+1465,古董,世界文物与名作,狮子人雕像,Lion Man of Hohlenstein-Stadel,1,B,7226
+1467,古董,世界文物与名作,《大卫》雕像,David,1,B,7232
+1470,古董,世界文物与名作,《最后的晚餐》,The Last Supper,1,B,7241
+1475,古董,世界文物与名作,《自由引导人民》,Liberty Leading the People,1,B,7256
+1481,古董,世界文物与名作,希望蓝钻,Hope Diamond,1,B,7274
+1939,食品与饮料,粮油主食,大米,Rice,2,A,8688
+1940,食品与饮料,粮油主食,面粉,Wheat Flour,2,A,8694
+1941,食品与饮料,粮油主食,挂面,Dried Noodles,2,B,8700
+1942,食品与饮料,粮油主食,方便面,Instant Noodles,2,B,8706
+1943,食品与饮料,粮油主食,意大利面,Pasta,2,B,8712
+1944,食品与饮料,粮油主食,速冻水饺,Frozen Dumplings,2,B,8718
+1945,食品与饮料,粮油主食,速冻汤圆,Frozen Tangyuan (Glutinous Rice Balls),2,A,8724
+1946,食品与饮料,粮油主食,速冻包子,Frozen Steamed Buns,2,B,8730
+1947,食品与饮料,粮油主食,自热米饭,Self-Heating Rice,2,A,8736
+1948,食品与饮料,粮油主食,即食燕麦片,Instant Oatmeal,2,B,8742
+1949,食品与饮料,粮油主食,面包,Bread,2,B,8748
+1950,食品与饮料,粮油主食,饼干,Biscuit,2,B,8754
+1951,食品与饮料,粮油主食,薯片,Potato Chips,2,B,8760
+1952,食品与饮料,粮油主食,坚果炒货,Nuts and Roasted Seeds,2,A,8766
+1953,食品与饮料,粮油主食,瓜子,Roasted Sunflower Seeds,2,A,8772
+1954,食品与饮料,粮油主食,巧克力,Chocolate,3,B,8778
+1955,食品与饮料,粮油主食,糖果,Candy,2,B,8787
+1956,食品与饮料,粮油主食,口香糖,Chewing Gum,2,B,8793
+1957,食品与饮料,粮油主食,果冻,Jelly,2,B,8799
+1958,食品与饮料,粮油主食,八宝粥,Eight-Treasure Congee,1,B,8805
+1959,食品与饮料,粮油主食,火腿肠,Ham Sausage,2,B,8808
+1960,食品与饮料,粮油主食,午餐肉罐头,Canned Luncheon Meat,2,A,8814
+1961,食品与饮料,粮油主食,肉类罐头,Canned Meat,2,A,8820
+1962,食品与饮料,粮油主食,榨菜,Pickled Mustard Tuber,2,B,8826
+1963,食品与饮料,肉禽蛋奶,猪肉,Pork,2,B,8834
+1964,食品与饮料,肉禽蛋奶,牛肉,Beef,2,B,8840
+1965,食品与饮料,肉禽蛋奶,鸡肉,Chicken,2,B,8846
+1966,食品与饮料,肉禽蛋奶,鸡蛋,Eggs,2,B,8852
+1967,食品与饮料,肉禽蛋奶,牛奶,Milk,3,A,8858
+1968,食品与饮料,肉禽蛋奶,酸奶,Yogurt,2,A,8867
+1969,食品与饮料,肉禽蛋奶,奶粉,Infant Formula,3,B,8873
+1970,食品与饮料,肉禽蛋奶,奶酪,Cheese,2,A,8882
+1971,食品与饮料,肉禽蛋奶,黄油,Butter,2,B,8888
+1972,食品与饮料,肉禽蛋奶,淡奶油,Whipping Cream,2,A,8894
+1973,食品与饮料,肉禽蛋奶,炼乳,Condensed Milk,2,A,8900
+1974,食品与饮料,肉禽蛋奶,冰淇淋,Ice Cream,3,A,8906
+1975,食品与饮料,肉禽蛋奶,冷冻虾仁,Frozen Shrimp Meat,2,B,8915
+1976,食品与饮料,肉禽蛋奶,火腿,Ham,2,B,8921
+1977,食品与饮料,肉禽蛋奶,培根,Bacon,2,B,8927
+1978,食品与饮料,果蔬生鲜,苹果,Apple,2,B,8935
+1979,食品与饮料,果蔬生鲜,橙子,Orange,2,B,8941
+1980,食品与饮料,果蔬生鲜,香蕉,Banana,2,B,8947
+1981,食品与饮料,果蔬生鲜,猕猴桃,Kiwifruit,2,B,8953
+1982,食品与饮料,果蔬生鲜,蓝莓,Blueberry,2,B,8959
+1983,食品与饮料,果蔬生鲜,车厘子,Cherries,2,B,8965
+1984,食品与饮料,果蔬生鲜,榴莲,Durian,2,B,8971
+1985,食品与饮料,果蔬生鲜,牛油果,Avocado,2,B,8977
+1986,食品与饮料,果蔬生鲜,火龙果,Dragon Fruit,2,B,8983
+1987,食品与饮料,果蔬生鲜,龙眼,Longan,2,B,8989
+1988,食品与饮料,果蔬生鲜,荔枝,Lychee,2,B,8995
+1989,食品与饮料,果蔬生鲜,芒果,Mango,2,B,9001
+1990,食品与饮料,果蔬生鲜,菠萝,Pineapple,2,B,9007
+1991,食品与饮料,果蔬生鲜,柚子,Pomelo,2,B,9013
+1992,食品与饮料,果蔬生鲜,柠檬,Lemon,2,B,9019
+1993,食品与饮料,果蔬生鲜,新鲜番茄,Fresh Tomatoes,2,B,9025
+1994,食品与饮料,果蔬生鲜,新鲜黄瓜,Fresh Cucumbers,2,B,9031
+1995,食品与饮料,果蔬生鲜,白菜,Chinese Cabbage,2,B,9037
+1996,食品与饮料,果蔬生鲜,新鲜胡萝卜,Fresh Carrots,2,B,9043
+1997,食品与饮料,果蔬生鲜,新鲜洋葱,Fresh Onions,2,B,9049
+1998,食品与饮料,果蔬生鲜,新鲜大蒜,Fresh Garlic,2,B,9055
+1999,食品与饮料,果蔬生鲜,新鲜辣椒,Fresh Chili Peppers,2,B,9061
+2000,食品与饮料,果蔬生鲜,金针菇,Enoki Mushrooms,2,B,9067
+2001,食品与饮料,果蔬生鲜,杏鲍菇,King Oyster Mushrooms,1,B,9073
+2002,食品与饮料,饮料,矿泉水,Bottled Mineral Water,2,A,9078
+2003,食品与饮料,饮料,纯净水,Purified Water,2,A,9084
+2004,食品与饮料,饮料,气泡水,Sparkling Water,2,A,9090
+2005,食品与饮料,饮料,碳酸饮料,Carbonated Soft Drink,2,B,9096
+2006,食品与饮料,饮料,果汁,Fruit Juice,2,A,9102
+2007,食品与饮料,饮料,茶饮料,Tea Beverages,2,A,9108
+2008,食品与饮料,饮料,功能饮料,Functional Beverages,2,B,9114
+2009,食品与饮料,饮料,运动饮料,Sports Drink,2,B,9120
+2010,食品与饮料,饮料,凉茶,Herbal Tea,2,A,9126
+2011,食品与饮料,饮料,植物蛋白饮料,Plant Protein Beverage,2,B,9132
+2012,食品与饮料,饮料,椰汁,Coconut Juice,2,A,9138
+2013,食品与饮料,饮料,豆奶,Soy Milk,2,A,9144
+2014,食品与饮料,饮料,咖啡饮料,Coffee Beverage,2,A,9150
+2015,食品与饮料,饮料,即饮咖啡,Ready-to-Drink Coffee,2,A,9156
+2016,食品与饮料,饮料,乳酸菌饮料,Lactic Acid Bacteria Beverage,2,B,9162
+2017,食品与饮料,饮料,奶茶,Milk Tea,2,A,9168
+2018,食品与饮料,饮料,啤酒,Beer,2,A,9174
+2019,食品与饮料,饮料,葡萄酒,Wine,2,A,9180
+2020,食品与饮料,饮料,白酒,Baijiu,2,B,9186
+2021,食品与饮料,饮料,黄酒,Huangjiu (Chinese Rice Wine),2,A,9192
+2022,食品与饮料,饮料,伏特加,Vodka,1,B,9198
+2023,食品与饮料,饮料,金酒,Gin,1,B,9201
+2024,食品与饮料,饮料,朗姆酒,Rum,1,B,9204
+2025,食品与饮料,饮料,清酒,Sake,2,B,9207
+2026,食品与饮料,饮料,预调酒,RTD Cocktail,2,B,9213
+2027,食品与饮料,饮料,酸梅汤,Sour Plum Drink,2,B,9219
+2028,食品与饮料,饮料,维生素饮料,Vitamin Drink,2,B,9225
+2029,食品与饮料,饮料,椰奶,Coconut Milk,2,A,9231
+2030,食品与饮料,饮料,杏仁露,Almond Beverage,2,B,9237
+2031,食品与饮料,饮料,核桃乳,Walnut Beverage,2,B,9243
+2032,食品与饮料,调味品,酱油,Soy Sauce,2,A,9251
+2033,食品与饮料,调味品,食醋,Vinegar,2,B,9257
+2034,食品与饮料,调味品,蚝油,Oyster Sauce,2,A,9263
+2035,食品与饮料,调味品,味精,MSG (Monosodium Glutamate),2,B,9269
+2036,食品与饮料,调味品,鸡精,Chicken Bouillon,2,B,9275
+2037,食品与饮料,调味品,食盐,Edible Salt,2,A,9281
+2038,食品与饮料,调味品,白糖,White Sugar,2,B,9287
+2039,食品与饮料,调味品,食用油,Edible Oil,2,A,9293
+2040,食品与饮料,调味品,花生油,Peanut Oil,2,A,9299
+2041,食品与饮料,调味品,橄榄油,Olive Oil,2,A,9305
+2042,食品与饮料,调味品,辣椒酱,Chili Sauce,1,A,9311
+2043,食品与饮料,调味品,火锅底料,Hot Pot Soup Base,1,B,9314
+2044,食品与饮料,调味品,十三香,Thirteen Spices,1,B,9317
+2045,食品与饮料,调味品,酵母,Yeast,2,B,9320
+2046,食品与饮料,调味品,蜂蜜,Honey,1,A,9326
+2047,食品与饮料,调味品,茶叶,Tea,2,A,9329
+2048,食品与饮料,调味品,香烟,Cigarettes,2,B,9335
+2049,食品与饮料,调味品,蒸鱼豉油,Steamed Fish Soy Sauce,1,A,9341
+2050,食品与饮料,调味品,生抽,Light Soy Sauce,1,A,9344
+2051,食品与饮料,调味品,老抽,Dark Soy Sauce,1,A,9347
+2052,食品与饮料,调味品,白醋,White Vinegar,1,B,9350
+2053,食品与饮料,调味品,陈醋,Aged Vinegar,1,B,9353
+2054,食品与饮料,调味品,辣椒油,Chili Oil,1,A,9356
+2055,食品与饮料,调味品,花生酱,Peanut Butter,1,B,9359
+2056,食品与饮料,调味品,番茄沙司,Tomato Ketchup,1,B,9362
+2057,食品与饮料,调味品,黄豆酱,Soybean Paste,1,A,9365
+2058,食品与饮料,调味品,豆瓣酱,Doubanjiang (Broad Bean Paste),1,A,9368
+2059,食品与饮料,方便速食,螺蛳粉,Luosifen (River Snail Rice Noodles),1,A,9373
+2060,食品与饮料,方便速食,酸辣粉,Hot and Sour Noodles,1,B,9376
+2061,食品与饮料,方便速食,鱼丸,Fish Balls,1,B,9379
+2062,食品与饮料,方便速食,牛肉丸,Beef Balls,1,B,9382
+2063,食品与饮料,方便速食,虾饺,Shrimp Dumplings,1,B,9385
+2064,食品与饮料,方便速食,烧卖,Siu Mai (Steamed Pork Dumplings),1,B,9388
+2065,食品与饮料,方便速食,手抓饼,Hand-Grabbed Pancake,1,B,9391
+2066,食品与饮料,方便速食,速冻馒头,Frozen Steamed Buns,1,B,9394
+2067,食品与饮料,方便速食,粽子,Zongzi (Glutinous Rice Dumplings),1,A,9397
+2068,食品与饮料,方便速食,月饼,Mooncake,1,B,9400
+2069,食品与饮料,方便速食,青团,Qingtuan (Green Rice Ball),1,A,9403
+2070,食品与饮料,方便速食,年糕,Nian Gao (Rice Cake),1,A,9406
+2071,食品与饮料,方便速食,粉丝,Vermicelli (glass noodles),1,B,9409
+2072,食品与饮料,休闲零食,辣条,Latiao (spicy gluten strips),1,B,9414
+2073,食品与饮料,休闲零食,鸭脖,Duck neck,1,B,9417
+2074,食品与饮料,休闲零食,泡椒凤爪,Pickled pepper chicken feet,1,B,9420
+2075,食品与饮料,休闲零食,开心果,Pistachios,1,B,9423
+2076,食品与饮料,休闲零食,腰果,Cashews,1,B,9426
+2077,食品与饮料,调味与干货,腐乳,Fermented bean curd,1,B,9431
+2078,食品与饮料,调味与干货,料酒,Chinese cooking wine,1,A,9434
+2079,食品与饮料,调味与干货,胡椒粉,Pepper powder,1,A,9437
+2080,食品与饮料,调味与干货,番茄酱,Ketchup (tomato ketchup),1,B,9440
+2081,食品与饮料,调味与干货,沙拉酱,Salad dressing (mayonnaise),1,B,9443
+2082,食品与饮料,调味与干货,芝麻酱,Sesame paste,1,A,9446
+2083,食品与饮料,调味与干货,红枣,Red dates (jujubes),1,B,9449
+2084,食品与饮料,调味与干货,枸杞,Goji berries (wolfberries),1,B,9452
+2085,食品与饮料,调味与干货,陈皮,Aged tangerine peel (Chenpi),1,B,9455
+2086,食品与饮料,调味与干货,燕窝,Edible bird's nest,1,B,9458
+2087,食品与饮料,调味与干货,核桃,Walnuts,1,B,9461
+2088,食品与饮料,调味与干货,花生,Peanuts,1,B,9464
+2089,食品与饮料,调味与干货,莲子,Lotus seeds,1,A,9467
+2090,食品与饮料,调味与干货,桂圆,Dried longan,1,B,9470
+2091,食品与饮料,调味与干货,百合,Dried lily bulbs,1,B,9473
+2092,食品与饮料,调味与干货,薏米,Coix seed (Job's tears),1,A,9476
+2093,食品与饮料,调味与干货,芡实,Fox nut (Qian Shi),1,B,9479
+2094,食品与饮料,调味与干货,罗汉果,Monk fruit (Luo Han Guo),1,B,9482
+2095,食品与饮料,调味与干货,胖大海,Malva nut (Pangdahai),1,B,9485
+2096,食品与饮料,调味与干货,菊花,Chrysanthemum (dried chrysanthemum flowers),1,B,9488
+2097,食品与饮料,调味与干货,金银花茶,Honeysuckle tea,1,A,9491
+2098,食品与饮料,调味与干货,西洋参,American ginseng,1,B,9494
+2099,食品与饮料,调味与干货,高丽参,Korean ginseng,1,B,9497
+2100,食品与饮料,调味与干货,铁皮石斛,Dendrobium officinale (Tiepi Shihu),1,B,9500
+2101,食品与饮料,调味与干货,天麻,Gastrodia elata (Tianma),1,B,9503
+2102,食品与饮料,调味与干货,杜仲,Eucommia bark (Duzhong),1,B,9506
+2103,食品与饮料,调味与干货,茯苓,Poria (Fuling),1,B,9509
+2104,食品与饮料,调味与干货,山药,Chinese yam,1,B,9512
+2105,食品与饮料,调味与干货,鹿茸,Deer antler velvet,1,B,9515
+2106,食品与饮料,调味与干货,灵芝,Reishi mushroom (Lingzhi),1,B,9518
+2107,食品与饮料,调味与干货,蜂王浆,Royal jelly,1,B,9521
+2108,食品与饮料,饮品与冲调,速溶咖啡,Instant Coffee,2,A,9526
+2109,食品与饮料,饮品与冲调,咖啡豆,Coffee Beans,2,A,9532
+2110,食品与饮料,饮品与冲调,绿茶,Green tea,2,A,9538
+2111,食品与饮料,饮品与冲调,红茶,Black tea,2,A,9544
+2112,食品与饮料,饮品与冲调,普洱茶,Pu'er tea,2,A,9550
+2113,食品与饮料,饮品与冲调,茉莉花茶,Jasmine tea,2,A,9556
+2114,食品与饮料,饮品与冲调,电解质水,Electrolyte water,3,A,9562
+2115,食品与饮料,饮品与冲调,豆奶粉,Soy milk powder,1,A,9571
+2116,食品与饮料,饮品与冲调,芝麻糊,Black sesame paste,1,A,9574
+2117,食品与饮料,豆制品与乳饮,豆腐,Tofu,2,B,9579
+2118,食品与饮料,豆制品与乳饮,豆浆,Soy milk,2,A,9585
+2119,食品与饮料,酒类,香槟,Champagne,2,B,9593
+2120,食品与饮料,酒类,白兰地,Brandy,2,B,9599
+2121,食品与饮料,酒类,威士忌,Whisky,2,B,9605
+2122,食品与饮料,方便速食与冷冻,馄饨,Wonton,2,B,9613
+2123,食品与饮料,方便速食与冷冻,云吞,Wonton (Cantonese style),1,B,9619
+2124,食品与饮料,方便速食与冷冻,鱼豆腐,Fish tofu,2,B,9622
+2125,食品与饮料,方便速食与冷冻,蟹棒,Crab sticks,2,A,9628
+2126,食品与饮料,方便速食与冷冻,虾滑,Shrimp paste (minced shrimp),2,A,9634
+2127,食品与饮料,方便速食与冷冻,速冻鸡块,Frozen chicken nuggets,1,B,9640
+2128,食品与饮料,方便速食与冷冻,刀削面,Knife-cut noodles,2,B,9643
+2129,食品与饮料,零食,雪饼,Snow rice crackers,2,A,9651
+2130,食品与饮料,零食,旺仔小馒头,Mini milk biscuits (Xiao Mantou),2,A,9657
+2131,食品与饮料,零食,沙琪玛,Sachima (soft flour cake),2,A,9663
+2132,食品与饮料,肉禽水产,鱼,Fish,2,B,9671
+2133,食品与饮料,肉禽水产,虾,Shrimp,2,B,9677
+2134,食品与饮料,零食与冲调,肉松饼,Meat Floss Cake,2,B,9685
+2135,食品与饮料,零食与冲调,肉脯,Dried Meat Jerky,2,B,9691
+2136,食品与饮料,零食与冲调,牛肉干,Beef Jerky,2,B,9697
+2137,食品与饮料,零食与冲调,鱿鱼丝,Shredded Squid,2,B,9703
+2138,食品与饮料,零食与冲调,海苔,Roasted Seaweed,2,B,9709
+2139,食品与饮料,零食与冲调,米饼,Rice Cracker,2,A,9715
+2140,食品与饮料,零食与冲调,仙贝,Senbei Rice Cracker,2,A,9721
+2141,食品与饮料,零食与冲调,果干,Dried Fruit,2,B,9727
+2142,食品与饮料,零食与冲调,葡萄干,Raisins,2,B,9733
+2143,食品与饮料,零食与冲调,蔓越莓干,Dried Cranberries,2,B,9739
+2144,食品与饮料,零食与冲调,芒果干,Dried Mango,2,B,9745
+2145,食品与饮料,零食与冲调,羊奶粉,Goat Milk Powder,1,A,9751
+2146,食品与饮料,零食与冲调,儿童奶粉,Children's Milk Powder,4,A,9754
+2147,食品与饮料,零食与冲调,成人奶粉,Adult Milk Powder,3,A,9766
+2148,日化与个护,洗护清洁,洗发水,Shampoo,5,A,9779
+2149,日化与个护,洗护清洁,护发素,Hair Conditioner,4,B,9794
+2150,日化与个护,洗护清洁,沐浴露,Body Wash,3,B,9806
+2151,日化与个护,洗护清洁,香皂,Bar Soap,4,A,9815
+2152,日化与个护,洗护清洁,洗手液,Liquid Hand Soap,3,A,9827
+2153,日化与个护,洗护清洁,洗衣液,Laundry Detergent,3,A,9836
+2154,日化与个护,洗护清洁,洗衣粉,Laundry Detergent Powder,3,A,9845
+2155,日化与个护,洗护清洁,洗洁精,Dish Soap,3,A,9854
+2156,日化与个护,洗护清洁,消毒液,Disinfectant,3,B,9863
+2157,日化与个护,洗护清洁,衣物柔顺剂,Fabric Softener,3,B,9872
+2158,日化与个护,洗护清洁,牙膏,Toothpaste,5,A,9881
+2159,日化与个护,洗护清洁,牙刷,Toothbrush,3,B,9896
+2160,日化与个护,洗护清洁,漱口水,Mouthwash,3,B,9905
+2161,日化与个护,洗护清洁,卫生纸,Toilet Paper,3,A,9914
+2162,日化与个护,洗护清洁,抽纸,Facial Tissue,3,B,9923
+2163,日化与个护,洗护清洁,湿巾,Wet Wipes,1,A,9932
+2164,日化与个护,洗护清洁,卫生巾,Sanitary Pads,3,B,9935
+2165,日化与个护,洗护清洁,纸尿裤,Diaper,3,B,9944
+2166,日化与个护,洗护清洁,安全套,Condom,3,B,9953
+2167,日化与个护,洗护清洁,剃须刀,Razor,1,B,9962
+2168,日化与个护,洗护清洁,剃须泡沫,Shaving Foam,1,B,9965
+2169,日化与个护,美妆护肤,洗面奶,Facial Cleanser,3,B,9970
+2170,日化与个护,美妆护肤,面霜,Face Cream,3,A,9979
+2171,日化与个护,美妆护肤,防晒霜,Sunscreen,5,B,9988
+2172,日化与个护,美妆护肤,口红,Lipstick,4,B,10003
+2173,日化与个护,美妆护肤,护手霜,Hand Cream,2,A,10015
+2174,日化与个护,美妆护肤,润唇膏,Lip Balm,2,B,10021
+2175,日化与个护,美妆护肤,染发剂,Hair Dye,2,B,10027
+2176,日化与个护,洗护与美妆,护发精油,Hair Oil,1,A,10035
+2177,日化与个护,洗护与美妆,身体乳,Body Lotion,1,A,10038
+2178,日化与个护,洗护与美妆,防晒喷雾,Sunscreen Spray,1,B,10041
+2179,日化与个护,洗护与美妆,粉底液,Liquid Foundation,2,B,10044
+2180,日化与个护,洗护与美妆,睫毛膏,Mascara,2,B,10050
+2181,日化与个护,洗护与美妆,卸妆水,Micellar Water,1,A,10056
+2182,日化与个护,洗护与美妆,面膜,Face Mask,1,B,10059
+2183,日化与个护,洗护与美妆,精华液,Facial Serum,3,B,10062
+2184,日化与个护,洗护与美妆,眼霜,Eye Cream,2,A,10071
+2185,日化与个护,洗护与美妆,爽肤水,Toner,2,A,10077
+2186,日化与个护,洗护与美妆,乳液,Facial Lotion,2,A,10083
+2187,日化与个护,洗护与美妆,花露水,Florida Water,1,A,10089
+2188,日化与个护,洗护与美妆,洗脸巾,Disposable Face Towel,1,B,10092
+2189,日化与个护,洗护与美妆,隐形眼镜,Contact Lenses,2,B,10095
+2190,日化与个护,洗护与美妆,隐形眼镜护理液,Contact Lens Solution,2,B,10101
+2191,日化与个护,洗护与美妆,指甲刀,Nail Clipper,1,B,10107
+2192,日化与个护,洗护与美妆,润喉糖,Throat Lozenges,1,B,10110
+2193,日化与个护,家庭清洁,油污清洁剂,Kitchen Degreaser,1,B,10115
+2194,日化与个护,家庭清洁,洁厕灵,Toilet Bowl Cleaner,1,B,10118
+2195,日化与个护,洗护与彩妆,发膜,Hair Mask,2,B,10123
+2196,日化与个护,洗护与彩妆,唇釉,Lip Glaze,2,B,10129
+2197,日化与个护,洗护与彩妆,唇彩,Lip Gloss,1,B,10135
+2198,日化与个护,洗护与彩妆,眉笔,Eyebrow Pencil,2,B,10138
+2199,日化与个护,洗护与彩妆,眼线笔,Eyeliner Pen,2,B,10144
+2200,日化与个护,洗护与彩妆,卸妆油,Cleansing Oil,2,A,10150
+2201,日化与个护,洗护与彩妆,香水,Perfume,3,B,10156
+2202,日化与个护,洗护与彩妆,剃须刀片,Razor Blades,1,B,10165
+2203,日化与个护,洗护与彩妆,剃须膏,Shaving Cream,1,A,10168
+2204,日化与个护,洗护与彩妆,美瞳,Colored Contact Lenses,2,B,10171
+2205,日化与个护,洗护与彩妆,棉柔巾,Disposable Cotton Towel,1,B,10177
+2206,日化与个护,洗护与彩妆,碘伏棉签,Povidone-Iodine Swabs,1,B,10180
+2207,日化与个护,洗护与彩妆,酒精棉片,Alcohol Prep Pads,1,B,10183
+2208,日化与个护,洗护与彩妆,手帕纸,Pocket Tissues,2,B,10186
+2209,日化与个护,洗护与彩妆,厨房纸巾,Kitchen Paper Towels,2,A,10192
+2210,日化与个护,护肤彩妆,洁面乳,Facial Cleanser,3,B,10200
+2211,日化与个护,护肤彩妆,防晒乳,Sunscreen Lotion,3,A,10209
+2212,日化与个护,护肤彩妆,气垫,Cushion Compact,3,B,10218
+2213,日化与个护,护肤彩妆,眼影,Eyeshadow,3,B,10227
+2214,日化与个护,护肤彩妆,腮红,Blush,3,B,10236
+2215,日化与个护,护肤彩妆,修容,Contour Powder,3,A,10245
+2216,日化与个护,护肤彩妆,高光,Highlighter,3,B,10254
+2217,日化与个护,护肤彩妆,散粉,Loose Setting Powder,3,A,10263
+2218,日化与个护,护肤彩妆,遮瑕膏,Concealer,3,B,10272
+2219,日化与个护,护肤彩妆,隔离霜,Face Primer,3,B,10281
+2220,日化与个护,护肤彩妆,化妆棉,Cotton Pads,2,B,10290
+2221,日化与个护,护肤彩妆,卸妆棉,Makeup Remover Pads,3,B,10296
+2222,日化与个护,口腔与纸品,护垫,Panty Liners,2,B,10307
+2223,日化与个护,口腔与纸品,安睡裤,Period Pants,2,B,10313
+2224,日化与个护,口腔与纸品,卫生棉条,Tampons,2,B,10319
+2225,日化与个护,口腔与纸品,湿厕纸,Wet Toilet Paper,2,A,10325
+2226,日化与个护,口腔与纸品,厨房湿巾,Kitchen Wet Wipes,2,A,10331
+2227,日化与个护,家清与个护小物,一次性内裤,Disposable Underwear,1,B,10339
+2228,日化与个护,家清与个护小物,一次性马桶垫,Disposable Toilet Seat Covers,2,B,10342
+2229,日化与个护,家清与个护小物,压缩毛巾,Compressed Towels,1,B,10348
+2230,日化与个护,家清与个护小物,消毒湿巾,Disinfecting Wipes,3,A,10351
+2231,日化与个护,家清与个护小物,免洗洗手液,Hand Sanitizer,3,B,10360
+2232,日化与个护,家清与个护小物,暖宝宝,Heat Patch,1,B,10369
+2233,日化与个护,家清与个护小物,暖贴,Warm Patch,1,B,10372
+2234,家居与家电,家具与家纺,床垫,Mattress,3,B,10379
+2235,家居与家电,家具与家纺,沙发,Sofa,3,B,10388
+2236,家居与家电,家具与家纺,雨伞,Umbrella,3,B,10397
+2237,家居与家电,家具与家纺,保温杯,Vacuum Insulated Bottle,1,A,10406
+2238,家居与家电,家具与家纺,菜刀,Kitchen Knife,1,B,10409
+2239,家居与家电,家具与家纺,锅具,Cookware,1,B,10412
+2240,家居与家电,家具与家纺,不粘锅,Non-Stick Pan,3,B,10415
+2241,家居与家电,家具与家纺,灯具,Lighting Fixtures,1,B,10424
+2242,家居与家电,家具与家纺,台灯,Desk Lamp,1,B,10427
+2243,家居与家电,家具与家纺,灯泡,Light Bulb,1,B,10430
+2244,家居与家电,家具与家纺,插线板,Power Strip,1,B,10433
+2245,家居与家电,家用电器,电饭煲,Rice Cooker,2,A,10438
+2246,家居与家电,家用电器,电压力锅,Electric Pressure Cooker,1,B,10444
+2247,家居与家电,家用电器,电水壶,Electric Kettle,1,B,10447
+2248,家居与家电,家用电器,微波炉,Microwave Oven,2,B,10450
+2249,家居与家电,家用电器,烤箱,Electric Oven,1,B,10456
+2250,家居与家电,家用电器,电磁炉,Induction Cooker,1,B,10459
+2251,家居与家电,家用电器,榨汁机,Juicer,2,B,10462
+2252,家居与家电,家用电器,破壁机,High-Speed Blender,1,B,10468
+2253,家居与家电,家用电器,豆浆机,Soy Milk Maker,1,A,10471
+2254,家居与家电,家用电器,空气炸锅,Air Fryer,2,B,10474
+2255,家居与家电,家用电器,咖啡机,Coffee Machine,3,C,10480
+2256,家居与家电,家用电器,洗碗机,Dishwasher,2,B,10489
+2257,家居与家电,家用电器,油烟机,Range Hood,1,B,10495
+2258,家居与家电,家用电器,燃气灶,Gas Stove,1,A,10498
+2259,家居与家电,家用电器,冰箱,Refrigerator,3,C,10501
+2260,家居与家电,家用电器,洗衣机,Washing Machine,3,C,10510
+2261,家居与家电,家用电器,空调,Air Conditioner,3,B,10519
+2262,家居与家电,家用电器,电视,Television,3,B,10528
+2263,家居与家电,家用电器,扫地机器人,Robot Vacuum,1,C,10537
+2264,家居与家电,家用电器,吸尘器,Vacuum Cleaner,2,B,10540
+2265,家居与家电,家用电器,电风扇,Electric Fan,2,B,10546
+2266,家居与家电,家用电器,电吹风,Hair Dryer,2,B,10552
+2267,家居与家电,家用电器,电动牙刷,Electric Toothbrush,2,B,10558
+2268,家居与家电,家用电器,电熨斗,Electric Iron,2,B,10564
+2269,家居与家电,家用电器,加湿器,Humidifier,1,B,10570
+2270,家居与家电,家用电器,空气净化器,Air Purifier,2,B,10573
+2271,家居与家电,家用电器,热水器,Water Heater,1,A,10579
+2272,家居与家电,家用电器,净水器,Water Purifier,2,A,10582
+2273,家居与家电,家用电器,智能音箱,Smart Speaker,3,B,10588
+2274,家居与家电,家用电器,路由器,Router,3,B,10597
+2275,家居与家电,家用电器,充电器,Charger,1,B,10606
+2276,家居与家电,家用电器,充电宝,Power Bank,1,B,10609
+2277,家居与家电,家用电器,数据线,Data Cable,1,A,10612
+2278,家居与家电,家用电器,移动硬盘,Portable External Hard Drive,3,B,10615
+2279,家居与家电,家用电器,U盘,USB Flash Drive,2,B,10624
+2280,家居与家电,家用电器,显示器,Monitor,2,B,10630
+2281,家居与家电,家用电器,键盘,Keyboard,1,B,10636
+2282,家居与家电,家用电器,鼠标,Mouse,1,B,10639
+2283,家居与家电,家用电器,打印机,Printer,3,C,10642
+2284,家居与家电,家用电器,音响,Speaker System,2,B,10651
+2285,家居与家电,家用电器,耳机,Headphones,3,B,10657
+2286,家居与家电,家具,床,Bed,2,B,10668
+2287,家居与家电,家具,衣柜,Wardrobe,2,B,10674
+2288,家居与家电,家具,餐桌,Dining Table,1,B,10680
+2289,家居与家电,家具,茶几,Coffee Table,1,A,10683
+2290,家居与家电,家具,电视柜,TV Stand,1,B,10686
+2291,家居与家电,家具,鞋柜,Shoe Cabinet,1,B,10689
+2292,家居与家电,家具,书架,Bookshelf,1,B,10692
+2293,家居与家电,家具,置物架,Storage Rack,1,B,10695
+2294,家居与家电,家纺,床单,Bed Sheet,2,A,10700
+2295,家居与家电,家纺,被套,Duvet Cover,2,B,10706
+2296,家居与家电,家纺,枕套,Pillowcase,2,B,10712
+2297,家居与家电,家纺,枕头,Pillow,2,B,10718
+2298,家居与家电,家纺,被子,Quilt,2,B,10724
+2299,家居与家电,家纺,毛毯,Blanket,2,B,10730
+2300,家居与家电,家纺,凉席,Summer Sleeping Mat,1,B,10736
+2301,家居与家电,家纺,抱枕,Throw Pillow,2,B,10739
+2302,家居与家电,家纺,毛巾,Towel,2,B,10745
+2303,家居与家电,家纺,浴巾,Bath Towel,2,B,10751
+2304,家居与家电,家纺,四件套,Four-Piece Bedding Set,2,B,10757
+2305,家居与家电,家纺,床笠,Fitted Sheet,1,A,10763
+2306,家居与家电,家纺,床垫保护垫,Mattress Protector,1,B,10766
+2307,家居与家电,家纺,被芯,Duvet Insert,2,B,10769
+2308,家居与家电,家纺,枕芯,Pillow Insert,2,B,10775
+2309,家居与家电,厨房用品,电蒸锅,Electric Steamer,2,B,10783
+2310,家居与家电,厨房用品,电炖锅,Electric Stew Pot,2,B,10789
+2311,家居与家电,厨房用品,电饼铛,Electric Griddle,2,B,10795
+2312,家居与家电,厨房用品,电火锅,Electric Hot Pot,2,B,10801
+2313,家居与家电,厨房用品,绞肉机,Meat Grinder,2,B,10807
+2314,家居与家电,厨房用品,面条机,Noodle Maker,1,B,10813
+2315,家居与家电,厨房用品,炒锅,Wok,2,B,10816
+2316,家居与家电,厨房用品,平底锅,Frying Pan,2,B,10822
+2317,家居与家电,厨房用品,汤锅,Soup Pot,2,B,10828
+2318,家居与家电,厨房用品,刀具套装,Knife Set,2,B,10834
+2319,家居与家电,厨房用品,保温壶,Vacuum Flask,2,B,10840
+2320,家居与家电,清洁与收纳,纸巾,Facial Tissue,2,B,10848
+2321,家居与家电,清洁与收纳,厨房纸,Kitchen Paper Towel,2,A,10854
+2322,家居与家电,照明,吸顶灯,Ceiling Light,2,B,10862
+2323,家居与家电,照明,筒灯,Downlight,2,B,10868
+2324,家居与家电,小家电,电暖器,Electric Heater,2,B,10876
+2325,家居与家电,小家电,浴霸,Bathroom Heater,2,B,10882
+2326,家居与家电,小家电,洗地机,Floor Washer,2,B,10888
+2327,家居与家电,小家电,理发器,Hair Clipper,2,B,10894
+2328,家居与家电,小家电,冲牙器,Water Flosser,1,A,10900
+2329,家居与家电,小家电,卷发棒,Hair Curler,1,B,10903
+2330,家居与家电,小家电,体脂秤,Body Fat Scale,2,B,10906
+2331,家居与家电,小家电,雾化器,Nebulizer,1,B,10912
+2332,家居与家电,小家电,耳温枪,Ear Thermometer,1,B,10915
+2333,家居与家电,厨房与保鲜,保鲜膜,Plastic Wrap,2,B,10920
+2334,家居与家电,厨房与保鲜,保鲜袋,Food Storage Bag,2,B,10926
+2335,家居与家电,厨房与保鲜,保鲜盒,Food Storage Container,1,B,10932
+2336,家居与家电,厨房与保鲜,密封罐,Airtight Canister,1,B,10935
+2337,家居与家电,厨房与保鲜,垃圾袋,Garbage Bag,2,B,10938
+2338,家居与家电,厨房与保鲜,抹布,Cleaning Cloth,2,B,10944
+2339,家居与家电,厨房与保鲜,钢丝球,Steel Wool Scrubber,1,A,10950
+2340,家居与家电,厨房与保鲜,百洁布,Scouring Pad,2,B,10953
+2341,家居与家电,厨房与保鲜,橡胶手套,Rubber Gloves,2,B,10959
+2342,家居与家电,厨房与保鲜,一次性手套,Disposable Gloves,2,B,10965
+2343,家居与家电,厨房与保鲜,一次性杯子,Disposable Cups,2,B,10971
+2344,家居与家电,厨房与保鲜,一次性筷子,Disposable Chopsticks,1,B,10977
+2345,家居与家电,厨房与保鲜,吸管,Drinking Straws,1,B,10980
+2346,家居与家电,厨房与保鲜,打包盒,Takeaway Food Containers,2,B,10983
+2347,家居与家电,厨房与保鲜,牙签,Toothpicks,1,B,10989
+2348,家居与家电,厨房与保鲜,棉签,Cotton Swabs,2,B,10992
+2349,家居与家电,收纳与晾晒,收纳箱,Storage Box,2,B,11000
+2350,家居与家电,收纳与晾晒,衣架,Clothes Hanger,2,B,11006
+2351,家居与家电,收纳与晾晒,晾衣架,Clothes Drying Rack,2,B,11012
+2352,家居与家电,收纳与晾晒,真空压缩袋,Vacuum Storage Bag,1,B,11018
+2353,家居与家电,收纳与晾晒,夹子,Clips,2,B,11021
+2354,家居与家电,收纳与晾晒,鞋盒,Shoe Box,2,B,11027
+2355,家居与家电,收纳与晾晒,垃圾桶,Trash Can,2,B,11033
+2356,家居与家电,雨具与清洁,雨衣,Raincoat,2,B,11041
+2357,家居与家电,雨具与清洁,拖把,Mop,2,B,11047
+2358,家居与家电,雨具与清洁,电蚊香液,Electric Mosquito Repellent Liquid,2,B,11053
+2359,家居与家电,雨具与清洁,杀虫气雾剂,Insecticide Aerosol Spray,2,B,11059
+2360,家居与家电,雨具与清洁,电蚊拍,Electric Mosquito Swatter,1,B,11065
+2361,家居与家电,家用五金,工具箱,Toolbox,1,B,11070
+2362,家居与家电,厨房电器,多功能料理锅,Multi-Functional Electric Cooking Pot,1,B,11075
+2363,家居与家电,厨房电器,厨师机,Stand Mixer,2,B,11078
+2364,家居与家电,厨房电器,消毒柜,Disinfection Cabinet,1,B,11084
+2365,家居与家电,厨房电器,集成灶,Integrated Stove,1,B,11087
+2366,家居与家电,厨房电器,冷柜,Freezer,1,B,11090
+2367,家居与家电,厨房电器,干衣机,Clothes Dryer,1,B,11093
+2368,家居与家电,厨房电器,空气循环扇,Air Circulator Fan,1,B,11096
+2369,家居与家电,厨房电器,除湿机,Dehumidifier,1,B,11099
+2370,家居与家电,厨房电器,饮水机,Water Dispenser,1,A,11102
+2371,家居与家电,厨房电器,电热毯,Electric Blanket,1,B,11105
+2372,家居与家电,厨房电器,暖风机,Fan Heater,1,B,11108
+2373,家居与家电,厨房电器,油汀,Oil-Filled Radiator,1,A,11111
+2374,家居与家电,厨房电器,排气扇,Exhaust Fan,1,B,11114
+2375,家居与家电,厨房电器,垃圾处理器,Garbage Disposal,1,B,11117
+2376,家居与家电,厨房电器,面包机,Bread Maker,1,B,11120
+2377,家居与家电,厨房电器,酸奶机,Yogurt Maker,1,A,11123
+2378,家居与家电,厨房电器,蒸锅,Steamer Pot,1,B,11126
+2379,家居与家电,厨房电器,压力锅,Pressure Cooker,1,B,11129
+2380,家居与家电,厨房器具,电热水瓶,Electric Thermos Pot,2,B,11134
+2381,家居与家电,厨房器具,焖烧杯,Insulated Food Jar,2,B,11140
+2382,家居与家电,厨房器具,便当盒,Bento Box,2,B,11146
+2383,家居与家电,厨房器具,饭盒,Lunch Box,2,B,11152
+2384,家居与家电,厨房器具,筷子,Chopsticks,1,B,11158
+2385,家居与家电,厨房器具,砧板,Cutting Board,1,B,11161
+2386,家居与家电,厨房器具,锅铲,Spatula,1,B,11164
+2387,家居与家电,厨房器具,汤勺,Soup Ladle,1,B,11167
+2388,家居与家电,厨房器具,漏勺,Slotted Spoon,1,B,11170
+2389,家居与家电,厨房器具,蒸笼,Steamer Basket,1,B,11173
+2390,家居与家电,家具与收纳,电脑椅,Office Chair,2,C,11178
+2391,家居与家电,家具与收纳,收纳盒,Storage Box,2,B,11184
+2392,家居与家电,家具与收纳,收纳袋,Storage Bag,1,B,11190
+2393,家居与家电,灯具,吊灯,Pendant Light,1,B,11195
+2394,家居与家电,灯具,壁灯,Wall Lamp,1,B,11198
+2395,家居与家电,灯具,落地灯,Floor Lamp,1,B,11201
+2396,家居与家电,灯具,小夜灯,Night Light,1,B,11204
+2397,家居与家电,清洁,扫把,Broom,1,B,11209
+2398,家居与家电,清洁,簸箕,Dustpan,1,B,11212
+2399,家居与家电,清洁,马桶刷,Toilet Brush,1,B,11215
+2400,家居与家电,清洁,刷子,Cleaning Brush,1,B,11218
+2401,家居与家电,清洁,粘毛器,Lint Roller,1,B,11221
+2402,家居与家电,清洁,洗衣凝珠,Laundry Detergent Pods,1,A,11224
+2403,服装鞋帽与箱包,服装,T恤,T-Shirt,2,B,11231
+2404,服装鞋帽与箱包,服装,衬衫,Shirt,1,B,11237
+2405,服装鞋帽与箱包,服装,牛仔裤,Jeans,2,B,11240
+2406,服装鞋帽与箱包,服装,西服,Suit,2,B,11246
+2407,服装鞋帽与箱包,服装,羽绒服,Down Jacket,3,B,11252
+2408,服装鞋帽与箱包,服装,夹克,Jacket,1,B,11261
+2409,服装鞋帽与箱包,服装,运动鞋,Athletic Footwear,3,B,11264
+2410,服装鞋帽与箱包,服装,跑鞋,Running Shoes,3,B,11273
+2411,服装鞋帽与箱包,服装,皮鞋,Leather Shoes,3,B,11282
+2412,服装鞋帽与箱包,服装,靴子,Boots,2,B,11291
+2414,服装鞋帽与箱包,服装,内衣,Underwear,2,B,11303
+2415,服装鞋帽与箱包,服装,文胸,Bra,2,B,11309
+2416,服装鞋帽与箱包,服装,行李箱,Luggage,2,B,11315
+2417,服装鞋帽与箱包,服装,太阳镜,Sunglasses,2,B,11321
+2418,服装鞋帽与箱包,服装,戒指,Ring,2,B,11327
+2419,服装鞋帽与箱包,服装,项链,Necklace,2,B,11333
+2420,服装鞋帽与箱包,服装,耳环,Earrings,2,B,11339
+2421,服装鞋帽与箱包,运动与功能服装,运动裤,Track Pants,2,B,11347
+2422,服装鞋帽与箱包,运动与功能服装,运动服,Sportswear,2,B,11353
+2423,服装鞋帽与箱包,运动与功能服装,冲锋衣,Hardshell Jacket,3,B,11359
+2424,服装鞋帽与箱包,运动与功能服装,抓绒衣,Fleece Jacket,2,B,11368
+2425,服装鞋帽与箱包,运动与功能服装,速干衣,Quick-Dry Top,2,B,11374
+2427,服装鞋帽与箱包,运动与功能服装,雨鞋,Rain Boots,1,B,11386
+2428,服装鞋帽与箱包,运动与功能服装,人字拖,Flip-Flops,1,B,11389
+2429,服装鞋帽与箱包,运动与功能服装,洞洞鞋,Clogs,1,B,11392
+2430,服装鞋帽与箱包,运动与功能服装,运动袜,Athletic Socks,2,B,11395
+2431,服装鞋帽与箱包,运动与功能服装,船袜,No-Show Socks,1,B,11401
+2432,服装鞋帽与箱包,运动与功能服装,丝袜,Pantyhose,1,B,11404
+2433,服装鞋帽与箱包,运动与功能服装,保暖内衣,Thermal Underwear,2,B,11407
+2434,服装鞋帽与箱包,运动与功能服装,秋衣秋裤,Long Johns,2,B,11413
+2435,服装鞋帽与箱包,运动与功能服装,泳裤,Swim Trunks,1,B,11419
+2436,服装鞋帽与箱包,运动与功能服装,泳帽,Swim Cap,1,B,11422
+2437,服装鞋帽与箱包,配饰,皮带,Leather Belt,1,B,11427
+2438,服装鞋帽与箱包,配饰,手链,Bracelet,2,B,11430
+2439,服装鞋帽与箱包,配饰,手镯,Bangle,2,B,11436
+2440,服装鞋帽与箱包,配饰,梳子,Comb,1,B,11442
+2441,服装鞋帽与箱包,上装,卫衣,Hoodie,2,B,11447
+2442,服装鞋帽与箱包,上装,毛衣,Sweater,2,B,11453
+2443,服装鞋帽与箱包,上装,针织衫,Knitwear,1,B,11459
+2444,服装鞋帽与箱包,上装,开衫,Cardigan,1,B,11462
+2445,服装鞋帽与箱包,上装,风衣,Trench Coat,1,B,11465
+2446,服装鞋帽与箱包,上装,大衣,Overcoat,2,B,11468
+2447,服装鞋帽与箱包,上装,棉服,Padded Jacket,2,B,11474
+2449,服装鞋帽与箱包,下装,休闲裤,Casual Pants,1,B,11485
+2450,服装鞋帽与箱包,下装,西裤,Dress Trousers,2,B,11488
+2451,服装鞋帽与箱包,下装,短裤,Shorts,1,B,11494
+2452,服装鞋帽与箱包,下装,连衣裙,Dress,2,B,11497
+2453,服装鞋帽与箱包,下装,半身裙,Skirt,1,B,11503
+2454,服装鞋帽与箱包,内衣与袜,内裤,Briefs,2,B,11508
+2455,服装鞋帽与箱包,内衣与袜,背心,Tank Top,1,B,11514
+2456,服装鞋帽与箱包,内衣与袜,打底衫,Base Layer Top,1,B,11517
+2457,服装鞋帽与箱包,内衣与袜,袜子,Socks,2,B,11520
+2458,服装鞋帽与箱包,内衣与袜,连裤袜,Tights,2,B,11526
+2459,服装鞋帽与箱包,鞋与配饰,雪地靴,Snow Boots,1,B,11534
+2460,服装鞋帽与箱包,鞋与配饰,围巾,Scarf,2,B,11537
+2461,服装鞋帽与箱包,鞋与配饰,登机箱,Carry-On Suitcase,2,B,11543
+2462,服装鞋帽与箱包,鞋与配饰,遮阳伞,Sun Umbrella,2,B,11549
+2463,母婴与玩具,母婴用品,婴童奶粉,Infant Formula Milk Powder,3,A,11559
+2464,母婴与玩具,母婴用品,婴儿纸尿裤,Baby Diapers,3,B,11568
+2465,母婴与玩具,母婴用品,奶瓶,Baby Bottle,3,A,11577
+2466,母婴与玩具,母婴用品,奶嘴,Pacifier,2,B,11586
+2467,母婴与玩具,母婴用品,婴儿车,Baby Stroller,2,B,11592
+2468,母婴与玩具,母婴用品,安全座椅,Child Car Seat,3,C,11598
+2469,母婴与玩具,母婴用品,婴儿沐浴露,Baby Body Wash,3,B,11607
+2470,母婴与玩具,母婴用品,婴儿洗发水,Baby Shampoo,2,A,11616
+2471,母婴与玩具,母婴用品,婴儿润肤霜,Baby Moisturizing Cream,3,A,11622
+2472,母婴与玩具,母婴用品,婴儿棉签,Baby Cotton Swabs,1,B,11631
+2473,母婴与玩具,母婴用品,婴儿推车,Baby Pushchair,2,B,11634
+2474,母婴与玩具,母婴用品,学步车,Baby Walker,2,B,11640
+2475,母婴与玩具,母婴用品,背带,Baby Carrier,2,B,11646
+2476,母婴与玩具,母婴用品,爬行垫,Baby Play Mat,2,B,11652
+2477,母婴与玩具,母婴用品,围栏,Playpen,2,B,11658
+2478,母婴与玩具,母婴用品,儿童水杯,Kids Water Cup,2,A,11664
+2479,母婴与玩具,母婴用品,奶瓶刷,Bottle Brush,2,A,11670
+2480,母婴与玩具,母婴用品,奶瓶消毒器,Bottle Sterilizer,3,A,11676
+2481,母婴与玩具,母婴用品,腰凳,Hip Seat Carrier,1,B,11685
+2483,母婴与玩具,玩具,积木,Building Blocks,1,B,11693
+2484,母婴与玩具,玩具,手办,Action Figure,1,B,11696
+2485,母婴与玩具,玩具,模型,Scale Model,1,B,11699
+2486,母婴与玩具,玩具,扑克牌,Playing Cards,1,B,11702
+2487,母婴与玩具,玩具,遥控车,RC Car,1,C,11705
+2488,母婴与玩具,玩具,橡皮泥,Modeling Clay,1,B,11708
+2489,母婴与玩具,玩具,蜡笔,Crayons,1,B,11711
+2490,母婴与玩具,玩具,拼图,Jigsaw Puzzle,1,B,11714
+2491,母婴与玩具,玩具,芭比娃娃,Barbie Doll,1,B,11717
+2492,母婴与玩具,玩具,变形金刚,Transformers,1,B,11720
+2493,母婴与玩具,玩具,奥特曼,Ultraman,1,B,11723
+2494,母婴与玩具,玩具,拼装模型,Plastic Model Kit,1,B,11726
+2496,母婴与玩具,玩具,水彩笔,Watercolor Markers,1,B,11732
+2497,母婴与玩具,婴童食品,婴儿米粉,Infant Rice Cereal,2,A,11737
+2498,母婴与玩具,婴童食品,果泥,Fruit Puree,2,B,11743
+2499,母婴与玩具,婴童食品,磨牙棒,Teething Biscuits,1,B,11749
+2501,母婴与玩具,婴童用品,储奶袋,Breast Milk Storage Bags,1,A,11757
+2502,母婴与玩具,婴童用品,婴儿湿巾,Baby Wipes,1,A,11760
+2503,母婴与玩具,婴童用品,拉拉裤,Pull-Up Diapers,2,B,11763
+2504,母婴与玩具,婴童用品,爽身粉,Baby Powder,1,A,11769
+2505,母婴与玩具,婴童用品,护臀霜,Diaper Rash Cream,2,A,11772
+2506,母婴与玩具,婴童用品,婴儿指甲剪,Baby Nail Clippers,1,B,11778
+2507,母婴与玩具,玩具与儿童用品,无人机,Drone,1,C,11783
+2508,母婴与玩具,玩具与儿童用品,画笔,Paint Brushes,1,B,11786
+2509,母婴与玩具,玩具与儿童用品,儿童书,Children's Books,1,B,11789
+2510,母婴与玩具,玩具与儿童用品,儿童滑板车,Kids Scooter,1,C,11792
+2512,母婴与玩具,玩具与儿童用品,儿童轮滑鞋,Kids Inline Skates,1,B,11798
+2513,母婴与玩具,玩具与儿童用品,儿童手表,Kids Smartwatch,1,B,11801
+2514,母婴与玩具,玩具与儿童用品,儿童牙刷,Kids Toothbrush,1,B,11804
+2515,宠物用品,宠物食品与用品,宠物粮,Pet Food,2,B,11811
+2516,宠物用品,宠物用品,狗粮,Dog Food,3,B,11819
+2517,宠物用品,宠物用品,猫粮,Cat Food,2,B,11828
+2518,宠物用品,宠物用品,宠物零食,Pet Treats,1,B,11834
+2519,宠物用品,宠物用品,宠物驱虫药（原研药）,Pet Deworming Medicine (Originator),2,B,11837
+2520,宠物用品,宠物用品,宠物牵引绳,Pet Leash,1,B,11843
+2521,宠物用品,宠物用品,宠物项圈,Pet Collar,1,B,11846
+2522,宠物用品,宠物用品,宠物碗,Pet Bowl,1,B,11849
+2523,宠物用品,宠物用品,宠物饮水机,Pet Water Fountain,1,A,11852
+2524,宠物用品,宠物用品,宠物玩具,Pet Toys,1,B,11855
+2525,宠物用品,宠物用品,宠物梳,Pet Grooming Comb,1,B,11858
+2526,宠物用品,宠物用品,宠物指甲剪,Pet Nail Clippers,1,B,11861
+2527,宠物用品,宠物用品,宠物沐浴露,Pet Shampoo,1,A,11864
+2528,宠物用品,宠物用品,宠物尿垫,Pet Training Pads,1,B,11867
+2529,宠物用品,宠物用品,宠物航空箱,Pet Carrier,1,B,11870
+2530,宠物用品,宠物用品,宠物衣服,Pet Clothing,1,B,11873
+2531,宠物用品,宠物用品,宠物剃毛器,Pet Grooming Clipper,1,B,11876
+2532,宠物用品,宠物用品,宠物益生菌,Pet Probiotics,1,B,11879
+2533,宠物用品,宠物用品,宠物钙片,Pet Calcium Tablets,1,A,11882
+2536,宠物用品,宠物用品,宠物咬胶,Pet Chew Treats,1,B,11891
+2537,宠物用品,宠物用品,猫砂盆,Cat Litter Box,1,B,11894
+2538,宠物用品,宠物用品,猫砂铲,Cat Litter Scoop,1,B,11897
+2539,宠物用品,宠物用品,猫抓板,Cat Scratching Board,1,B,11900
+2540,宠物用品,宠物用品,猫爬架,Cat Tree,1,B,11903
+2541,宠物用品,宠物用品,宠物窝,Pet Bed,1,B,11906
+2542,宠物用品,宠物用品,狗链,Dog Leash,1,B,11909
+2543,宠物用品,宠物用品,狗嘴套,Dog Muzzle,1,B,11912
+2544,宠物用品,宠物用品,狗窝,Dog Bed,1,B,11915
+2545,宠物用品,宠物用品,宠物疫苗,Pet Vaccine,1,B,11918
+2546,宠物用品,宠物用品,鱼缸,Aquarium,1,B,11921
+2548,宠物用品,宠物用品,乌龟缸,Turtle Tank,1,B,11927
+2549,宠物用品,宠物用品,猫包,Cat Carrier Bag,1,B,11930
+2550,宠物用品,宠物用品,宠物推车,Pet Stroller,1,B,11933
+2551,宠物用品,宠物用品,宠物背包,Pet Backpack Carrier,1,B,11936
+2552,宠物用品,宠物用品,宠物鞋,Pet Shoes,1,B,11939
+2553,宠物用品,宠物用品,宠物雨衣,Pet Raincoat,1,B,11942
+2554,宠物用品,宠物用品,宠物厕所,Pet Toilet,1,B,11945
+2555,宠物用品,宠物用品,猫隧道,Cat Tunnel,1,B,11948
+2556,宠物用品,宠物用品,猫吊床,Cat Hammock,1,B,11951
+2557,宠物用品,宠物用品,猫抓垫,Cat Scratching Mat,1,B,11954
+2558,宠物用品,宠物用品,猫砂垫,Cat Litter Mat,1,B,11957
+2559,宠物用品,宠物用品,猫项圈,Cat Collar,1,B,11960
+2560,宠物用品,宠物用品,狗衣服,Dog Clothing,1,B,11963
+2561,宠物用品,宠物用品,狗垫子,Dog Mat,2,B,11966
+2562,宠物用品,宠物用品,狗玩具,Dog Toy,2,B,11972
+2563,宠物用品,宠物用品,狗咬胶,Dog Chew Treats,2,B,11978
+2565,宠物用品,宠物用品,狗奶粉,Dog Milk Powder,1,A,11990
+2566,宠物用品,宠物用品,狗钙片,Dog Calcium Tablets,2,A,11993
+2567,宠物用品,宠物用品,狗益生菌,Dog Probiotics,2,B,11999
+2568,办公与文具,文具,中性笔,Gel Pen,3,A,12009
+2569,办公与文具,文具,铅笔,Pencil,2,B,12018
+2570,办公与文具,文具,荧光笔,Highlighter,2,B,12024
+2571,办公与文具,文具,笔记本,Notebook,2,B,12030
+2572,办公与文具,文具,文件夹,Folder,2,B,12036
+2573,办公与文具,文具,档案盒,Archive Box,2,B,12042
+2574,办公与文具,文具,订书机,Stapler,2,B,12048
+2575,办公与文具,文具,回形针,Paper Clip,1,A,12054
+2577,办公与文具,文具,胶水,Glue,2,A,12060
+2578,办公与文具,文具,透明胶带,Clear Tape,2,A,12066
+2579,办公与文具,文具,橡皮,Eraser,2,B,12072
+2580,办公与文具,文具,尺子,Ruler,2,B,12078
+2581,办公与文具,文具,计算器,Calculator,3,B,12084
+2582,办公与文具,文具,马克笔,Marker Pen,2,B,12093
+2583,办公与文具,文具,打印纸,Printing Paper,2,A,12099
+2584,办公与文具,办公设备,碎纸机,Paper Shredder,2,A,12107
+2585,办公与文具,办公设备,扫描仪,Scanner,2,C,12113
+2586,办公与文具,办公设备,保险柜,Safe,2,B,12119
+2587,办公与文具,办公设备,办公椅,Ergonomic Office Chair,2,C,12125
+2589,办公与文具,手机电脑配件,手机支架,Phone Stand,1,B,12136
+2590,办公与文具,手机电脑配件,平板电脑,Tablet,1,A,12139
+2591,办公与文具,手机电脑配件,笔记本电脑,Laptop,1,B,12142
+2592,办公与文具,手机电脑配件,台式电脑,Desktop Computer,1,B,12145
+2593,办公与文具,手机电脑配件,机械键盘,Mechanical Keyboard,1,B,12148
+2594,办公与文具,手机电脑配件,无线鼠标,Wireless Mouse,1,B,12151
+2595,办公与文具,手机电脑配件,摄像头,Webcam,1,B,12154
+2596,办公与文具,手机电脑配件,蓝牙音箱,Bluetooth Speaker,1,B,12157
+2597,办公与文具,手机电脑配件,无线充电器,Wireless Charger,1,B,12160
+2598,办公与文具,手机电脑配件,扩展坞,Docking Station,1,B,12163
+2610,办公与文具,摄影与影音,相机,Camera,3,C,12168
+2611,办公与文具,摄影与影音,镜头,Camera Lens,3,C,12177
+2612,办公与文具,摄影与影音,三脚架,Tripod,1,B,12186
+2613,办公与文具,摄影与影音,存储卡,Memory Card,2,B,12189
+2614,办公与文具,摄影与影音,投影仪,Projector,1,B,12195
+2615,办公与文具,摄影与影音,电视盒子,TV Box,1,B,12198
+2616,办公与文具,摄影与影音,游戏机,Game Console,3,B,12201
+2617,办公与文具,摄影与影音,充电电池,Rechargeable Battery,1,B,12210
+2619,汽车摩托与配件,整车,轿车,Sedan,3,B,12220
+2620,汽车摩托与配件,整车,SUV,SUV,3,C,12229
+2621,汽车摩托与配件,整车,皮卡,Pickup Truck,3,C,12238
+2622,汽车摩托与配件,整车,电动汽车,Electric Vehicle,4,C,12247
+2623,汽车摩托与配件,整车,电动自行车,Electric Bicycle,3,C,12259
+2624,汽车摩托与配件,整车,摩托车,Motorcycle,4,C,12268
+2625,汽车摩托与配件,配件与油液,轮胎,Tire,3,B,12282
+2626,汽车摩托与配件,配件与油液,机油,Engine Oil,3,C,12291
+2627,汽车摩托与配件,配件与油液,蓄电池,Automotive Battery,2,B,12300
+2628,汽车摩托与配件,配件与油液,火花塞,Spark Plug,2,B,12306
+2629,汽车摩托与配件,配件与油液,雨刮器,Windshield Wiper,2,B,12312
+2630,汽车摩托与配件,配件与油液,空气滤清器,Air Filter,2,B,12318
+2631,汽车摩托与配件,配件与油液,机油滤清器,Oil Filter,2,A,12324
+2632,汽车摩托与配件,配件与油液,空调滤清器,Cabin Air Filter,2,B,12330
+2633,汽车摩托与配件,配件与油液,车灯,Automotive Lamp,2,B,12336
+2634,汽车摩托与配件,配件与油液,汽车贴膜,Automotive Window Film,2,A,12342
+2635,汽车摩托与配件,配件与油液,行车记录仪,Dash Cam,1,B,12348
+2636,汽车摩托与配件,配件与油液,车载充电器,Car Charger,1,C,12351
+2637,汽车摩托与配件,汽车用品,汽车脚垫,Car Floor Mats,1,C,12356
+2638,汽车摩托与配件,汽车用品,车载手机支架,Car Phone Mount,1,C,12359
+2639,汽车摩托与配件,汽车用品,车载吸尘器,Car Vacuum Cleaner,1,C,12362
+2640,汽车摩托与配件,汽车用品,充气泵,Tire Inflator,1,B,12365
+2641,汽车摩托与配件,汽车用品,玻璃水,Windshield Washer Fluid,1,B,12368
+2642,汽车摩托与配件,汽车用品,防冻液,Antifreeze,1,B,12371
+2643,汽车摩托与配件,汽车用品,变速箱油,Transmission Fluid,1,B,12374
+2644,汽车摩托与配件,汽车用品,燃油添加剂,Fuel Additive,2,A,12377
+2645,汽车摩托与配件,汽车用品,汽车蜡,Car Wax,2,C,12383
+2646,汽车摩托与配件,汽车用品,洗车液,Car Wash Shampoo,1,C,12389
+2647,汽车摩托与配件,汽车用品,汽车应急启动电源,Jump Starter,1,B,12392
+2648,汽车摩托与配件,汽车用品,车载逆变器,Car Power Inverter,1,C,12395
+2649,汽车摩托与配件,汽车用品,座套,Seat Cover,1,B,12398
+2650,汽车摩托与配件,汽车用品,方向盘套,Steering Wheel Cover,1,B,12401
+2651,汽车摩托与配件,汽车用品,头枕,Car Headrest Pillow,1,C,12404
+2652,汽车摩托与配件,汽车用品,腰靠,Lumbar Support Cushion,1,B,12407
+2653,汽车摩托与配件,汽车用品,颈枕,Neck Pillow,1,B,12410
+2654,汽车摩托与配件,汽车用品,车载冰箱,Car Refrigerator,1,C,12413
+2655,汽车摩托与配件,汽车用品,车载香薰,Car Air Freshener,1,C,12416
+2656,汽车摩托与配件,汽车用品,汽车香水,Car Air Freshener,1,C,12419
+2657,汽车摩托与配件,汽车用品,遮阳挡,Windshield Sunshade,1,B,12422
+2658,汽车摩托与配件,汽车用品,车衣,Car Cover,1,C,12425
+2659,汽车摩托与配件,汽车用品,倒车影像,Backup Camera,1,C,12428
+2660,汽车摩托与配件,汽车用品,倒车雷达,Parking Sensor,1,B,12431
+2661,建筑材料与五金,水泥砖瓦与板材,水泥,Cement,3,A,12438
+2662,建筑材料与五金,水泥砖瓦与板材,钢筋,Rebar,3,B,12447
+2663,建筑材料与五金,水泥砖瓦与板材,瓷砖,Ceramic Tile,3,A,12456
+2664,建筑材料与五金,水泥砖瓦与板材,地板,Flooring,3,B,12465
+2665,建筑材料与五金,水泥砖瓦与板材,石膏板,Gypsum Board,3,B,12474
+2666,建筑材料与五金,水泥砖瓦与板材,防水卷材,Waterproofing Membrane,2,B,12483
+2667,建筑材料与五金,水泥砖瓦与板材,防水涂料,Waterproof Coating,2,B,12489
+2668,建筑材料与五金,水泥砖瓦与板材,木工板,Blockboard,2,B,12495
+2669,建筑材料与五金,水泥砖瓦与板材,玻璃,Glass,3,B,12501
+2670,建筑材料与五金,水泥砖瓦与板材,保温棉,Thermal Insulation Wool,3,B,12510
+2671,建筑材料与五金,涂料与胶粘,乳胶漆,Latex Paint,3,B,12521
+2672,建筑材料与五金,涂料与胶粘,木器漆,Wood Paint,2,B,12530
+2673,建筑材料与五金,管材电工,PVC管,PVC Pipe,2,B,12538
+2674,建筑材料与五金,管材电工,PPR水管,PPR Water Pipe,3,A,12544
+2675,建筑材料与五金,管材电工,电线,Electrical Wire,3,B,12553
+2676,建筑材料与五金,管材电工,开关插座,Switches and Sockets,2,B,12562
+2677,建筑材料与五金,管材电工,断路器,Circuit Breaker,3,B,12568
+2678,建筑材料与五金,管材电工,配电箱,Distribution Box,3,B,12577
+2679,建筑材料与五金,管材电工,灯带,LED Strip Light,3,B,12586
+2680,建筑材料与五金,五金工具,水龙头,Faucet,3,B,12597
+2681,建筑材料与五金,五金工具,花洒,Shower Head,3,B,12606
+2682,建筑材料与五金,五金工具,马桶,Toilet,3,B,12615
+2683,建筑材料与五金,五金工具,门锁,Door Lock,3,B,12624
+2684,建筑材料与五金,五金工具,合页,Hinge,2,B,12633
+2685,建筑材料与五金,五金工具,螺丝,Screw,2,B,12639
+2686,建筑材料与五金,五金工具,扳手,Wrench,3,B,12645
+2687,建筑材料与五金,五金工具,卷尺,Tape Measure,2,A,12654
+2688,建筑材料与五金,五金工具,电钻,Electric Drill,3,C,12660
+2689,建筑材料与五金,五金工具,砂纸,Abrasive Paper,2,A,12669
+2690,建筑材料与五金,五金工具,地漏,Floor Drain,2,B,12675
+2691,建筑材料与五金,五金工具,角阀,Angle Valve,2,B,12681
+2692,建筑材料与五金,五金工具,软管,Flexible Hose,2,B,12687
+2693,建筑材料与五金,基础建材,腻子粉,Putty Powder,3,A,12695
+2694,建筑材料与五金,基础建材,底漆,Primer,2,B,12704
+2695,建筑材料与五金,基础建材,瓷砖胶,Tile Adhesive,3,A,12710
+2696,建筑材料与五金,基础建材,PE管,PE Pipe,2,B,12719
+2697,建筑材料与五金,基础建材,钢板,Steel Plate,3,A,12725
+2698,建筑材料与五金,基础建材,铝板,Aluminum Plate,3,A,12734
+2699,建筑材料与五金,基础建材,不锈钢板,Stainless Steel Plate,2,A,12743
+2700,建筑材料与五金,基础建材,生态板,Ecological Board,2,B,12749
+2701,建筑材料与五金,基础建材,砂子,Sand,2,B,12755
+2702,建筑材料与五金,基础建材,石子,Gravel,2,B,12761
+2703,建筑材料与五金,基础建材,红砖,Red Brick,2,A,12767
+2704,建筑材料与五金,基础建材,空心砖,Hollow Brick,2,A,12773
+2705,建筑材料与五金,基础建材,加气块,AAC Block,2,B,12779
+2706,建筑材料与五金,基础建材,石灰,Lime,2,B,12785
+2707,建筑材料与五金,基础建材,石膏,Gypsum,2,B,12791
+2708,建筑材料与五金,基础建材,清漆,Varnish,2,B,12797
+2709,建筑材料与五金,基础建材,防锈漆,Anti-rust Paint,2,B,12803
+2710,建筑材料与五金,基础建材,填缝剂,Tile Grout,3,A,12809
+2711,建筑材料与五金,基础建材,结构胶,Structural Adhesive,3,B,12818
+2712,建筑材料与五金,基础建材,发泡胶,Foam Sealant,2,B,12827
+2713,建筑材料与五金,基础建材,铜管,Copper Pipe,2,B,12833
+2714,建筑材料与五金,基础建材,镀锌管,Galvanized Pipe,2,B,12839
+2715,建筑材料与五金,基础建材,角钢,Angle Steel,3,A,12845
+2716,建筑材料与五金,基础建材,槽钢,Channel Steel,3,A,12854
+2717,建筑材料与五金,基础建材,钢丝绳,Steel Wire Rope,2,A,12863
+2718,建筑材料与五金,基础建材,自攻螺丝,Self-Tapping Screw,2,B,12869
+2719,建筑材料与五金,基础建材,门吸,Door Stopper,3,B,12875
+2720,建筑材料与五金,基础建材,门把手,Door Handle,3,B,12884
+2721,建筑材料与五金,基础建材,抽屉滑轨,Drawer Slide,2,B,12893
+2722,建筑材料与五金,基础建材,闭门器,Door Closer,2,B,12899
+2723,建筑材料与五金,基础建材,门铃,Doorbell,1,B,12905
+2724,建筑材料与五金,基础建材,铝合金门窗,Aluminum Alloy Door and Window,2,A,12908
+2725,建筑材料与五金,基础建材,断桥铝门窗,Thermal Break Aluminum Door and Window,2,A,12914
+2726,建筑材料与五金,基础建材,保温板,Insulation Board,2,B,12920
+2727,建筑材料与五金,基础建材,挤塑板,Extruded Polystyrene (XPS) Board,2,B,12926
+2728,建筑材料与五金,基础建材,玻璃棉,Glass Wool,2,B,12932
+2729,建筑材料与五金,基础建材,隔音棉,Soundproofing Cotton,2,B,12938
+2730,建筑材料与五金,基础建材,硅酸钙板,Calcium Silicate Board,2,B,12944
+2731,建筑材料与五金,基础建材,密度板,Medium Density Fiberboard (MDF),2,B,12950
+2732,建筑材料与五金,基础建材,刨花板,Particleboard (Chipboard),2,B,12956
+2733,建筑材料与五金,基础建材,美缝剂,Tile Grout Sealer (Tile Joint Filler),2,A,12962
+2734,建筑材料与五金,门窗与锁具,防盗门,Security Door,2,B,12970
+2735,建筑材料与五金,门窗与锁具,木门,Wooden Door,2,B,12976
+2736,建筑材料与五金,手动工具,螺丝刀,Screwdriver,2,B,12984
+2737,建筑材料与五金,手动工具,老虎钳,Combination Pliers (Linesman Pliers),2,B,12990
+2738,建筑材料与五金,手动工具,尖嘴钳,Needle-Nose Pliers,1,B,12996
+2739,建筑材料与五金,手动工具,斜口钳,Diagonal Cutting Pliers,1,B,12999
+2740,建筑材料与五金,手动工具,钢丝钳,Wire Cutter Pliers (Lineman's Pliers),2,B,13002
+2741,建筑材料与五金,手动工具,扳手套装,Wrench Set,2,B,13008
+2742,建筑材料与五金,手动工具,套筒扳手,Socket Wrench,2,B,13014
+2743,建筑材料与五金,手动工具,美工刀,Utility Knife,2,B,13020
+2744,建筑材料与五金,手动工具,锤子,Hammer,2,B,13026
+2745,建筑材料与五金,电动工具,角磨机,Angle Grinder,2,B,13034
+2746,建筑材料与五金,电动工具,电锤,Rotary Hammer,2,B,13040
+2747,建筑材料与五金,电动工具,电镐,Demolition Hammer (Jackhammer),1,B,13046
+2748,建筑材料与五金,电动工具,电刨,Electric Planer,1,B,13049
+2749,建筑材料与五金,电动工具,电动螺丝刀,Electric Screwdriver,2,B,13052
+2750,建筑材料与五金,电动工具,冲击起子,Impact Driver,1,B,13058
+2751,建筑材料与五金,电工电料,开关,Switch,2,B,13063
+2752,建筑材料与五金,电工电料,插座,Socket Outlet,2,B,13069
+2753,建筑材料与五金,电工电料,插头,Plug,1,B,13075
+2754,建筑材料与五金,电工电料,转换插头,Travel Adapter (Conversion Plug),1,B,13078
+2755,建筑材料与五金,电工电料,延长线,Extension Cord,2,B,13081
+2756,建筑材料与五金,电工电料,绝缘胶带,Insulation Tape,2,A,13087
+2757,建筑材料与五金,电工电料,万用表,Multimeter,2,B,13093
+2758,建筑材料与五金,电工电料,温湿度计,Thermo-Hygrometer,1,B,13099
+2759,建筑材料与五金,胶粘与杂项,双面胶,Double-Sided Tape,2,A,13104
+2760,建筑材料与五金,胶粘与杂项,打火机,Lighter,2,B,13110
+2761,建筑材料与五金,胶粘与杂项,空气清新剂,Air Freshener,1,B,13116
+2762,建筑材料与五金,胶粘与杂项,樟脑丸,Mothballs,1,B,13119
+2763,园艺与户外露营,园艺,营养土,Potting Soil,1,B,13126
+2764,园艺与户外露营,园艺,园艺剪,Pruning Shears,1,B,13129
+2765,园艺与户外露营,园艺,割草机,Lawn Mower,2,B,13132
+2766,园艺与户外露营,露营与烧烤,烧烤炉,Barbecue Grill,1,B,13140
+2767,园艺与户外露营,露营与烧烤,手电筒,Flashlight,2,B,13143
+2768,园艺与户外露营,露营与烧烤,望远镜,Binoculars,2,B,13149
+2769,园艺与户外露营,露营与烧烤,户外电源,Portable Power Station,1,B,13155
+2770,园艺与户外露营,露营与烧烤,太阳能充电板,Solar Charging Panel,1,B,13158
+2771,园艺与户外露营,园艺用品,花肥,Flower Fertilizer,1,B,13163
+2772,园艺与户外露营,园艺用品,绿篱机,Hedge Trimmer,1,B,13166
+2773,园艺与户外露营,园艺用品,烧烤夹,Barbecue Tongs,1,B,13169
+2774,园艺与户外露营,园艺用品,烧烤刷,Barbecue Brush,1,B,13172
+2775,园艺与户外露营,园艺用品,天幕,Camping Tarp (Canopy),1,B,13175
+2776,园艺与户外露营,园艺与野餐,铲子,Shovel,1,B,13180
+2777,园艺与户外露营,园艺与野餐,园艺工具套装,Garden Tool Set,1,B,13183
+2778,园艺与户外露营,园艺与野餐,野餐篮,Picnic Basket,1,B,13186
+2779,园艺与户外露营,园艺与野餐,折叠椅,Folding Chair,1,C,13189
+2780,园艺与户外露营,园艺与野餐,折叠桌,Folding Table,1,B,13192
+2781,运动健身,球类,篮球,Basketball,2,B,13199
+2782,运动健身,球类,足球,Soccer Ball,2,B,13205
+2783,运动健身,球类,排球,Volleyball,1,B,13211
+2784,运动健身,球类,乒乓球,Table Tennis Ball,1,B,13214
+2785,运动健身,球类,羽毛球,Shuttlecock,1,B,13217
+2786,运动健身,球类,网球,Tennis Ball,1,B,13220
+2787,运动健身,健身器材,跑步机,Treadmill,1,B,13225
+2788,运动健身,健身器材,瑜伽垫,Yoga Mat,1,B,13228
+2789,运动健身,健身器材,跳绳,Jump Rope,1,A,13231
+2790,运动健身,健身器材,哑铃,Dumbbell,1,B,13234
+2791,运动健身,健身器材,健身车,Exercise Bike,1,B,13237
+2792,运动健身,健身器材,椭圆机,Elliptical Trainer,1,B,13240
+2793,运动健身,健身器材,划船机,Rowing Machine,1,C,13243
+2794,运动健身,健身器材,哑铃凳,Dumbbell Bench,1,B,13246
+2795,运动健身,健身器材,引体向上架,Pull-up Bar,1,A,13249
+2796,运动健身,健身器材,俯卧撑架,Push-up Stand,1,B,13252
+2797,运动健身,健身器材,健腹轮,Ab Roller,1,B,13255
+2799,运动健身,健身器材,弹力带,Resistance Band,1,B,13261
+2800,运动健身,水上运动,泳衣,Swimsuit,1,B,13266
+2801,运动健身,水上运动,泳镜,Swimming Goggles,1,B,13269
+2802,运动健身,水上运动,钓竿,Fishing Rod,2,B,13272
+2803,运动健身,球类与球拍,羽毛球拍,Badminton Racket,1,B,13280
+2804,运动健身,球类与球拍,网球拍,Tennis Racket,2,B,13283
+2805,运动健身,球类与球拍,乒乓球拍,Table Tennis Racket,2,B,13289
+2806,运动健身,球类与球拍,足球鞋,Soccer Cleats,2,B,13295
+2807,运动健身,球类与球拍,篮球鞋,Basketball Shoe,3,B,13301
+2808,运动健身,户外装备,登山鞋,Hiking Shoes,2,B,13312
+2809,运动健身,户外装备,运动手表,Sports Watch,2,B,13318
+2810,运动健身,户外装备,帐篷,Tent,2,B,13324
+2811,运动健身,户外装备,睡袋,Sleeping Bag,2,B,13330
+2812,运动健身,户外装备,防潮垫,Camping Mat,2,B,13336
+2813,运动健身,户外装备,折叠桌椅,Folding Table and Chairs,2,B,13342
+2815,运动健身,户外装备,烧烤架,Grill,1,B,13354
+2816,运动健身,户外装备,多功能工具钳,Multi-tool Pliers,1,B,13357
+2817,运动健身,骑行与钓鱼,自行车头盔,Bicycle Helmet,1,C,13362
+2819,运动健身,骑行与钓鱼,打气筒,Bike Pump,1,C,13368
+2820,运动健身,骑行与钓鱼,骑行服,Cycling Jersey,1,B,13371
+2821,运动健身,骑行与钓鱼,鱼线,Fishing Line,1,B,13374
+2822,运动健身,骑行与钓鱼,鱼钩,Fish Hook,1,B,13377
+2823,运动健身,骑行与钓鱼,鱼饵,Fishing Bait,1,B,13380
+2824,运动健身,轮滑与滑板,滑板,Skateboard,1,B,13385
+2825,运动健身,轮滑与滑板,轮滑鞋,Inline Skates,1,B,13388
+2826,运动健身,轮滑与滑板,滑板车,Scooter,1,C,13391
+2827,运动健身,轮滑与滑板,平衡车,Self-balancing Scooter,1,C,13394
+2829,运动健身,露营,气炉,Gas Stove,1,A,13402
+2830,运动健身,露营,气罐,Gas Canister,1,A,13405
+2831,运动健身,露营,露营炊具,Camping Cookware,1,B,13408
+2832,运动健身,露营,折叠床,Folding Bed,1,B,13411
+2833,运动健身,露营,吊床,Hammock,1,B,13414
+2834,运动健身,露营,露营车,Camping Wagon,1,B,13417
+2835,运动健身,露营,防蚊液,Mosquito Repellent,1,B,13420
+2836,运动健身,露营,遮阳帽,Sun Hat,1,B,13423
+2837,应急与防护,消防安防,灭火器,Fire Extinguisher,1,B,13430
+2838,应急与防护,消防安防,烟雾报警器,Smoke Alarm,1,B,13433
+2839,应急与防护,消防安防,燃气报警器,Gas Alarm,1,A,13436
+2840,应急与防护,个人防护,防毒面具,Respirator Mask,2,B,13441
+2841,应急与防护,个人防护,安全帽,Safety Helmet,2,B,13447
+2842,应急与防护,个人防护,防护眼镜,Safety Glasses,2,B,13453
+2843,应急与防护,个人防护,耳塞,Earplug,2,B,13459
+2844,应急与防护,消防与应急,防护服,Protective Suit,1,B,13467
+2845,应急与防护,消防与应急,防护手套,Protective Gloves,1,B,13470
+2846,应急与防护,消防与应急,安全绳,Safety Rope,1,A,13473
+2847,应急与防护,消防与应急,应急灯,Emergency Light,1,B,13476
+2848,应急与防护,消防与应急,压缩饼干,Compressed Biscuits,1,B,13479
+2849,应急与防护,消防与应急,应急收音机,Emergency Radio,1,B,13482
+2850,应急与防护,消防与应急,反光背心,Reflective Vest,1,B,13485
+2851,应急与防护,消防与应急,反光贴,Reflective Tape,1,A,13488
+2852,应急与防护,消防与应急,防尘口罩,Dust Mask,1,B,13491
+2853,应急与防护,消防与应急,防颗粒物口罩,Particulate Respirator,1,B,13494
+2854,应急与防护,消防与应急,护目镜,Safety Goggles,1,B,13497
+2855,应急与防护,消防与应急,耳罩,Ear Muffs,1,B,13500
+2856,保健与家庭护理,非处方药与常备药,感冒灵,Ganmaoling Granules,1,A,13507
+2857,保健与家庭护理,非处方药与常备药,连花清瘟（原研药）,Lianhua Qingwen Capsules (Originator),2,A,13510
+2858,保健与家庭护理,非处方药与常备药,藿香正气水,Huoxiang Zhengqi Oral Liquid,1,A,13516
+2859,保健与家庭护理,非处方药与常备药,板蓝根颗粒,Banlangen Granules,1,A,13519
+2860,保健与家庭护理,非处方药与常备药,六味地黄丸,Liuwei Dihuang Pill,1,A,13522
+2861,保健与家庭护理,非处方药与常备药,阿胶,Ejiao,1,A,13525
+2862,保健与家庭护理,非处方药与常备药,乌鸡白凤丸,Wuji Baifeng Pill,1,A,13528
+2863,保健与家庭护理,非处方药与常备药,创可贴,Adhesive Bandage,2,A,13531
+2864,保健与家庭护理,非处方药与常备药,风油精,Fengyoujing Medicated Oil,1,A,13537
+2865,保健与家庭护理,非处方药与常备药,清凉油,Cooling Balm,1,A,13540
+2866,保健与家庭护理,非处方药与常备药,正骨水（原研药）,Zhenggushui (Originator),2,A,13543
+2867,保健与家庭护理,非处方药与常备药,活络油,Huoluo Oil,1,A,13549
+2868,保健与家庭护理,非处方药与常备药,膏药,Medicated Plaster,2,A,13552
+2869,保健与家庭护理,非处方药与常备药,退热贴,Fever Cooling Patch,1,A,13558
+2870,保健与家庭护理,非处方药与常备药,医用棉签,Medical Cotton Swabs,1,A,13561
+2871,保健与家庭护理,非处方药与常备药,云南白药气雾剂（原研药）,Yunnan Baiyao Aerosol (Originator),1,A,13564
+2872,保健与家庭护理,非处方药与常备药,云南白药膏（原研药）,Yunnan Baiyao Plaster (Originator),1,A,13567
+2873,保健与家庭护理,非处方药与常备药,健胃消食片,Jianwei Xiaoshi Tablets,1,A,13570
+2874,保健与家庭护理,非处方药与常备药,乳酸菌素片,Lactasin Tablets,1,A,13573
+2875,保健与家庭护理,非处方药与常备药,金匮肾气丸,Jinkui Shenqi Pill,1,A,13576
+2876,保健与家庭护理,非处方药与常备药,知柏地黄丸,Zhibai Dihuang Pill,1,A,13579
+2877,保健与家庭护理,非处方药与常备药,杞菊地黄丸,Qiju Dihuang Pill,1,A,13582
+2878,保健与家庭护理,非处方药与常备药,逍遥丸,Xiaoyao Pill,1,A,13585
+2879,保健与家庭护理,非处方药与常备药,加味逍遥丸,Jiawei Xiaoyao Pill,1,A,13588
+2880,保健与家庭护理,非处方药与常备药,香砂养胃丸,Xiangsha Yangwei Pill,1,A,13591
+2881,保健与家庭护理,非处方药与常备药,附子理中丸,Fuzi Lizhong Pill,1,A,13594
+2882,保健与家庭护理,非处方药与常备药,补中益气丸,Buzhong Yiqi Pill,1,A,13597
+2885,保健与家庭护理,非处方药与常备药,牛黄解毒片,Niuhuang Jiedu Tablets,1,A,13606
+2886,保健与家庭护理,保健品,钙片,Calcium Tablets,1,A,13611
+2887,保健与家庭护理,保健品,鱼油,Fish Oil,1,A,13614
+2888,保健与家庭护理,保健品,蛋白粉,Protein Powder,1,A,13617
+2889,保健与家庭护理,保健品,益生菌,Probiotics,1,A,13620
+2890,保健与家庭护理,保健品,维生素B族,Vitamin B Complex,1,A,13623
+2891,保健与家庭护理,保健品,维生素E,Vitamin E,1,A,13626
+2892,保健与家庭护理,保健品,维生素D,Vitamin D,1,A,13629
+2893,保健与家庭护理,保健品,卵磷脂,Lecithin,1,A,13632
+2894,保健与家庭护理,保健品,胶原蛋白,Collagen,1,A,13635
+2895,保健与家庭护理,保健品,叶黄素,Lutein,1,A,13638
+2896,保健与家庭护理,保健品,辅酶Q10,Coenzyme Q10,1,A,13641
+2897,保健与家庭护理,保健品,氨糖,Glucosamine,1,A,13644
+2898,保健与家庭护理,保健品,褪黑素,Melatonin,1,A,13647
+2899,保健与家庭护理,保健品,葡萄籽,Grape Seed Extract,1,A,13650
+2901,保健与家庭护理,家庭护理,电动剃须刀,Electric Shaver,3,A,13658
+2902,保健与家庭护理,家庭护理,护膝,Knee Brace,1,A,13667
+2903,保健与家庭护理,家庭护理,护腰,Lumbar Support,1,A,13670
+2904,保健与家庭护理,家庭护理,护腕,Wrist Brace,1,A,13673
+2905,图书与音像,图书报刊,图书,Books,3,A,13680
+2906,图书与音像,图书报刊,教材,Textbooks,3,A,13689
+2907,图书与音像,图书报刊,字典,Character Dictionaries,3,A,13698
+2908,图书与音像,图书报刊,地图,Maps,3,A,13707
+2909,图书与音像,图书报刊,杂志,Magazines,3,A,13716
+2910,图书与音像,图书报刊,报纸,Newspapers,3,A,13725
+2911,图书与音像,图书报刊,漫画,Comics / Manga,1,A,13734
+2913,图书与音像,音像制品,CD,CD (Compact Disc),3,A,13745
+2914,图书与音像,音像制品,黑胶唱片,Vinyl Records,3,A,13754
+2915,图书与音像,音像制品,蓝光光盘,Blu-ray Discs,1,A,13763
+2916,图书与音像,音像制品,邮票,Postage Stamps,1,A,13766
+2917,图书与音像,图书,小说,Novels,3,A,13771
+2918,图书与音像,图书,散文,Essays / Prose,1,A,13780
+2919,图书与音像,图书,诗歌,Poetry,1,A,13783
+2920,图书与音像,图书,科普书,Popular Science Books,3,A,13786
+2921,图书与音像,图书,工具书,Reference Books,3,A,13795
+2922,图书与音像,图书,词典,Dictionaries,3,A,13804
+2923,图书与音像,图书,教辅,Supplementary Teaching Materials,3,A,13813
+2924,图书与音像,图书,挂历,Wall Calendars,2,A,13822
+2926,图书与音像,图书,明信片,Postcards,3,A,13834
+2927,图书与音像,音像,游戏光盘,Game Discs,2,A,13845
+2928,图书与音像,音像,DVD,DVD,1,A,13851
+2929,高新科技与半导体,芯片与处理器,AI加速芯片,AI Accelerator,4,B,13858
+2930,高新科技与半导体,芯片与处理器,GPU,Graphics Processing Unit,2,B,13870
+2931,高新科技与半导体,芯片与处理器,CPU,Central Processing Unit,3,B,13876
+2932,高新科技与半导体,芯片与处理器,FPGA,Field-programmable Gate Array,2,B,13885
+2933,高新科技与半导体,芯片与处理器,DSP,DSP (Digital Signal Processor),2,B,13891
+2934,高新科技与半导体,芯片与处理器,MCU,Microcontroller Unit,4,B,13897
+2935,高新科技与半导体,芯片与处理器,存储芯片,Memory Chip,3,B,13909
+2936,高新科技与半导体,芯片与处理器,HBM高带宽内存,High Bandwidth Memory,3,B,13918
+2937,高新科技与半导体,芯片与处理器,CMOS图像传感器,CMOS Image Sensor,2,B,13927
+2938,高新科技与半导体,芯片与处理器,射频芯片,RF Chip,3,B,13933
+2939,高新科技与半导体,芯片与处理器,电源管理芯片,Power Management IC,3,B,13942
+2940,高新科技与半导体,芯片与处理器,功率半导体,Power Semiconductor,3,B,13951
+2941,高新科技与半导体,芯片与处理器,SiC MOSFET,Silicon Carbide MOSFET,4,B,13960
+2942,高新科技与半导体,芯片与处理器,GaN HEMT,Gallium Nitride HEMT,4,B,13972
+2943,高新科技与半导体,芯片与处理器,SoC,SoC (System on Chip),3,B,13984
+2944,高新科技与半导体,芯片与处理器,基带芯片,Baseband Chip,3,B,13993
+2945,高新科技与半导体,芯片与处理器,Wi-Fi芯片,Wi-Fi Chips,2,B,14002
+2946,高新科技与半导体,芯片与处理器,蓝牙芯片,Bluetooth Chips,2,B,14008
+2947,高新科技与半导体,芯片与处理器,GNSS芯片,GNSS Chips,2,B,14014
+2948,高新科技与半导体,芯片与处理器,车规级芯片,Automotive-grade Chip,5,B,14020
+2949,高新科技与半导体,芯片与处理器,AI训练芯片,AI Training Chips,4,B,14035
+2950,高新科技与半导体,芯片与处理器,存算一体芯片,Compute-in-Memory Chips,3,B,14047
+2953,高新科技与半导体,芯片与处理器,硅光模块,Silicon Photonics Module,2,B,14074
+2954,高新科技与半导体,芯片与处理器,光模块,Optical Transceiver,2,B,14080
+2955,高新科技与半导体,芯片与处理器,CPO共封装光学,CPO (Co-Packaged Optics),2,B,14086
+2956,高新科技与半导体,芯片与处理器,先进封装,Advanced Packaging,2,B,14092
+2957,高新科技与半导体,芯片与处理器,Chiplet芯粒,Chiplet,2,B,14098
+2958,高新科技与半导体,半导体材料,大硅片,Large Silicon Wafers,2,B,14106
+2959,高新科技与半导体,半导体材料,光刻胶,Photoresist,4,B,14112
+2960,高新科技与半导体,半导体材料,电子特气,Electronic Specialty Gases,3,B,14124
+2961,高新科技与半导体,半导体材料,CMP抛光液,CMP Slurry,3,B,14133
+2963,高新科技与半导体,半导体材料,溅射靶材,Sputtering Target,4,B,14145
+2964,高新科技与半导体,半导体材料,封装基板,IC Packaging Substrates,3,B,14157
+2965,高新科技与半导体,半导体材料,引线框架,Lead Frames,1,B,14166
+2966,高新科技与半导体,半导体材料,键合丝,Bonding Wires,2,B,14169
+2967,高新科技与半导体,半导体材料,塑封料,Molding Compounds,2,B,14175
+2968,高新科技与半导体,半导体材料,光掩模,Photomasks,3,B,14181
+2969,高新科技与半导体,半导体材料,湿电子化学品,Wet Electronic Chemicals,2,B,14190
+2970,高新科技与半导体,半导体设备,光刻机,Lithography System,3,B,14198
+2971,高新科技与半导体,半导体设备,刻蚀机,Etching System,3,B,14207
+2972,高新科技与半导体,半导体设备,薄膜沉积设备,Thin-film Deposition System,3,A,14216
+2973,高新科技与半导体,半导体设备,离子注入机,Ion Implanter,2,B,14225
+2974,高新科技与半导体,半导体设备,CMP设备,CMP Equipment,2,B,14231
+2975,高新科技与半导体,半导体设备,清洗设备,Wafer Cleaning System,3,B,14237
+2976,高新科技与半导体,半导体设备,涂胶显影设备,Coater/Developer (Track) Equipment,1,B,14246
+2978,高新科技与半导体,半导体设备,晶圆测试机,Wafer Tester,2,B,14261
+2979,高新科技与半导体,半导体设备,探针台,Wafer Probers,2,B,14267
+2980,高新科技与半导体,半导体设备,分选机,Test Handlers / Sorters,2,B,14273
+2981,高新科技与半导体,半导体设备,封装设备,Packaging Equipment,3,B,14279
+2982,高新科技与半导体,半导体设备,晶圆划片机,Wafer Dicing Saws,2,B,14288
+2983,高新科技与半导体,半导体设备,单晶炉,Single-Crystal Growth Furnaces,2,B,14294
+2984,高新科技与半导体,半导体设备,外延炉,Epitaxial Reactors,2,B,14300
+2985,高新科技与半导体,新型显示与光学,OLED面板,OLED Panel,2,B,14308
+2986,高新科技与半导体,新型显示与光学,MiniLED背光模组,MiniLED Backlight,2,B,14314
+2987,高新科技与半导体,新型显示与光学,MicroLED芯片,MicroLED Chips,2,B,14320
+2988,高新科技与半导体,新型显示与光学,柔性OLED屏,Flexible OLED Displays,2,B,14326
+2990,高新科技与半导体,新型显示与光学,电子纸,E-Paper,1,A,14338
+2991,高新科技与半导体,新型显示与光学,触控屏,Touch Screens / Touch Panels,2,B,14341
+2992,高新科技与半导体,新型显示与光学,显示驱动芯片,Display Driver ICs (DDIC),2,B,14347
+2993,高新科技与半导体,新型显示与光学,偏光片,Polarizer,3,B,14353
+2994,高新科技与半导体,新型显示与光学,玻璃盖板,Cover Glass,3,B,14362
+2995,高新科技与半导体,新型显示与光学,光学镜头,Optical Lens,3,B,14371
+2996,高新科技与半导体,新型显示与光学,摄像头模组,Camera Module,3,C,14380
+2997,高新科技与半导体,新型显示与光学,声学器件,Acoustic Components,2,B,14389
+2998,高新科技与半导体,VR/AR与智能终端,VR头显,VR Headset,2,B,14397
+2999,高新科技与半导体,VR/AR与智能终端,AR眼镜,AR Glasses,2,B,14403
+3000,高新科技与半导体,VR/AR与智能终端,智能手表,Smartwatch,3,B,14409
+3001,高新科技与半导体,VR/AR与智能终端,TWS耳机,True Wireless Earbuds,3,B,14418
+3003,高新科技与半导体,VR/AR与智能终端,折叠屏手机,Foldable Smartphone,1,B,14430
+3004,高新科技与半导体,VR/AR与智能终端,卫星通信手机,Satellite Communication Phone,1,C,14433
+3005,高新科技与半导体,VR/AR与智能终端,AI手机,AI Smartphone,1,B,14436
+3006,高新科技与半导体,VR/AR与智能终端,AI PC,AI PC,2,B,14439
+3007,航空航天材料,金属结构材料,航空钛合金,Aerospace Titanium Alloy,4,A,14449
+3011,航空航天材料,金属结构材料,镍基高温合金,Nickel-based Superalloy,4,A,14479
+3014,航空航天材料,金属结构材料,稀土永磁材料,Rare-earth Permanent Magnet,3,A,14497
+3015,航空航天材料,金属结构材料,超导材料,Superconducting Material,2,A,14506
+3018,航空航天材料,复合材料与高分子,航空碳纤维,Aerospace Carbon Fiber,3,A,14523
+3019,航空航天材料,复合材料与高分子,碳/碳复合材料,Carbon/Carbon Composite,3,A,14532
+3026,航空航天材料,复合材料与高分子,碳纳米管,Carbon Nanotube,2,A,14571
+3031,航空航天材料,复合材料与高分子,航空蜂窝芯,Aerospace Honeycomb Core,2,A,14595
+3032,航空航天材料,复合材料与高分子,航空密封剂,Aerospace Sealant,3,A,14601
+3033,航空航天材料,复合材料与高分子,航空涂料,Aerospace Coating,2,A,14610
+3041,航空航天材料,航空配套材料,航空燃油,Aviation Fuel,4,A,14663
+3046,航空航天材料,航空配套材料,航空紧固件,Aerospace Fastener,3,A,14702
+3047,航空航天材料,航空配套材料,航空轴承,Aerospace Bearing,3,A,14711
+3049,航空航天材料,航空配套材料,航空连接器,Aerospace Connector,4,A,14726
+3050,航空航天材料,航空配套材料,航空传感器,Aerospace Sensor,4,A,14738
+3053,航空航天材料,预浸料与树脂,碳纤维预浸料,Carbon Fiber Prepreg,3,A,14770
+3060,航空航天材料,预浸料与树脂,硅橡胶绝热层,Silicone Rubber Insulation Layer,3,A,14821
+3061,航空航天材料,预浸料与树脂,烧蚀防热材料,Ablative Thermal Protection Material,3,A,14830
+3065,航空航天材料,预浸料与树脂,泡沫夹芯,Foam Core,3,A,14851
+3070,航空航天材料,预浸料与树脂,防弹陶瓷,Ballistic Ceramic,3,A,14887
+3071,航空航天材料,预浸料与树脂,防弹钢板,Ballistic Steel Plate,3,A,14896
+3072,航空航天材料,预浸料与树脂,防刺服,Stab-Resistant Vest,3,A,14905
+3074,航空航天材料,发动机材料与部件,单晶涡轮叶片,Single-crystal Turbine Blade,3,C,14919
+3081,航空航天材料,发动机材料与部件,燃烧室火焰筒,Combustor Flame Tube,4,A,14979
+3084,航空航天材料,发动机材料与部件,航空发动机主轴,Aero-engine main shaft,4,C,15009
+3085,航空航天材料,发动机材料与部件,航空密封件,Aerospace seals,4,A,15021
+3086,航空航天材料,航天器材料与部件,航天器结构板,Spacecraft structural panel,4,A,15035
+3094,航空航天材料,航天器材料与部件,航天电缆,Space-grade cable,4,A,15110
+3095,航空航天材料,航天器材料与部件,航天连接器,Space connector,4,A,15122
+3096,航空航天材料,航天器材料与部件,航天继电器,Space relay,4,A,15134
+3097,航空航天材料,航天器材料与部件,抗辐射加固芯片,Radiation-hardened chip,5,A,15146
+3099,航空航天材料,航天器材料与部件,空间锂离子电池,Space lithium-ion battery,4,A,15170
+3101,航空航天材料,航天器材料与部件,星载激光雷达,Spaceborne lidar,4,A,15191
+3106,航空航天材料,推进与试验,液体火箭发动机,Liquid rocket engine,4,C,15247
+3107,航空航天材料,推进与试验,固体火箭发动机,Solid rocket motor,4,A,15259
+3109,航空航天材料,推进与试验,火箭贮箱,Rocket propellant tank,4,A,15280
+3111,航空航天材料,推进与试验,星箭分离装置,Spacecraft-rocket separation device,4,A,15304
+3116,航空航天材料,推进与试验,工业CT,Industrial CT,4,A,15352
+3120,航空航天产品与装备,飞机与动力,大型客机,Large Commercial Aircraft,2,C,15386
+3121,航空航天产品与装备,飞机与动力,直升机,Helicopter,3,C,15392
+3122,航空航天产品与装备,飞机与动力,通用飞机,General aviation aircraft,3,C,15401
+3123,航空航天产品与装备,飞机与动力,航空发动机,Aeroengine,5,C,15410
+3124,航空航天产品与装备,飞机与动力,燃气轮机,Gas Turbine,3,C,15425
+3125,航空航天产品与装备,火箭与卫星,运载火箭,Launch Vehicle,4,C,15436
+3126,航空航天产品与装备,火箭与卫星,通信卫星,Communication Satellite,4,C,15448
+3127,航空航天产品与装备,火箭与卫星,遥感卫星,Earth Observation Satellite,4,C,15460
+3128,航空航天产品与装备,火箭与卫星,导航卫星,Navigation Satellite,4,C,15472
+3130,航空航天产品与装备,火箭与卫星,卫星平台,Satellite Bus,4,C,15493
+3131,航空航天产品与装备,火箭与卫星,卫星太阳翼,Satellite Solar Array,3,C,15505
+3132,航空航天产品与装备,火箭与卫星,星载计算机,On-board Computer,4,C,15514
+3133,航空航天产品与装备,火箭与卫星,星敏感器,Star tracker,3,C,15526
+3134,航空航天产品与装备,火箭与卫星,反作用飞轮,Reaction wheel,3,C,15535
+3135,航空航天产品与装备,火箭与卫星,霍尔推进器,Hall Effect Thruster,4,C,15544
+3136,航空航天产品与装备,火箭与卫星,离子推进器,Ion thruster,3,C,15556
+3137,航空航天产品与装备,火箭与卫星,卫星天线,Satellite antenna,3,C,15565
+3138,航空航天产品与装备,火箭与卫星,星载应答机,Spaceborne transponder,3,C,15574
+3139,航空航天产品与装备,火箭与卫星,遥感相机,Remote sensing camera,3,C,15583
+3140,航空航天产品与装备,火箭与卫星,多光谱相机,Multispectral camera,3,C,15592
+3141,航空航天产品与装备,火箭与卫星,高光谱相机,Hyperspectral camera,3,C,15601
+3142,航空航天产品与装备,火箭与卫星,合成孔径雷达,Synthetic Aperture Radar,5,C,15610
+3143,航空航天产品与装备,火箭与卫星,激光通信终端,Laser communication terminal,3,C,15625
+3144,航空航天产品与装备,低空经济与通航,eVTOL,Electric Vertical Take-off and Landing Aircraft,4,C,15636
+3145,航空航天产品与装备,低空经济与通航,工业无人机,Industrial Drone,3,C,15648
+3146,航空航天产品与装备,低空经济与通航,物流无人机,Cargo Drone,4,C,15657
+3148,航空航天产品与装备,低空经济与通航,飞行汽车,Flying car,3,C,15678
+3149,航空航天产品与装备,低空经济与通航,图传模块,Video transmission module,3,C,15687
+3150,航空航天产品与装备,低空经济与通航,云台相机,Gimbal Camera,2,C,15696
+3151,航空航天产品与装备,载人航天与探测器,载人飞船,Crewed Spacecraft,2,C,15704
+3152,航空航天产品与装备,载人航天与探测器,空间站,Space station,3,C,15710
+3153,航空航天产品与装备,载人航天与探测器,月球探测器,Lunar probe,3,C,15719
+3155,航空航天产品与装备,载人航天与探测器,月球车,Lunar rover,3,C,15737
+3156,航空航天产品与装备,载人航天与探测器,火星车,Mars rover,3,C,15746
+3157,航空航天产品与装备,载人航天与探测器,航天服,Spacesuit,3,C,15755
+3158,航空航天产品与装备,载人航天与探测器,太空食品,Space food,2,C,15764
+3159,航空航天产品与装备,载人航天与探测器,空间机械臂,Space robotic arm,3,C,15770
+3160,新能源与储能,电池与氢能,固态电池,Solid-state battery,5,B,15783
+3161,新能源与储能,电池与氢能,钠离子电池,Sodium-ion battery,1,B,15798
+3162,新能源与储能,电池与氢能,氢燃料电池,Hydrogen Fuel Cell,5,A,15801
+3163,新能源与储能,电池与氢能,电解槽,Electrolyzer,2,B,15816
+3164,新能源与储能,电池与氢能,储氢瓶,Hydrogen Storage Tank,3,B,15822
+3165,新能源与储能,光伏与风电,光伏组件,PV Module,3,B,15833
+3166,新能源与储能,光伏与风电,TOPCon电池,TOPCon solar cell,1,B,15842
+3167,新能源与储能,核能,核反应堆,Nuclear Reactor,3,B,15847
+3168,新能源与储能,核能,核燃料组件,Nuclear Fuel Assembly,2,A,15856
+3169,新能源与储能,核能,托卡马克装置,Tokamak Device,2,B,15862
+3170,新能源与储能,核能,超导磁体,Superconducting Magnet,2,B,15868
+3171,新能源与储能,光伏,钙钛矿电池,Perovskite Solar Cell,2,B,15876
+3172,新能源与储能,光伏,薄膜太阳能电池,Thin-Film Solar Cell,3,A,15882
+3173,新能源与储能,光伏,光伏逆变器,PV Inverter,5,B,15891
+3174,新能源与储能,光伏,光伏硅料,Photovoltaic Polysilicon,3,B,15906
+3175,新能源与储能,光伏,光伏硅片,Photovoltaic Silicon Wafer,2,B,15915
+3177,新能源与储能,光伏,光伏玻璃,Photovoltaic Glass,2,B,15927
+3178,新能源与储能,光伏,光伏胶膜,Photovoltaic Encapsulation Film,2,A,15933
+3179,新能源与储能,风电,风电叶片,Wind Turbine Blade,3,C,15941
+3180,新能源与储能,风电,风电齿轮箱,Wind Turbine Gearbox,2,C,15950
+3181,新能源与储能,风电,风电轴承,Wind Turbine Bearing,3,C,15956
+3182,新能源与储能,风电,风电塔筒,Wind Turbine Tower,2,C,15965
+3183,新能源与储能,风电,海上风电海缆,Offshore Wind Submarine Cable,3,C,15971
+3184,新能源与储能,风电,风电整机,Wind Turbine,4,C,15980
+3185,新能源与储能,核能与储能,蒸汽发生器,Steam Generator,3,C,15994
+3186,新能源与储能,核能与储能,核级阀门,Nuclear-grade Valve,3,B,16003
+3187,新能源与储能,核能与储能,核级管道,Nuclear-grade Pipe,2,B,16012
+3188,新能源与储能,核能与储能,核燃料,Nuclear Fuel,2,A,16018
+3189,新能源与储能,核能与储能,抽水蓄能机组,Pumped-Storage Hydro Unit,2,B,16024
+3190,新能源与储能,核能与储能,液流电池,Flow Battery,3,B,16030
+3191,新能源与储能,核能与储能,锂电池储能系统,Lithium-ion Battery Energy Storage System,4,B,16039
+3192,新能源与储能,核能与储能,储能变流器,PCS,3,B,16051
+3194,机器人与智能装备,机器人,工业机械臂,Industrial Robotic Arm,4,C,16070
+3195,机器人与智能装备,机器人,协作机器人,Collaborative Robot,2,C,16082
+3196,机器人与智能装备,机器人,人形机器人,Humanoid Robot,3,C,16088
+3197,机器人与智能装备,机器人,四足机器人,Quadruped Robot,3,C,16097
+3198,机器人与智能装备,机器人,手术机器人,Surgical Robot,2,C,16106
+3199,机器人与智能装备,机器人,物流机器人,Logistics Robot,3,C,16112
+3200,机器人与智能装备,机器人,机器人减速器,Robot Speed Reducer,3,C,16121
+3201,机器人与智能装备,机器人,机器人伺服电机,Robot Servo Motor,2,C,16130
+3203,机器人与智能装备,智能驾驶与汽车科技,车载激光雷达,Automotive LiDAR,1,C,16144
+3204,机器人与智能装备,智能驾驶与汽车科技,毫米波雷达,Millimeter-wave Radar,4,C,16147
+3205,机器人与智能装备,智能驾驶与汽车科技,智能驾驶域控制器,Intelligent Driving Domain Controller,2,C,16159
+3206,机器人与智能装备,智能驾驶与汽车科技,智能座舱,Smart Cockpit,2,C,16165
+3207,机器人与智能装备,智能驾驶与汽车科技,换电站,Battery Swap Station,1,C,16171
+3208,机器人与智能装备,智能驾驶与汽车科技,充电桩,EV Charging Pile,2,C,16174
+3209,机器人与智能装备,服务与特种机器人,服务机器人,Service Robot,1,C,16182
+3210,机器人与智能装备,服务与特种机器人,送餐机器人,Food Delivery Robot,1,C,16185
+3211,机器人与智能装备,服务与特种机器人,清洁机器人,Cleaning Robot,1,C,16188
+3212,机器人与智能装备,服务与特种机器人,陪伴机器人,Companion Robot,1,C,16191
+3213,机器人与智能装备,服务与特种机器人,教育机器人,Educational Robot,1,C,16194
+3215,机器人与智能装备,服务与特种机器人,机器人灵巧手,Robotic Dexterous Hand,1,C,16200
+3216,机器人与智能装备,服务与特种机器人,力矩传感器,Torque Sensor,1,C,16203
+3217,机器人与智能装备,服务与特种机器人,编码器,Encoder,3,C,16206
+3218,机器人与智能装备,服务与特种机器人,3D视觉相机,3D Vision Camera,2,C,16215
+3219,机器人与智能装备,服务与特种机器人,运动控制器,Motion Controller,2,C,16221
+3220,机器人与智能装备,服务与特种机器人,机器人关节模组,Robot Joint Module,2,C,16227
+3221,量子与先进计算,量子科技,量子计算机,Quantum Computer,2,B,16237
+3222,量子与先进计算,量子科技,量子芯片,Quantum Chip,2,B,16243
+3223,量子与先进计算,量子科技,稀释制冷机,Dilution Refrigerator,2,C,16249
+3224,量子与先进计算,量子科技,量子通信设备,Quantum Communication Equipment,2,B,16255
+3225,量子与先进计算,量子科技,量子密钥分发终端,Quantum Key Distribution Terminal,2,B,16261
+3226,量子与先进计算,量子科技,超导量子比特,Superconducting Qubit,2,B,16267
+3228,量子与先进计算,算力基础设施,AI服务器,AI Server,4,B,16281
+3229,量子与先进计算,算力基础设施,数据中心交换机,Data Center Switch,3,B,16293
+3230,量子与先进计算,算力基础设施,DPU,Data Processing Unit (DPU),2,B,16302
+3231,量子与先进计算,量子与算力,光量子计算机,Optical Quantum Computer,2,B,16310
+3232,量子与先进计算,量子与算力,量子点,Quantum Dot,1,B,16316
+3233,量子与先进计算,量子与算力,量子传感器,Quantum Sensor,1,B,16319
+3234,量子与先进计算,量子与算力,量子雷达,Quantum Radar,1,B,16322
+3235,量子与先进计算,量子与算力,超级计算机,Supercomputer,3,B,16325
+3236,量子与先进计算,量子与算力,液冷服务器,Liquid-Cooled Server,2,B,16334
+3238,生物科技前沿,生物医药,基因编辑疗法（原研药）,Gene Editing Therapy (Originator),3,A,16353
+3242,生物科技前沿,生物医药,细胞培养基,Cell Culture Medium,3,A,16380
+3245,生物科技前沿,生物医药,高通量测序仪,High-throughput Sequencer,3,A,16404
+3252,生物科技前沿,脑机接口与医疗器械,脑起搏器,Deep Brain Stimulator,3,A,16460
+3256,深海与极地装备,深海装备,载人潜水器,Manned Submersible,3,C,16500
+3257,深海与极地装备,深海装备,无人潜航器,Unmanned Underwater Vehicle,3,C,16509
+3258,深海与极地装备,深海装备,海底光缆,Submarine Optical Cable,3,C,16518
+3259,深海与极地装备,深海与极地,ROV水下机器人,ROV Underwater Robot,3,C,16529
+3260,深海与极地装备,深海与极地,AUV自主潜航器,AUV Autonomous Underwater Vehicle,3,C,16538
+3261,深海与极地装备,深海与极地,声呐,Sonar,3,C,16547
+3262,深海与极地装备,深海与极地,水声通信,Underwater Acoustic Communication,3,C,16556
+3264,深海与极地装备,深海与极地,破冰船,Icebreaker,3,C,16574
+3265,深海与极地装备,深海与极地,极地考察船,Polar Research Vessel,3,C,16583
+3266,先进制造装备,增材制造,金属3D打印机,Metal 3D Printer,3,C,16596
+3267,先进制造装备,增材制造,生物3D打印机,Bioprinter,3,C,16605
+3268,先进制造装备,增材制造,钛合金粉末,Titanium Alloy Powder,3,A,16614
+3269,先进制造装备,激光与工业,光纤激光器,Fiber Laser,2,C,16625
+3270,先进制造装备,激光与工业,激光加工设备,Laser Processing Equipment,3,C,16631
+3271,先进制造装备,新材料,可降解塑料,Biodegradable Plastic,4,C,16642
+3272,先进制造装备,新材料,生物基聚酰胺,Bio-based Polyamide,3,C,16654
+3273,先进制造装备,新材料,PHA,PHA,3,C,16663
+3274,先进制造装备,新材料,高熵合金,High-entropy Alloy,3,A,16672
+3275,先进制造装备,新材料,金属玻璃,Metallic Glass,3,C,16681
+3276,先进制造装备,新材料,金属基复合材料,Metal Matrix Composite,3,C,16690
+3277,先进制造装备,新材料,超高温陶瓷,Ultra-high Temperature Ceramic,3,C,16699
+3278,先进制造装备,新材料,氧化锆陶瓷,Zirconia Ceramic,4,C,16708
+3279,先进制造装备,新材料,压电陶瓷,Piezoelectric Ceramic,3,C,16720
+3280,先进制造装备,新材料,磁性材料,Magnetic Material,3,C,16729
+3281,先进制造装备,新材料,稀土发光材料,Rare Earth Luminescent Material,2,C,16738
+3282,先进制造装备,新材料,催化材料,Catalytic Material,3,C,16744
+3283,先进制造装备,新材料,分离膜,Separation Membrane,2,C,16753
+3284,先进制造装备,新材料,离子交换膜,Ion Exchange Membrane,2,C,16759
+3285,先进制造装备,新材料,质子交换膜,Proton Exchange Membrane,2,C,16765
+3286,先进制造装备,新材料,固态电解质,Solid Electrolyte,2,C,16771
+3288,先进制造装备,新材料,磷酸铁锂正极,Lithium Iron Phosphate Cathode,2,C,16783
+3289,先进制造装备,新材料,三元正极,Ternary Cathode,3,C,16789
+3291,先进制造装备,新材料,电解液,Battery Electrolyte,2,C,16804
+3292,先进制造装备,新材料,隔膜,Battery Separator,3,C,16810
+3293,先进制造装备,新材料,铜箔,Copper Foil,2,A,16819
+3294,先进制造装备,新材料,铝箔,Aluminum Foil,2,A,16825
+3295,智能家居与消费科技,智能家居,智能门锁,Smart Door Lock,4,B,16835
+3296,智能家居与消费科技,智能家居,智能灯泡,Smart Bulb,3,B,16847
+3297,智能家居与消费科技,智能家居,智能插座,Smart Socket,2,B,16856
+3299,智能家居与消费科技,智能家居,智能摄像头,Smart Camera,3,C,16868
+3300,智能家居与消费科技,智能家居,智能门铃,Smart Doorbell,3,B,16877
+3301,智能家居与消费科技,智能家居,智能网关,Smart Gateway,3,B,16886
+3302,智能家居与消费科技,智能家居,智能晾衣架,Smart Clothes Drying Rack,2,B,16895
+3303,智能家居与消费科技,可穿戴与消费电子,智能手环,Smart Band,4,B,16903
+3304,智能家居与消费科技,可穿戴与消费电子,电子书阅读器,E-reader,2,B,16915
+3305,智能家居与消费科技,可穿戴与消费电子,头戴式耳机,Over-ear Headphones,3,B,16921
+3306,智能家居与消费科技,可穿戴与消费电子,运动相机,Action Camera,2,C,16930
+3307,智能家居与消费科技,可穿戴与消费电子,手持云台,Handheld Gimbal,2,B,16936
+3308,智能家居与消费科技,可穿戴与消费电子,氮化镓充电器,GaN Charger,2,B,16942
+3309,新增｜工业材料 / Industrial Materials,金属与合金,结构钢,Structural Steel,4,A,16952
+3312,新增｜工业材料 / Industrial Materials,金属与合金,硬质合金,Cemented Carbide,2,A,16982
+3313,新增｜工业材料 / Industrial Materials,金属与合金,铜及铜合金,Copper and Copper Alloys,3,A,16988
+3314,新增｜工业材料 / Industrial Materials,金属与合金,金属粉末,Metal Powder,3,A,16997
+3318,新增｜工业材料 / Industrial Materials,金属与合金,电子级硅片,Electronic-grade Silicon Wafer,2,A,17024
+3319,新增｜工业材料 / Industrial Materials,高分子与复合材料,碳纤维,Carbon Fiber,4,A,17032
+3325,新增｜工业材料 / Industrial Materials,高分子与复合材料,聚氨酯材料,Polyurethane Material,3,A,17074
+3326,新增｜工业材料 / Industrial Materials,高分子与复合材料,环氧树脂,Epoxy Resin,3,A,17083
+3328,新增｜工业材料 / Industrial Materials,高分子与复合材料,聚烯烃,Polyolefin,3,A,17101
+3329,新增｜工业材料 / Industrial Materials,高分子与复合材料,聚四氟乙烯,PTFE,3,A,17110
+3330,新增｜工业材料 / Industrial Materials,化学品与工业气体,工业气体,Industrial Gas,3,A,17121
+3333,新增｜工业材料 / Industrial Materials,化学品与工业气体,氦气,Helium,3,A,17151
+3335,新增｜工业材料 / Industrial Materials,化学品与工业气体,电子级双氧水,Electronic-grade Hydrogen Peroxide,3,A,17169
+3338,新增｜工业材料 / Industrial Materials,化学品与工业气体,工业润滑油,Industrial Lubricant,3,A,17196
+3339,新增｜工业材料 / Industrial Materials,化学品与工业气体,金属加工液,Metalworking Fluid,3,A,17205
+3341,新增｜工业材料 / Industrial Materials,航空航天材料,航空碳纤维预浸料,Aerospace Carbon Fiber Prepreg,3,A,17222
+3343,新增｜工业材料 / Industrial Materials,航空航天材料,航空钛合金锻件,Aerospace Titanium Forging,3,A,17237
+3346,新增｜工业材料 / Industrial Materials,金属与陶瓷,钛合金棒材,Titanium Alloy Bar,3,A,17260
+3349,新增｜工业材料 / Industrial Materials,金属与陶瓷,轴承钢,Bearing Steel,3,A,17281
+3353,新增｜工业材料 / Industrial Materials,金属与陶瓷,聚四氟乙烯板,PTFE Sheet,3,A,17308
+3356,新增｜工业材料 / Industrial Materials,金属与陶瓷,环氧预浸料,Epoxy Prepreg,3,A,17335
+3357,新增｜工业材料 / Industrial Materials,金属与陶瓷,结构胶膜,Structural Adhesive Film,3,A,17344
+3359,新增｜工业材料 / Industrial Materials,工业刀具与磨具,硬质合金钻头,Carbide Drill,2,C,17361
+3360,新增｜工业材料 / Industrial Materials,工业刀具与磨具,丝锥,Tap,2,A,17367
+3362,新增｜工业材料 / Industrial Materials,工业刀具与磨具,砂带,Abrasive Belt,2,A,17379
+3363,新增｜工业材料 / Industrial Materials,工业刀具与磨具,抛光膏,Polishing Compound,2,A,17385
+3366,新增｜工业装备 / Industrial Equipment,机床与加工,五轴加工中心,Five-axis Machining Center,3,C,17407
+3367,新增｜工业装备 / Industrial Equipment,机床与加工,数控车床,CNC Lathe,3,C,17416
+3368,新增｜工业装备 / Industrial Equipment,机床与加工,激光切割机,Laser Cutting Machine,2,C,17425
+3370,新增｜工业装备 / Industrial Equipment,机床与加工,加工中心刀库,Tool Magazine,2,C,17434
+3371,新增｜工业装备 / Industrial Equipment,机床与加工,数控系统,CNC Controller,3,C,17440
+3372,新增｜工业装备 / Industrial Equipment,机床与加工,精密主轴,Precision Spindle,2,C,17449
+3373,新增｜工业装备 / Industrial Equipment,机床与加工,精密丝杠,Precision Ball Screw,3,C,17455
+3374,新增｜工业装备 / Industrial Equipment,机床与加工,精密夹具,Precision Fixture,2,C,17464
+3375,新增｜工业装备 / Industrial Equipment,半导体装备,化学机械抛光机,CMP Polisher,2,C,17472
+3376,新增｜工业装备 / Industrial Equipment,半导体装备,涂胶显影机,Coater/Developer,1,C,17478
+3377,新增｜工业装备 / Industrial Equipment,半导体装备,划片机,Wafer Dicer,1,C,17481
+3378,新增｜工业装备 / Industrial Equipment,半导体装备,真空泵,Vacuum Pump,2,C,17484
+3379,新增｜工业装备 / Industrial Equipment,半导体装备,质量流量控制器,Mass Flow Controller,1,C,17490
+3380,新增｜工业装备 / Industrial Equipment,激光与增材制造,超快激光器,Ultrafast Laser,2,C,17495
+3381,新增｜工业装备 / Industrial Equipment,激光与增材制造,激光焊接机,Laser Welding Machine,2,C,17501
+3382,新增｜工业装备 / Industrial Equipment,激光与增材制造,高分子3D打印机,Polymer 3D Printer,2,C,17507
+3383,新增｜工业装备 / Industrial Equipment,激光与增材制造,复合材料3D打印机,Composite 3D Printer,2,C,17513
+3384,新增｜工业装备 / Industrial Equipment,激光与增材制造,3D打印材料,3D Printing Material,3,C,17519
+3385,新增｜工业装备 / Industrial Equipment,动力传动与泵阀,工业电机,Industrial Motor,3,C,17530
+3386,新增｜工业装备 / Industrial Equipment,动力传动与泵阀,变频器,Variable Frequency Drive,3,C,17539
+3387,新增｜工业装备 / Industrial Equipment,动力传动与泵阀,工业机器人关节减速器,Robot Joint Reducer,2,C,17548
+3388,新增｜工业装备 / Industrial Equipment,动力传动与泵阀,工业泵,Industrial Pump,2,C,17554
+3389,新增｜工业装备 / Industrial Equipment,动力传动与泵阀,工业阀门,Industrial Valve,2,C,17560
+3390,新增｜工业装备 / Industrial Equipment,动力传动与泵阀,空压机,Air Compressor,2,C,17566
+3391,新增｜工业装备 / Industrial Equipment,动力传动与泵阀,真空系统,Vacuum System,2,C,17572
+3393,新增｜工业装备 / Industrial Equipment,动力传动与泵阀,气动元件,Pneumatic Component,2,C,17587
+3394,新增｜工业装备 / Industrial Equipment,动力传动与泵阀,减速机,Industrial Gearbox,2,C,17593
+3395,新增｜工业装备 / Industrial Equipment,自动化与机器人,工业机器人,Industrial Robot,4,C,17601
+3396,新增｜工业装备 / Industrial Equipment,自动化与机器人,SCARA机器人,SCARA Robot,3,C,17613
+3398,新增｜工业装备 / Industrial Equipment,自动化与机器人,工业视觉系统,Machine Vision System,2,C,17628
+3399,新增｜工业装备 / Industrial Equipment,自动化与机器人,PLC可编程控制器,PLC,3,C,17634
+3400,新增｜工业装备 / Industrial Equipment,自动化与机器人,DCS集散控制系统,DCS,3,C,17643
+3401,新增｜工业装备 / Industrial Equipment,自动化与机器人,工业传感器,Industrial Sensor,3,C,17652
+3402,新增｜工业装备 / Industrial Equipment,自动化与机器人,机器视觉相机,Machine Vision Camera,3,C,17661
+3403,新增｜工业装备 / Industrial Equipment,检测与仪器,三坐标测量机,Coordinate Measuring Machine,3,C,17672
+3404,新增｜工业装备 / Industrial Equipment,检测与仪器,激光干涉仪,Laser Interferometer,2,C,17681
+3405,新增｜工业装备 / Industrial Equipment,检测与仪器,光谱仪,Optical Spectrometer,2,C,17687
+3407,新增｜工业装备 / Industrial Equipment,检测与仪器,电子显微镜,Electron Microscope,3,C,17699
+3408,新增｜工业装备 / Industrial Equipment,检测与仪器,激光测距仪,Laser Distance Meter,2,C,17708
+3409,新增｜工业装备 / Industrial Equipment,检测与仪器,红外热像仪,Infrared Thermal Camera,2,C,17714
+3410,新增｜工业装备 / Industrial Equipment,检测与仪器,工业内窥镜,Industrial Endoscope,1,C,17720
+3411,新增｜工业装备 / Industrial Equipment,检测与仪器,张力计,Tension Meter,2,C,17723
+3412,新增｜工业装备 / Industrial Equipment,检测与仪器,振动分析仪,Vibration Analyzer,2,C,17729
+3413,新增｜工业装备 / Industrial Equipment,传动与执行,直线模组,Linear Module,2,C,17737
+3414,新增｜工业装备 / Industrial Equipment,传动与执行,电缸,Electric Cylinder,3,C,17743
+3415,新增｜工业装备 / Industrial Equipment,传动与执行,回转工作台,Rotary Table,2,C,17752
+3416,新增｜工业装备 / Industrial Equipment,传动与执行,卡盘,Chuck,2,C,17758
+3417,新增｜工业装备 / Industrial Equipment,传动与执行,弹簧,Industrial Spring,1,C,17764
+3419,新增｜工业装备 / Industrial Equipment,传动与执行,制动器,Brake,2,C,17770
+3420,新增｜工业装备 / Industrial Equipment,传动与执行,离合器,Clutch,2,C,17776
+3421,新增｜工业装备 / Industrial Equipment,流体与过滤,过滤器,Industrial Filter,3,C,17784
+3422,新增｜工业装备 / Industrial Equipment,流体与过滤,滤芯,Filter Element,2,C,17793
+3423,新增｜工业装备 / Industrial Equipment,流体与过滤,油水分离器,Oil-water Separator,2,A,17799
+3424,新增｜工业装备 / Industrial Equipment,流体与过滤,吸附式干燥机,Desiccant Dryer,2,C,17805
+3425,新增｜工业装备 / Industrial Equipment,流体与过滤,制氮机,Nitrogen Generator,2,C,17811
+3426,新增｜工业装备 / Industrial Equipment,流体与过滤,搅拌器,Industrial Mixer,2,C,17817
+3427,新增｜工业装备 / Industrial Equipment,流体与过滤,反应釜,Reactor Vessel,2,C,17823
+3428,新增｜工业装备 / Industrial Equipment,流体与过滤,储罐,Storage Tank,2,C,17829
+3430,新增｜工业装备 / Industrial Equipment,流体与过滤,冷水机,Industrial Chiller,2,C,17838
+3431,新增｜工业装备 / Industrial Equipment,流体与过滤,热泵,Heat Pump,2,C,17844
+3432,新增｜工业装备 / Industrial Equipment,环保设备,除尘器,Dust Collector,2,C,17852
+3433,新增｜工业装备 / Industrial Equipment,环保设备,废水处理设备,Wastewater Treatment Equipment,2,C,17858
+3434,新增｜工业装备 / Industrial Equipment,环保设备,膜组件,Membrane Module,2,C,17864
+3435,新增｜工业装备 / Industrial Equipment,环保设备,空分设备,Air Separation Unit,2,C,17870
+3436,新增｜工业装备 / Industrial Equipment,电气与照明,工业照明,Industrial Lighting,2,C,17878
+3438,新增｜工业装备 / Industrial Equipment,电气与照明,配电柜,Switchgear Cabinet,3,C,17890
+3439,新增｜工业装备 / Industrial Equipment,电气与照明,UPS不间断电源,UPS,3,C,17899
+3440,新增｜工业装备 / Industrial Equipment,电气与照明,软启动器,Soft Starter,3,C,17908
+3441,新增｜工业装备 / Industrial Equipment,电气与照明,熔断器,Fuse,3,C,17917
+3442,新增｜工业装备 / Industrial Equipment,电气与照明,浪涌保护器,Surge Protector,3,C,17926
+3443,新增｜工业装备 / Industrial Equipment,航空与工业装备,航空发动机模块,Aeroengine Module,3,C,17937
+3444,新增｜工业装备 / Industrial Equipment,航空与工业装备,低温超导磁体,Superconducting Magnet,1,C,17946
+3445,新增｜工业装备 / Industrial Equipment,航空与工业装备,超导量子计算机,Superconducting Quantum Computer,2,C,17949
+3446,新增｜工业装备 / Industrial Equipment,航空与工业装备,AI推理芯片,AI Inference Chip,3,C,17955
+3447,新增｜工业装备 / Industrial Equipment,工程机械与船舶动力,柴油发电机组,Diesel Generator Set,2,C,17966
+3448,新增｜工业装备 / Industrial Equipment,工程机械与船舶动力,液压挖掘机,Hydraulic Excavator,2,C,17972
+3449,新增｜工业装备 / Industrial Equipment,工程机械与船舶动力,矿用自卸车,Mining Dump Truck,2,C,17978
+3450,新增｜工业装备 / Industrial Equipment,工程机械与船舶动力,轮式拖拉机,Wheeled Tractor,2,C,17984
+3451,新增｜工业装备 / Industrial Equipment,工程机械与船舶动力,凿岩台车,Rock Drilling Rig,2,C,17990
+3452,新增｜工业装备 / Industrial Equipment,工程机械与船舶动力,船用低速发动机,Marine Low-speed Engine,2,C,17996
+3453,新增｜工业装备 / Industrial Equipment,工程机械与船舶动力,动力定位系统,Dynamic Positioning System,1,C,18002
+3455,新增｜工业装备 / Industrial Equipment,工程机械与船舶动力,减速电机,Gearmotor,2,C,18011
+3456,新增｜工业装备 / Industrial Equipment,工程机械与船舶动力,叠加式液压阀,Modular Hydraulic Valve,2,C,18017
+3457,新增｜工业装备 / Industrial Equipment,工程机械与船舶动力,无油空压机,Oil-free Air Compressor,3,C,18023
+3458,新增｜工业装备 / Industrial Equipment,工程机械与船舶动力,海上风电机组,Offshore Wind Turbine,3,C,18032
+3459,新增｜工业零部件与自动化 / Industrial Components and Automation,传感器与测量,光电传感器,Photoelectric Sensor,3,B,18045
+3460,新增｜工业零部件与自动化 / Industrial Components and Automation,传感器与测量,接近传感器,Proximity Sensor,3,B,18054
+3462,新增｜工业零部件与自动化 / Industrial Components and Automation,传感器与测量,流量计,Flow Meter,3,B,18072
+3463,新增｜工业零部件与自动化 / Industrial Components and Automation,传感器与测量,温度变送器,Temperature Transmitter,3,B,18081
+3464,新增｜工业零部件与自动化 / Industrial Components and Automation,传感器与测量,液位计,Level Gauge,3,B,18090
+3465,新增｜工业零部件与自动化 / Industrial Components and Automation,传感器与测量,条码阅读器,Barcode Reader,3,B,18099
+3466,新增｜工业零部件与自动化 / Industrial Components and Automation,传感器与测量,安全光幕,Safety Light Curtain,3,B,18108
+3467,新增｜工业零部件与自动化 / Industrial Components and Automation,电气与驱动,伺服驱动器,Servo Drive,3,B,18119
+3468,新增｜工业零部件与自动化 / Industrial Components and Automation,电气与驱动,接触器,Contactor,3,B,18128
+3470,新增｜工业零部件与自动化 / Industrial Components and Automation,电气与驱动,安全继电器,Safety Relay,3,B,18146
+3471,新增｜工业零部件与自动化 / Industrial Components and Automation,电气与驱动,工业触摸屏,Industrial HMI,3,B,18155
+3472,新增｜工业零部件与自动化 / Industrial Components and Automation,电气与驱动,工控机,Industrial PC,3,B,18164
+3473,新增｜工业零部件与自动化 / Industrial Components and Automation,电气与驱动,工业电源,Industrial Power Supply,3,B,18173
+3474,新增｜工业零部件与自动化 / Industrial Components and Automation,气动液压与密封,气动电磁阀,Pneumatic Solenoid Valve,3,B,18184
+3475,新增｜工业零部件与自动化 / Industrial Components and Automation,气动液压与密封,气缸,Pneumatic Cylinder,3,B,18193
+3476,新增｜工业零部件与自动化 / Industrial Components and Automation,气动液压与密封,气源处理单元,Air Preparation Unit,2,B,18202
+3477,新增｜工业零部件与自动化 / Industrial Components and Automation,气动液压与密封,液压泵,Hydraulic Pump,3,C,18208
+3478,新增｜工业零部件与自动化 / Industrial Components and Automation,气动液压与密封,液压阀,Hydraulic Valve,3,B,18217
+3479,新增｜工业零部件与自动化 / Industrial Components and Automation,气动液压与密封,液压缸,Hydraulic Cylinder,3,B,18226
+3480,新增｜工业零部件与自动化 / Industrial Components and Automation,气动液压与密封,液压马达,Hydraulic Motor,3,B,18235
+3482,新增｜工业零部件与自动化 / Industrial Components and Automation,气动液压与密封,密封件,Seal,3,B,18253
+3483,新增｜工业零部件与自动化 / Industrial Components and Automation,气动液压与密封,O型圈,O-ring,3,B,18262
+3484,新增｜工业零部件与自动化 / Industrial Components and Automation,气动液压与密封,机械密封,Mechanical Seal,3,B,18271
+3485,新增｜工业零部件与自动化 / Industrial Components and Automation,气动液压与密封,同步带,Timing Belt,2,B,18280
+3486,新增｜工业零部件与自动化 / Industrial Components and Automation,气动液压与密封,传动链条,Drive Chain,1,B,18286
+3487,新增｜过程装备与制造 / Process Equipment and Manufacturing,流程设备,板式换热器,Plate Heat Exchanger,2,C,18293
+3488,新增｜过程装备与制造 / Process Equipment and Manufacturing,流程设备,管壳式换热器,Shell and Tube Heat Exchanger,2,C,18299
+3489,新增｜过程装备与制造 / Process Equipment and Manufacturing,流程设备,离心分离机,Centrifugal Separator,2,C,18305
+3490,新增｜过程装备与制造 / Process Equipment and Manufacturing,流程设备,均质机,Homogenizer,2,C,18311
+3491,新增｜过程装备与制造 / Process Equipment and Manufacturing,流程设备,无菌灌装机,Aseptic Filling Machine,2,C,18317
+3492,新增｜过程装备与制造 / Process Equipment and Manufacturing,流程设备,贴标机,Labeling Machine,2,C,18323
+3494,新增｜过程装备与制造 / Process Equipment and Manufacturing,流程设备,胶印机,Offset Printing Press,2,C,18338
+3495,新增｜过程装备与制造 / Process Equipment and Manufacturing,塑料与包装制造,挤出机,Extruder,2,C,18346
+3496,新增｜过程装备与制造 / Process Equipment and Manufacturing,塑料与包装制造,热流道系统,Hot Runner System,2,C,18352
+3497,新增｜过程装备与制造 / Process Equipment and Manufacturing,塑料与包装制造,模架,Mold Base,2,C,18358
+3498,新增｜过程装备与制造 / Process Equipment and Manufacturing,自动化产线,工业机器人末端执行器,Robot End Effector,3,C,18366
+3499,新增｜过程装备与制造 / Process Equipment and Manufacturing,自动化产线,自动化装配线,Automated Assembly Line,3,C,18375
+3500,新增｜过程装备与制造 / Process Equipment and Manufacturing,自动化产线,仓储自动化系统,Warehouse Automation System,3,C,18384
+3501,新增｜工业耗材与防护 / Industrial Consumables and Protection,工业耗材,工业擦拭布,Industrial Wipe,2,A,18397
+3502,新增｜工业耗材与防护 / Industrial Consumables and Protection,工业耗材,工业胶粘剂,Industrial Adhesive,3,B,18403
+3503,新增｜工业耗材与防护 / Industrial Consumables and Protection,工业耗材,工业密封胶,Industrial Sealant,3,B,18412
+3504,新增｜工业耗材与防护 / Industrial Consumables and Protection,工业耗材,防腐涂料,Anti-corrosion Coating,3,B,18421
+3505,新增｜工业耗材与防护 / Industrial Consumables and Protection,工业耗材,磨料,Abrasive,2,B,18430
+3506,新增｜工业耗材与防护 / Industrial Consumables and Protection,工业耗材,砂轮,Grinding Wheel,2,B,18436
+3507,新增｜工业耗材与防护 / Industrial Consumables and Protection,工业耗材,切割片,Cutting Disc,2,A,18442
+3508,新增｜工业耗材与防护 / Industrial Consumables and Protection,工业耗材,抛光垫,Polishing Pad,2,B,18448
+3509,新增｜工业耗材与防护 / Industrial Consumables and Protection,工业耗材,工业滤膜,Industrial Filter Membrane,3,B,18454
+3510,新增｜工业耗材与防护 / Industrial Consumables and Protection,工业耗材,工业活性炭,Industrial Activated Carbon,2,B,18463
+3512,新增｜工业耗材与防护 / Industrial Consumables and Protection,防护用品,防护口罩,Respiratory Protection Mask,2,B,18474
+3513,新增｜工业耗材与防护 / Industrial Consumables and Protection,防护用品,防化手套,Chemical-resistant Glove,2,B,18480
+3514,新增｜工业耗材与防护 / Industrial Consumables and Protection,材料与电池化学品,电池隔膜,Battery Separator,2,B,18488
+3515,新增｜工业耗材与防护 / Industrial Consumables and Protection,材料与电池化学品,电池正极材料,Battery Cathode Material,2,B,18494
+3516,新增｜工业耗材与防护 / Industrial Consumables and Protection,材料与电池化学品,电池负极材料,Battery Anode Material,2,B,18500
+3517,新增｜工业耗材与防护 / Industrial Consumables and Protection,材料与电池化学品,工业陶瓷,Industrial Ceramic,3,B,18506
+3518,新增｜工业耗材与防护 / Industrial Consumables and Protection,材料与电池化学品,工业玻璃,Industrial Glass,2,B,18515
+3519,新增｜工业耗材与防护 / Industrial Consumables and Protection,材料与电池化学品,石墨材料,Graphite Material,2,B,18521
+3521,新增｜工业耗材与防护 / Industrial Consumables and Protection,材料与电池化学品,工程塑料,Engineering Plastic,3,B,18536
+3522,新增｜工业耗材与防护 / Industrial Consumables and Protection,焊接材料,焊条,Welding Electrode,2,B,18547
+3523,新增｜工业耗材与防护 / Industrial Consumables and Protection,焊接材料,焊丝,Welding Wire,2,B,18553
+3524,新增｜工业耗材与防护 / Industrial Consumables and Protection,焊接材料,焊剂,Welding Flux,2,B,18559
+3525,新增｜工业耗材与防护 / Industrial Consumables and Protection,焊接材料,锡膏,Solder Paste,2,A,18565
+3526,新增｜工业耗材与防护 / Industrial Consumables and Protection,焊接材料,钎料,Brazing Filler Metal,2,B,18571
+3527,新增｜工业耗材与防护 / Industrial Consumables and Protection,电气连接与防护,热缩管,Heat Shrink Tubing,2,B,18579
+3529,新增｜工业耗材与防护 / Industrial Consumables and Protection,电气连接与防护,导热垫,Thermal Pad,2,B,18591
+3530,新增｜工业耗材与防护 / Industrial Consumables and Protection,电气连接与防护,工业连接器,Industrial Connector,3,B,18597
+3531,新增｜工业耗材与防护 / Industrial Consumables and Protection,电气连接与防护,拖链,Cable Carrier,2,A,18606
+3532,新增｜工业耗材与防护 / Industrial Consumables and Protection,电气连接与防护,接线端子,Terminal Block,2,B,18612
+3533,新增｜工业耗材与防护 / Industrial Consumables and Protection,电气连接与防护,铜排,Copper Busbar,2,B,18618
+3534,新增｜工业耗材与防护 / Industrial Consumables and Protection,电气连接与防护,母线槽,Busway,3,B,18624
+3535,新增｜工业耗材与防护 / Industrial Consumables and Protection,电气连接与防护,电缆桥架,Cable Tray,2,A,18633
+3536,新增｜电子与半导体 / Electronics and Semiconductors,元器件与传感器,多层陶瓷电容,MLCC,3,B,18643
+3537,新增｜电子与半导体 / Electronics and Semiconductors,元器件与传感器,连接器,Connector,3,B,18652
+3538,新增｜电子与半导体 / Electronics and Semiconductors,元器件与传感器,继电器,Relay,3,B,18661
+3539,新增｜电子与半导体 / Electronics and Semiconductors,元器件与传感器,MEMS传感器,MEMS Sensor,3,B,18670
+3540,新增｜电子与半导体 / Electronics and Semiconductors,元器件与传感器,激光雷达,LiDAR,3,B,18679
+3542,新增｜电子与半导体 / Electronics and Semiconductors,元器件与传感器,工业以太网交换机,Industrial Ethernet Switch,3,B,18697
+3543,新增｜电子与半导体 / Electronics and Semiconductors,显示与光学,工业相机,Industrial Camera,3,C,18708
+3544,新增｜电子与半导体 / Electronics and Semiconductors,显示与光学,投影光机,Projection Optical Engine,2,C,18717
+3545,新增｜电子与半导体 / Electronics and Semiconductors,显示与光学,激光器,Laser Source,3,B,18723
+3546,新增｜电子与半导体 / Electronics and Semiconductors,计算与通信,服务器,Server,4,B,18734
+3547,新增｜电子与半导体 / Electronics and Semiconductors,计算与通信,企业级SSD,Enterprise SSD,3,B,18746
+3548,新增｜电子与半导体 / Electronics and Semiconductors,计算与通信,机械硬盘,Hard Disk Drive,2,B,18755
+3549,新增｜电子与半导体 / Electronics and Semiconductors,计算与通信,网络交换机,Network Switch,3,B,18761
+3550,新增｜电子与半导体 / Electronics and Semiconductors,计算与通信,5G基站,5G Base Station,3,B,18770
+3551,新增｜电子与半导体 / Electronics and Semiconductors,计算与通信,光纤通信设备,Optical Transport Equipment,3,B,18779
+3552,新增｜电子与半导体 / Electronics and Semiconductors,计算与通信,GPS模块,GNSS Module,2,B,18788
+3554,新增｜电子与半导体 / Electronics and Semiconductors,消费电子,智能手机,Smartphone,4,B,18802
+3555,新增｜电子与半导体 / Electronics and Semiconductors,消费电子,数码相机,Digital Camera,4,C,18814
+3556,新增｜电子与半导体 / Electronics and Semiconductors,消费电子,游戏主机,Game Console,2,B,18826
+3557,新增｜电子与半导体 / Electronics and Semiconductors,电池产品与材料,圆柱锂离子电芯,Cylindrical Lithium-ion Cell,3,B,18834
+3558,新增｜电子与半导体 / Electronics and Semiconductors,电池产品与材料,方形锂离子电芯,Prismatic Lithium-ion Cell,3,B,18843
+3559,新增｜电子与半导体 / Electronics and Semiconductors,电池产品与材料,动力电池模组,EV Battery Module,3,B,18852
+3560,新增｜电子与半导体 / Electronics and Semiconductors,电池产品与材料,储能电芯,Energy Storage Cell,3,B,18861
+3561,新增｜电子与半导体 / Electronics and Semiconductors,晶圆制造与计算硬件,12英寸逻辑晶圆,300mm Logic Wafer,4,B,18872
+3562,新增｜电子与半导体 / Electronics and Semiconductors,晶圆制造与计算硬件,晶圆代工服务,Wafer Foundry Service,4,B,18884
+3563,新增｜电子与半导体 / Electronics and Semiconductors,晶圆制造与计算硬件,主板,Motherboard,5,B,18896
+3564,新增｜电子与半导体 / Electronics and Semiconductors,晶圆制造与计算硬件,电竞笔记本,Gaming Laptop,5,B,18911
+3565,新增｜电子与半导体 / Electronics and Semiconductors,晶圆制造与计算硬件,内存条,Memory Module,5,B,18926
+3566,新增｜电子与半导体 / Electronics and Semiconductors,晶圆制造与计算硬件,移动电源,Power Bank,3,B,18941
+3567,新增｜能源与电力 / Energy and Power,发电与电网,蒸汽轮机,Steam Turbine,3,C,18954
+3568,新增｜能源与电力 / Energy and Power,发电与电网,工业锅炉,Industrial Boiler,4,C,18963
+3569,新增｜能源与电力 / Energy and Power,发电与电网,高压变压器,High-voltage Transformer,4,C,18975
+3570,新增｜能源与电力 / Energy and Power,发电与电网,高压开关柜,Switchgear,4,C,18987
+3571,新增｜能源与电力 / Energy and Power,发电与电网,电力电缆,Power Cable,4,A,18999
+3572,新增｜航空航天与交通 / Aerospace and Transportation,飞机与航空动力,公务机,Business Jet,4,C,19015
+3573,新增｜航空航天与交通 / Aerospace and Transportation,飞机与航空动力,支线客机,Regional Aircraft,3,C,19027
+3574,新增｜航空航天与交通 / Aerospace and Transportation,飞机与航空动力,航电系统,Avionics System,4,C,19036
+3575,新增｜航空航天与交通 / Aerospace and Transportation,飞机与航空动力,飞机起落架,Landing Gear,4,C,19048
+3576,新增｜航空航天与交通 / Aerospace and Transportation,火箭与卫星,深空探测器,Deep Space Probe,4,C,19062
+3577,新增｜航空航天与交通 / Aerospace and Transportation,低空经济与无人机,无人机飞控,UAV Flight Controller,1,C,19076
+3578,新增｜航空航天与交通 / Aerospace and Transportation,汽车与轨道交通,混合动力汽车,Hybrid Vehicle,3,C,19081
+3579,新增｜航空航天与交通 / Aerospace and Transportation,汽车与轨道交通,智能驾驶芯片,Autonomous Driving Chip,5,C,19090
+3580,新增｜航空航天与交通 / Aerospace and Transportation,汽车与轨道交通,汽车轮胎,Automotive Tire,5,C,19105
+3581,新增｜航空航天与交通 / Aerospace and Transportation,汽车与轨道交通,高速列车,High-speed Train,3,C,19120
+3582,新增｜航空航天与交通 / Aerospace and Transportation,汽车与轨道交通,工业机车,Industrial Locomotive,4,C,19129
+3583,新增｜航空航天与交通 / Aerospace and Transportation,汽车与轨道交通,集装箱船,Container Ship,3,C,19141
+3585,新增｜航空航天与交通 / Aerospace and Transportation,乘用车与商用车,豪华轿车,Luxury Sedan,4,C,19164
+3586,新增｜航空航天与交通 / Aerospace and Transportation,乘用车与商用车,豪华SUV,Luxury SUV,5,C,19176
+3587,新增｜航空航天与交通 / Aerospace and Transportation,乘用车与商用车,家用轿车,Passenger Car,5,C,19191
+3588,新增｜航空航天与交通 / Aerospace and Transportation,乘用车与商用车,越野车,Off-road Vehicle,4,C,19206
+3589,新增｜航空航天与交通 / Aerospace and Transportation,乘用车与商用车,商用车,Commercial Vehicle,4,C,19218
+3590,新增｜航空航天与交通 / Aerospace and Transportation,汽车零部件与系统,汽车发动机,Automotive Engine,5,C,19232
+3591,新增｜航空航天与交通 / Aerospace and Transportation,汽车零部件与系统,汽车变速器,Automotive Transmission,4,C,19247
+3592,新增｜航空航天与交通 / Aerospace and Transportation,汽车零部件与系统,汽车制动系统,Automotive Braking System,4,C,19259
+3593,新增｜航空航天与交通 / Aerospace and Transportation,汽车零部件与系统,汽车转向系统,Automotive Steering System,4,C,19271
+3595,新增｜航空航天与交通 / Aerospace and Transportation,汽车零部件与系统,汽车座椅,Automotive Seat,4,C,19295
+3596,新增｜航空航天与交通 / Aerospace and Transportation,汽车零部件与系统,汽车线束,Automotive Wiring Harness,4,C,19307
+3597,新增｜航空航天与交通 / Aerospace and Transportation,汽车零部件与系统,汽车照明,Automotive Lighting,4,C,19319
+3598,新增｜航空航天与交通 / Aerospace and Transportation,军民用航空平台,军用飞机,Military Aircraft,4,C,19333
+3599,新增｜航空航天与交通 / Aerospace and Transportation,军民用航空平台,军用直升机,Military Helicopter,4,C,19345
+3600,新增｜航空航天与交通 / Aerospace and Transportation,军民用航空平台,军用卫星,Military Satellite,4,C,19357
+3601,新增｜航空航天与交通 / Aerospace and Transportation,国际车企与新势力,经济型轿车,Economy Car,2,C,19371
+3602,新增｜航空航天与交通 / Aerospace and Transportation,国际车企与新势力,美式全尺寸SUV,Full-size American SUV,2,C,19377
+3603,新增｜航空航天与交通 / Aerospace and Transportation,国际车企与新势力,新势力电动轿车,Startup Electric Sedan,3,C,19383
+3604,新增｜航空航天与交通 / Aerospace and Transportation,国际车企与新势力,豪华纯电轿车,Luxury Electric Sedan,3,C,19392
+3605,新增｜航空航天与交通 / Aerospace and Transportation,国际车企与新势力,自动驾驶系统,Autonomous Driving System,2,C,19401
+3606,新增｜医疗与生物科技 / Medical and Biotechnology,医药,小分子创新药（原研药）,Small-molecule Innovative Drug (Originator),3,A,19411
+3607,新增｜医疗与生物科技 / Medical and Biotechnology,医药,疫苗（原研药）,Vaccine (Originator),4,A,19420
+3608,新增｜医疗与生物科技 / Medical and Biotechnology,医药,胰岛素（原研药）,Insulin (Originator),4,A,19432
+3614,新增｜医疗与生物科技 / Medical and Biotechnology,医疗器械,超声诊断仪,Ultrasound System,3,A,19494
+3616,新增｜医疗与生物科技 / Medical and Biotechnology,医疗器械,血管支架,Vascular Stent,3,A,19512
+3618,新增｜医疗与生物科技 / Medical and Biotechnology,医疗器械,体外诊断试剂,In Vitro Diagnostic Reagent,3,A,19530
+3619,新增｜医疗与生物科技 / Medical and Biotechnology,生物科技与实验室,基因测序仪,DNA Sequencer,2,A,19541
+3620,新增｜医疗与生物科技 / Medical and Biotechnology,生物科技与实验室,层析系统,Chromatography System,2,A,19547
+3626,新增｜医疗与生物科技 / Medical and Biotechnology,品牌药品,他汀类药物（原研药）,Statin (Originator),5,A,19594
+3627,新增｜医疗与生物科技 / Medical and Biotechnology,品牌药品,降压药（原研药）,Antihypertensive Drug (Originator),5,A,19609
+3628,新增｜医疗与生物科技 / Medical and Biotechnology,品牌药品,抗抑郁药（原研药）,Antidepressant (Originator),5,A,19624
+3629,新增｜医疗与生物科技 / Medical and Biotechnology,国际药企产品,消化系统药物（原研药）,Gastrointestinal Drug (Originator),4,A,19641
+3631,新增｜医疗与生物科技 / Medical and Biotechnology,国际药企产品,生物类似药（仿制药）,Biosimilar (Generic),4,A,19665
+3634,新增｜消费与奢侈品牌 / Consumer and Luxury Brands,食品饮料,咖啡,Coffee,1,A,19693
+3635,新增｜消费与奢侈品牌 / Consumer and Luxury Brands,食品饮料,烈酒,Spirits,2,B,19696
+3636,新增｜消费与奢侈品牌 / Consumer and Luxury Brands,奢侈品与时尚,奢侈手袋,Luxury Handbag,4,B,19704
+3637,新增｜消费与奢侈品牌 / Consumer and Luxury Brands,奢侈品与时尚,高级腕表,Luxury Watch,3,B,19716
+3638,新增｜消费与奢侈品牌 / Consumer and Luxury Brands,奢侈品与时尚,高级成衣,Luxury Ready-to-wear,3,B,19725
+3639,新增｜消费与奢侈品牌 / Consumer and Luxury Brands,奢侈品与时尚,户外冲锋衣,Outdoor Hardshell Jacket,1,B,19734
+3640,新增｜消费与奢侈品牌 / Consumer and Luxury Brands,奢侈品与时尚,快时尚服装,Fast-fashion Apparel,3,B,19737
+3641,新增｜消费与奢侈品牌 / Consumer and Luxury Brands,奢侈品与时尚,珠宝,Fine Jewelry,3,B,19746
+3642,新增｜消费与奢侈品牌 / Consumer and Luxury Brands,奢侈品与时尚,运动服装,Sportswear,4,B,19755
+3644,新增｜消费与奢侈品牌 / Consumer and Luxury Brands,工具与工业品牌,电动工具,Power Tool,2,B,19772
+3645,新增｜消费与奢侈品牌 / Consumer and Luxury Brands,工具与工业品牌,手动工具,Hand Tool,2,B,19778
+3646,新增｜消费与奢侈品牌 / Consumer and Luxury Brands,工具与工业品牌,工业胶带,Industrial Tape,2,A,19784
+3647,新增｜消费与奢侈品牌 / Consumer and Luxury Brands,美妆与个护,护肤品,Skincare Product,3,B,19792
+3648,新增｜消费与奢侈品牌 / Consumer and Luxury Brands,美妆与个护,彩妆,Makeup,3,B,19801
+3649,新增｜消费与奢侈品牌 / Consumer and Luxury Brands,时尚与服饰,设计师手袋,Designer Handbag,3,B,19812
+3650,新增｜消费与奢侈品牌 / Consumer and Luxury Brands,时尚与服饰,美式休闲服饰,American Casual Apparel,1,B,19821
+3651,新增｜石化与矿业原料 / Petrochemicals and Mining Feedstock,能源与石化原料,原油,Crude Oil,5,A,19828
+3653,新增｜石化与矿业原料 / Petrochemicals and Mining Feedstock,能源与石化原料,聚乙烯,Polyethylene,4,A,19849
+3654,新增｜石化与矿业原料 / Petrochemicals and Mining Feedstock,能源与石化原料,聚丙烯,Polypropylene,3,A,19861
+3656,新增｜石化与矿业原料 / Petrochemicals and Mining Feedstock,矿业与锂电原料,铁矿石,Iron Ore,3,A,19878
+3658,新增｜石化与矿业原料 / Petrochemicals and Mining Feedstock,矿业与锂电原料,铜精矿,Copper Concentrate,3,A,19893
+3659,新增｜石化与矿业原料 / Petrochemicals and Mining Feedstock,矿业与锂电原料,氢氧化锂,Lithium Hydroxide,2,A,19902
+3661,新增｜国际品牌消费品 / International Consumer Brands,腕表与珠宝,潜水腕表,Dive Watch,3,B,19918
+3662,新增｜国际品牌消费品 / International Consumer Brands,腕表与珠宝,计时码表,Chronograph Watch,2,B,19927
+3663,新增｜国际品牌消费品 / International Consumer Brands,腕表与珠宝,正装腕表,Dress Watch,3,B,19933
+3664,新增｜国际品牌消费品 / International Consumer Brands,腕表与珠宝,高级珠宝项链,Fine Necklace,3,B,19942
+3665,新增｜国际品牌消费品 / International Consumer Brands,腕表与珠宝,钻石戒指,Diamond Ring,2,B,19951
+3666,新增｜国际品牌消费品 / International Consumer Brands,时装与皮具,羊绒围巾,Cashmere Scarf,3,B,19959
+3667,新增｜国际品牌消费品 / International Consumer Brands,时装与皮具,真丝方巾,Silk Scarf,2,B,19968
+3668,新增｜国际品牌消费品 / International Consumer Brands,时装与皮具,皮质腰带,Leather Belt,3,B,19974
+3669,新增｜国际品牌消费品 / International Consumer Brands,时装与皮具,旅行手袋,Travel Bag,3,B,19983
+3670,新增｜国际品牌消费品 / International Consumer Brands,时装与皮具,西装套装,Tailored Suit,3,B,19992
+3671,新增｜国际品牌消费品 / International Consumer Brands,时装与皮具,牛仔夹克,Denim Jacket,1,B,20001
+3672,新增｜国际品牌消费品 / International Consumer Brands,鞋履与户外服饰,运动跑鞋,Running Shoe,3,B,20006
+3673,新增｜国际品牌消费品 / International Consumer Brands,鞋履与户外服饰,登山靴,Hiking Boot,1,B,20015
+3674,新增｜国际品牌消费品 / International Consumer Brands,鞋履与户外服饰,双肩背包,Backpack,2,B,20018
+3675,新增｜国际品牌消费品 / International Consumer Brands,鞋履与户外服饰,皮质钱包,Leather Wallet,3,B,20024
+3676,新增｜国际品牌消费品 / International Consumer Brands,美妆与个护,高端面霜,Premium Face Cream,3,A,20035
+3677,新增｜国际品牌消费品 / International Consumer Brands,消费电子与影像,相机镜头,Camera Lens,4,C,20046
+3678,新增｜国际品牌消费品 / International Consumer Brands,汽车与运动健身,豪华轿跑车,Luxury Coupe,3,B,20060
+3679,新增｜国际品牌消费品 / International Consumer Brands,汽车与运动健身,MPV,Multi-purpose Vehicle,3,C,20069
+3680,新增｜国际品牌消费品 / International Consumer Brands,汽车与运动健身,力量训练器械,Strength Training Equipment,1,B,20078
+3681,新增｜国际品牌消费品 / International Consumer Brands,设计家居,设计师椅,Designer Chair,1,C,20083
